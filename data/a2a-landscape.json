@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "as_of": "2026-11-28",
-  "last_checked_at": "2026-11-28T12:39:35.605924+00:00",
+  "as_of": "2026-11-29",
+  "last_checked_at": "2026-11-29T00:57:46.339146+00:00",
   "coverage_note": "首轮公开证据基线；持续扩展，不代表穷尽全市场。成熟度是研究归类，不是认证或投资评级。",
   "summary": "通信与接入已有可用组件；跨组织信任、任务交付和支付后的责任闭环，是判断基础设施成色的关键。",
   "layers": [
@@ -434,17 +434,18 @@
       "stage": "规范已发布",
       "capability": "通过 HTTP 402 请求付费访问数字服务。",
       "source": "https://x402.org/",
-      "gap": "A2A支付扩展v0.2与x402核心版本分别核验，示例仍用x402Version:1；支付失败后的任务状态由商户实现决定，退款与交付补偿仍待查。",
+      "gap": "A2A支付扩展v0.2与x402核心版本分别核验，示例仍用x402Version:1；支付失败后的任务状态由商户实现决定，退款与交付补偿仍待查。 11月29日补核batch-settlement签名校验与链上兑付不一致公告（Moderate）；修复PR已合并，具体部署和修复版本对应仍待核验。",
       "scope": "核心",
       "related": [
         "coinbase",
         "nevermined"
       ],
-      "checked_at": "2026-11-06",
+      "checked_at": "2026-11-29",
       "adoption": "历史官网统计不等于真实Agent需求；11月6日官网读取未见旧交易面板，当前规模仍待独立核验。基金会成员不等于付费客户。",
       "participant": "x402 Foundation / Linux Foundation；Coinbase贡献协议",
       "extension_source": "https://github.com/google-agentic-commerce/a2a-x402/blob/main/spec/v0.2/spec.md",
-      "governance_source": "https://x402.org/linux-foundation-announces-operational-launch-of-x402-foundation-to-standardize-internet-native-payments-for-ai-agents-and-applications/"
+      "governance_source": "https://x402.org/linux-foundation-announces-operational-launch-of-x402-foundation-to-standardize-internet-native-payments-for-ai-agents-and-applications/",
+      "security_source": "https://github.com/x402-foundation/x402/security/advisories/GHSA-5cgh-j82v-jvrj"
     },
     {
       "id": "coinbase",
@@ -1005,6 +1006,32 @@
   ],
   "events": [
     {
+      "id": "x402-voucher-advisory-20261118",
+      "date": "2026-11-18",
+      "announced_at": "2026-11-18",
+      "observed_at": "2026-11-29",
+      "title": "x402批量结算凭证校验问题",
+      "type": "安全公告",
+      "summary": "官方Moderate公告：部分签名可通过链下验证，但链上兑付失败；仅涉及batch-settlement相关路径，ERC-1271付款方不受此问题影响。",
+      "impact": "服务可能先交付而商家未能收款；未核验真实受害案例。修复PR已合并，公告修复版本栏仍为None。",
+      "source": "https://github.com/x402-foundation/x402/security/advisories/GHSA-5cgh-j82v-jvrj",
+      "projects": [
+        "x402"
+      ],
+      "notify": false,
+      "reader_title": "收款凭证通过检查，不代表最后能收到钱",
+      "reader_summary": "批量记账后统一收款的一条路径出现校验不一致，可能交付服务后无法兑付。",
+      "reader_impact": "需检查实际部署与修复包；不代表所有x402支付受影响，也没有本轮核实的真实损失。",
+      "previous_state": "链下与链上签名规则不一致",
+      "new_state": "11月18/19日修复PR4316/4319已合并；公告修复版本字段未更新",
+      "evidence_type": "官方安全公告及合并PR，未独立复现",
+      "next_step": "核对修复包与部署覆盖；不将源码合并视为已升级",
+      "fix_sources": [
+        "https://github.com/x402-foundation/x402/pull/4316",
+        "https://github.com/x402-foundation/x402/pull/4319"
+      ]
+    },
+    {
       "id": "travelport-agent-flight-20261112",
       "date": "2026-11-12",
       "announced_at": "2026-11-12",
@@ -1538,9 +1565,20 @@
       "layer": "commerce",
       "source": "https://www.travelport.com/press-releases/travelport-booked-ai-basis-theory-and-mastercard-complete-live-end-to-end-agentic-flight-purchase",
       "question": "核验航空公司/客户独立证据、开放范围、实付规模、退款改签及参与方收费。"
+    },
+    {
+      "name": "x402批量结算修复与Java发布",
+      "layer": "payment",
+      "source": "https://github.com/x402-foundation/x402/security/advisories/GHSA-5cgh-j82v-jvrj",
+      "question": "公告仍未列修复版本，PR4316/4319已合并；逐包核验tag包含修复、线上版本和实际损失。Java PR4346已合并，正式包发布待查。"
     }
   ],
   "checks": [
+    {
+      "date": "2026-11-29",
+      "status": "部分核验",
+      "note": "对照11月28日并检索近7天，核验x402官方安全公告及PR4316/4319/4346。补录11月18日批量结算凭证问题（Moderate），修复已合并但公告Patched versions仍为None；Java修复11月24日合并，不等于发布。其他队列未全量覆盖。"
+    },
     {
       "date": "2026-11-28",
       "status": "部分核验",
@@ -1977,7 +2015,7 @@
       "model": "按成功处理笔数或交易额；另有网络等费用",
       "judgment": "可量化单价，规模待证明",
       "moat": "可靠结算、合规接入、风控与分发",
-      "evidence": "Coinbase 2026-03-11 公告：每月前 1,000 笔免费，之后 $0.001 / 笔（该 facilitator 服务口径）；Circle 2026-04-29 的免逐笔 gas 描述不等于零总费用，最低付款金额不作收费单价，完整费用待核验。 2026-11-03核验Coinbase Q3财报第14页：CDP TPV排除x402，不能代表Agent支付量，更不是Agent收入或利润。 P2Flux文档（2026-11-04核验）：逐笔结算收max(1%, $0.003)，预付批量模式3%；模式口径不同，不能当作行业统一费率。 Alchemy AgentPay价目（2026-11-08核验）：Growth每月$20含2万请求，超量$1.50/千请求；Free仅测试资金100请求/月。请求不等于成功交易，此处不是支付网络等全部费用或净收入。 2026-11-13核验PayAI：按网络每笔消耗积分，1美元=1000积分，首次1000积分免费；网络gas加价每日更新，不按金额抽成。动态单价表未加载，不能套用单一费率估收入。 2026-11-23核验Stripe机器支付：卡最低0.50美元，稳定币最低0.01 USDC；MPP会话可按更小增量计费但最低结算0.01 USDC。这是金额门槛，不是服务费率。 11月24日补核MPP会话：不足一分结算尾数会被舍弃，应区分计量收入与实际入账；示例单价不是平台统一费率。",
+      "evidence": "Coinbase 2026-03-11 公告：每月前 1,000 笔免费，之后 $0.001 / 笔（该 facilitator 服务口径）；Circle 2026-04-29 的免逐笔 gas 描述不等于零总费用，最低付款金额不作收费单价，完整费用待核验。 2026-11-03核验Coinbase Q3财报第14页：CDP TPV排除x402，不能代表Agent支付量，更不是Agent收入或利润。 P2Flux文档（2026-11-04核验）：逐笔结算收max(1%, $0.003)，预付批量模式3%；模式口径不同，不能当作行业统一费率。 Alchemy AgentPay价目（2026-11-08核验）：Growth每月$20含2万请求，超量$1.50/千请求；Free仅测试资金100请求/月。请求不等于成功交易，此处不是支付网络等全部费用或净收入。 2026-11-13核验PayAI：按网络每笔消耗积分，1美元=1000积分，首次1000积分免费；网络gas加价每日更新，不按金额抽成。动态单价表未加载，不能套用单一费率估收入。 2026-11-23核验Stripe机器支付：卡最低0.50美元，稳定币最低0.01 USDC；MPP会话可按更小增量计费但最低结算0.01 USDC。这是金额门槛，不是服务费率。 11月24日补核MPP会话：不足一分结算尾数会被舍弃，应区分计量收入与实际入账；示例单价不是平台统一费率。 批量结算凭证验证通过不等于已入账；本轮安全公告未披露实际损失金额。",
       "source": "https://www.coinbase.com/developer-platform/discover/launches/x402facilitator-polygon",
       "checked_at": "2026-10-08",
       "evidence_source": "https://investor.coinbase.com/files/content_files/Q3_26-Earnings-Deck.pdf",

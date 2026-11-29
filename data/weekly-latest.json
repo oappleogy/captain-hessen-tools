@@ -1,7 +1,7 @@
 {
   "week_label": "2026-W48",
-  "generated_at": "2026-11-28 08:15",
-  "data_time": "2026-11-28T00:15:29Z",
+  "generated_at": "2026-11-29 08:15",
+  "data_time": "2026-11-29T00:15:37Z",
   "regime": {
     "name": "宽松放水",
     "emoji": "🔵",
@@ -39,7 +39,7 @@
       "key": "dxy",
       "name": "DXY",
       "unit": "",
-      "value": 104.014,
+      "value": 104.01,
       "date": "2026-11-27",
       "freshness": "fresh"
     },
@@ -63,16 +63,16 @@
       "key": "usd_cny",
       "name": "USD/CNY",
       "unit": "",
-      "value": 6.664,
-      "date": "2026-11-27",
+      "value": 6.6449,
+      "date": "2026-11-28",
       "freshness": "fresh"
     },
     {
       "key": "usd_jpy",
       "name": "USD/JPY",
       "unit": "",
-      "value": 159.281,
-      "date": "2026-11-27",
+      "value": 159.515,
+      "date": "2026-11-28",
       "freshness": "fresh"
     },
     {
@@ -120,7 +120,7 @@
     },
     {
       "name": "科技/AI",
-      "prosperity": 40.4,
+      "prosperity": 40.3,
       "signal": "中性"
     },
     {
@@ -137,7 +137,7 @@
   "macro": [
     {
       "name": "利率",
-      "value": 50.0,
+      "value": 49.9,
       "label": "中性",
       "delta": null
     },
@@ -194,7 +194,7 @@
     },
     {
       "name": "科技/AI",
-      "value": 40.4,
+      "value": 40.3,
       "label": "中性"
     },
     {
@@ -247,12 +247,12 @@
       {
         "variable": "usdjpy",
         "name": "USD/JPY",
-        "current": 159.28,
+        "current": 159.51,
         "base": 145,
-        "deviation_pct": 9.8,
+        "deviation_pct": 10.0,
         "weight": 0.1,
         "weight_pct": 10,
-        "contribution": 9.6
+        "contribution": 10.0
       },
       {
         "variable": "dxy",
@@ -277,9 +277,9 @@
       },
       {
         "name": "天然气TTF",
-        "current": 84.85,
+        "current": 83.2,
         "base": 35,
-        "deviation_pct": 142.4,
+        "deviation_pct": 137.7,
         "direction": "偏高",
         "level": "极端偏离"
       },
@@ -292,7 +292,7 @@
         "level": "显著偏离"
       }
     ],
-    "timestamp": "2026-11-28 08:15"
+    "timestamp": "2026-11-29 08:15"
   },
   "significant_deviations": [
     {
@@ -305,9 +305,9 @@
     },
     {
       "name": "天然气TTF",
-      "current": 84.85,
+      "current": 83.2,
       "base": 35,
-      "deviation_pct": 142.4,
+      "deviation_pct": 137.7,
       "direction": "偏高",
       "level": "极端偏离"
     },
@@ -424,7 +424,7 @@
   "s2_state": "STABLE",
   "s2_score": 0.16666666666666666,
   "macro_prosperity": {
-    "rate_n": 50.0,
+    "rate_n": 49.9,
     "usd_n": 50.2,
     "risk_n": 45.6,
     "energy_n": 58.3,
@@ -433,7 +433,7 @@
   "forward_rates": {
     "futures": {
       "curve": {
-        "2026-11": 3.88,
+        "2026-11": 3.8775,
         "2026-12": 4.055,
         "2027-01": 4.145,
         "2027-02": 4.29,
@@ -450,11 +450,11 @@
         "2028-01": 4.51,
         "2028-02": 4.45
       },
-      "current_rate": 3.88,
+      "current_rate": 3.8775,
       "terminal_rate_12m": 4.565,
-      "rate_gap": -0.685,
-      "cuts_priced_12m": -2.74,
-      "date": "2026-11-28"
+      "rate_gap": -0.6875,
+      "cuts_priced_12m": -2.75,
+      "date": "2026-11-29"
     }
   },
   "watermark": "黑森船长"

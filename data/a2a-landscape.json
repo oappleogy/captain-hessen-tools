@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "as_of": "2026-11-29",
-  "last_checked_at": "2026-11-29T00:57:46.339146+00:00",
+  "as_of": "2026-11-30",
+  "last_checked_at": "2026-11-30T04:24:15.643808+00:00",
   "coverage_note": "首轮公开证据基线；持续扩展，不代表穷尽全市场。成熟度是研究归类，不是认证或投资评级。",
   "summary": "通信与接入已有可用组件；跨组织信任、任务交付和支付后的责任闭环，是判断基础设施成色的关键。",
   "layers": [
@@ -434,13 +434,13 @@
       "stage": "规范已发布",
       "capability": "通过 HTTP 402 请求付费访问数字服务。",
       "source": "https://x402.org/",
-      "gap": "A2A支付扩展v0.2与x402核心版本分别核验，示例仍用x402Version:1；支付失败后的任务状态由商户实现决定，退款与交付补偿仍待查。 11月29日补核batch-settlement签名校验与链上兑付不一致公告（Moderate）；修复PR已合并，具体部署和修复版本对应仍待核验。",
+      "gap": "官方CHANGELOG列明批量结算签名修复版本：TS EVM/Go 2.32.0、Python 2.29.0；公告字段仍为空，实际部署、真实损失及跨SDK实测待查。",
       "scope": "核心",
       "related": [
         "coinbase",
         "nevermined"
       ],
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-11-30",
       "adoption": "历史官网统计不等于真实Agent需求；11月6日官网读取未见旧交易面板，当前规模仍待独立核验。基金会成员不等于付费客户。",
       "participant": "x402 Foundation / Linux Foundation；Coinbase贡献协议",
       "extension_source": "https://github.com/google-agentic-commerce/a2a-x402/blob/main/spec/v0.2/spec.md",
@@ -1023,12 +1023,15 @@
       "reader_summary": "批量记账后统一收款的一条路径出现校验不一致，可能交付服务后无法兑付。",
       "reader_impact": "需检查实际部署与修复包；不代表所有x402支付受影响，也没有本轮核实的真实损失。",
       "previous_state": "链下与链上签名规则不一致",
-      "new_state": "11月18/19日修复PR4316/4319已合并；公告修复版本字段未更新",
+      "new_state": "11月30日补核官方CHANGELOG：TS EVM/Go 2.32.0、Python 2.29.0列入修复；公告Patched versions仍为空，部署覆盖未知。",
       "evidence_type": "官方安全公告及合并PR，未独立复现",
-      "next_step": "核对修复包与部署覆盖；不将源码合并视为已升级",
+      "next_step": "核验已发布包内容及生产部署，不将CHANGELOG或合并视为全部用户已升级",
       "fix_sources": [
         "https://github.com/x402-foundation/x402/pull/4316",
-        "https://github.com/x402-foundation/x402/pull/4319"
+        "https://github.com/x402-foundation/x402/pull/4319",
+        "https://raw.githubusercontent.com/x402-foundation/x402/main/typescript/packages/mechanisms/evm/CHANGELOG.md",
+        "https://raw.githubusercontent.com/x402-foundation/x402/main/go/CHANGELOG.md",
+        "https://raw.githubusercontent.com/x402-foundation/x402/main/python/x402/CHANGELOG.md"
       ]
     },
     {
@@ -1570,10 +1573,15 @@
       "name": "x402批量结算修复与Java发布",
       "layer": "payment",
       "source": "https://github.com/x402-foundation/x402/security/advisories/GHSA-5cgh-j82v-jvrj",
-      "question": "公告仍未列修复版本，PR4316/4319已合并；逐包核验tag包含修复、线上版本和实际损失。Java PR4346已合并，正式包发布待查。"
+      "question": "11月30日读官方CHANGELOG确认TS EVM/Go 2.32.0、Python 2.29.0列修复；继续核验包内容、部署覆盖与实际损失，Java正式包发布待查。"
     }
   ],
   "checks": [
+    {
+      "date": "2026-11-30",
+      "status": "部分核验",
+      "note": "部分核验：对照11月29日，回看近7天；读x402官方三语言CHANGELOG，TS EVM/Go 2.32.0、Python 2.29.0已列批量结算签名修复。公告字段与发布记录分开，实际部署未验证。其他队列未全量覆盖。"
+    },
     {
       "date": "2026-11-29",
       "status": "部分核验",

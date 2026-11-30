@@ -52,7 +52,16 @@ const dailyAvg = [
   {y:"2023",dailyVol:483,dailyTxn:25900},
   {y:"2024",dailyVol:652,dailyTxn:30500},
   {y:"25 Feb",dailyVol:620,dailyTxn:25930},
-  {y:"26 Mar",dailyVol:920,dailyTxn:35740},
+  {y:"26 Jan",dailyVol:772.08,dailyTxn:33233},
+  {y:"26 Feb",dailyVol:619.74,dailyTxn:25973},
+  {y:"26 Mar",dailyVol:920.46,dailyTxn:35747},
+  {y:"26 Apr",dailyVol:774.19,dailyTxn:36123},
+  {y:"26 May",dailyVol:673.87,dailyTxn:31870},
+  {y:"26 Jun",dailyVol:827.85,dailyTxn:36844},
+  {y:"26 Jul",dailyVol:841.34,dailyTxn:36384},
+  {y:"26 Aug",dailyVol:923.86,dailyTxn:37677},
+  {y:"26 Sep",dailyVol:982.15,dailyTxn:37611},
+  {y:"26 Oct",dailyVol:890.96,dailyTxn:35097},
 ];
 
 const regionDist = [
@@ -93,7 +102,7 @@ function Tab0() {
     {label:"直接参与者",value:"194+",sub:"截至2026.4",color:N},
     {label:"间接参与者",value:"1,600+",sub:"覆盖121国",color:"#2e6b9e"},
     {label:"辐射机构",value:"5,000+",sub:"189国/地区",color:"#4a90c4"},
-    {label:"2025年处理额",value:"180万亿¥",sub:"~$25T · YoY+2.6%",color:R},
+    {label:"2025年处理额",value:"180万亿¥",sub:"历史年度值未复核；2026年10月20.492万亿元 / 807,230笔，1—10月约182.8万亿元",color:R},
   ];
   return <div>
     <div style={{display:"grid",gridTemplateColumns:"1fr 1fr",gap:8,marginBottom:12}}>
@@ -170,7 +179,7 @@ function Tab1() {
   return <div>
     <div style={{background:"white",borderRadius:10,padding:14,marginBottom:12,boxShadow:"0 2px 12px rgba(26,58,92,0.08)"}}>
       <h3 style={{color:N,fontSize:13,fontWeight:700,margin:"0 0 2px"}}>年处理金额（万亿元）</h3>
-      <p style={{color:"#8ba3b8",fontSize:9,margin:"0 0 8px"}}>2021-25 CAGR ~40% · CIPS官方 🟢</p>
+      <p style={{color:"#8ba3b8",fontSize:9,margin:"0 0 8px"}}>2021—25原年度数据与CAGR约40%保留历史口径，本轮未复算；不与2026年1—10月累计直接同比。</p>
       <ResponsiveContainer width="100%" height={200}>
         <BarChart data={volData} margin={{top:5,right:10,left:0,bottom:5}}>
           <CartesianGrid strokeDasharray="3 3" stroke="#e8eff7"/>
@@ -185,8 +194,8 @@ function Tab1() {
     </div>
 
     <div style={{background:"white",borderRadius:10,padding:14,marginBottom:12,boxShadow:"0 2px 12px rgba(26,58,92,0.08)"}}>
-      <h3 style={{color:N,fontSize:13,fontWeight:700,margin:"0 0 2px"}}>日均处理金额（亿元）</h3>
-      <p style={{color:"#8ba3b8",fontSize:9,margin:"0 0 8px"}}>2026.3月均920亿 · 较2月环比+48.5%</p>
+      <h3 style={{color:N,fontSize:13,fontWeight:700,margin:"0 0 2px"}}>日均处理金额（十亿元）</h3>
+      <p style={{color:"#8ba3b8",fontSize:9,margin:"0 0 8px"}}>2026.10日均8,909.6亿元，较9月-9.28%；两月均23个工作日。图中890.96十亿元=8,909.6亿元。2021—25原历史段未复核，不用于本次跨期增幅。</p>
       <ResponsiveContainer width="100%" height={200}>
         <AreaChart data={dailyAvg} margin={{top:5,right:10,left:0,bottom:5}}>
           <defs><linearGradient id="gC" x1="0" y1="0" x2="0" y2="1">
@@ -196,7 +205,7 @@ function Tab1() {
           <XAxis dataKey="y" tick={{fontSize:9,fill:N}}/>
           <YAxis tick={{fontSize:10,fill:N}}/>
           <Tooltip content={<TT/>}/>
-          <Area type="monotone" dataKey="dailyVol" stroke={R} strokeWidth={2.5} fill="url(#gC)" dot={{fill:R,r:4}} name="日均(亿¥)"/>
+          <Area type="monotone" dataKey="dailyVol" stroke={R} strokeWidth={2.5} fill="url(#gC)" dot={{fill:R,r:4}} name="日均(十亿¥)"/>
         </AreaChart>
       </ResponsiveContainer>
     </div>
@@ -217,9 +226,9 @@ function Tab1() {
     </div>
 
     <div style={{background:"linear-gradient(135deg,#1a3a5c,#2e5577)",borderRadius:10,padding:14,color:"#eaf1f7"}}>
-      <h3 style={{margin:"0 0 8px",fontSize:13,color:R,fontWeight:700}}>🏆 2026年3月 · 历史峰值</h3>
+      <h3 style={{margin:"0 0 8px",fontSize:13,color:R,fontWeight:700}}>🏆 2026年3月 · 原历史记录（峰值待复核）</h3>
       <div style={{display:"grid",gridTemplateColumns:"1fr 1fr 1fr",gap:6,marginBottom:10}}>
-        {[{v:"1.22万亿",s:"$178.5B",l:"单日峰值"},{v:"42,000",s:"笔",l:"单日笔数"},{v:"920亿",s:"$134B/日",l:"月均日处理"}].map((d,i)=>
+        {[{v:"1.22万亿",s:"$178.5B",l:"单日峰值"},{v:"42,000",s:"笔",l:"单日笔数"},{v:"9,204.6亿",s:"原$134B换算未复核",l:"3月日均处理"}].map((d,i)=>
           <div key={i} style={{textAlign:"center"}}>
             <div style={{fontSize:15,fontWeight:800,color:R}}>{d.v}</div>
             <div style={{fontSize:9,opacity:0.7}}>{d.s}</div>
@@ -227,7 +236,7 @@ function Tab1() {
           </div>
         )}
       </div>
-      <p style={{fontSize:10,lineHeight:1.7,margin:0,opacity:0.9}}>催化剂：伊朗冲突(2.28起)推动石油人民币结算激增。Atlantic Council：3月中下旬日处理量从$85-105B区间跃升至$130B+。</p>
+      <p style={{fontSize:10,lineHeight:1.7,margin:0,opacity:0.9}}>原研究将伊朗冲突与结算量增加联系；本轮官方总量不能识别石油用途或因果，暂不据此确认。原单日峰值1.22万亿元、42,000笔及美元换算仍待独立复核；月均已按官方表校正单位。</p>
       <p style={{fontSize:8,color:"rgba(234,241,247,0.5)",marginTop:4}}>SCMP · Disruption Banking · Atlantic Council 🟢🟡</p>
     </div>
   </div>;
@@ -433,8 +442,8 @@ function App() {
         </div>
         <p style={{margin:0,fontSize:10,color:"rgba(234,241,247,0.6)"}}>Cross-Border Interbank Payment System · 人民币国际化基础设施</p>
         <div style={{display:"flex",gap:4,marginTop:6,flexWrap:"wrap"}}>
-          <span style={{fontSize:9,padding:"2px 6px",background:"rgba(201,149,58,0.25)",color:R,borderRadius:4,border:"1px solid rgba(201,149,58,0.4)"}}>单日峰值 $178.5B</span>
-          <span style={{fontSize:9,padding:"2px 6px",background:"rgba(234,241,247,0.1)",color:"rgba(234,241,247,0.7)",borderRadius:4}}>194+直参 · 189国</span>
+          <span style={{fontSize:9,padding:"2px 6px",background:"rgba(201,149,58,0.25)",color:R,borderRadius:4,border:"1px solid rgba(201,149,58,0.4)"}}>原历史峰值 $178.5B · 待复核</span>
+          <span style={{fontSize:9,padding:"2px 6px",background:"rgba(234,241,247,0.1)",color:"rgba(234,241,247,0.7)",borderRadius:4}}>194+直参 · 189国（原历史值）</span>
         </div>
       </div>
     </div>
@@ -449,7 +458,7 @@ function App() {
     <div style={{padding:12}}>
       {tab===0&&<Tab0/>}{tab===1&&<Tab1/>}{tab===2&&<Tab2/>}{tab===3&&<Tab3/>}{tab===4&&<Tab4/>}
     </div>
-    <div style={{textAlign:"center",padding:"12px 0 20px",fontSize:10,color:"#a0b4c4"}}>黑森船长 · basealpha.ai</div>
+    <div style={{textAlign:"center",padding:"12px 0 20px",fontSize:10,color:"#a0b4c4"}}>黑森船长 · basealpha.ai<br/>运营数据观察期：2026年1—10月；核验：2026-11-28。<a href="https://www.cips.com.cn/kjjqgs/articleFileDir/2025-12/05/c1ed77e02af749fb87cfb17484f9efb6.pdf" target="_blank" rel="noopener noreferrer">CIPS官方中文原表</a> · <a href="https://www.cips.com.cn/kjjqgs/cipsfw/" target="_blank" rel="noopener noreferrer">当年统计入口</a>。首次公告日未标明，PDF路径年份不是观察期。其余年度、参与者、美元对比及制度叙述沿用原历史口径，未完成全表复核；CIPS处理额不是SWIFT货币份额。</div>
   </div>;
 }
 

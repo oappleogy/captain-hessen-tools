@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-11-24",
+  "last_updated": "2026-11-28",
   "next_update": "2026-12-10",
-  "data_window": "ONI: ASO 26; N34_SST: 18NOV2026; SOI: 30-day to 2026-11-08; MEI_V2: SO 2026 双月",
+  "data_window": "ONI: ASO 26; N34_SST: 18NOV2026; SOI: 30-day to 2026-11-22; MEI_V2: SO 2026 双月",
   "current_state": {
     "label": "El Niño Advisory",
     "alert": "El Niño Advisory",
@@ -75,28 +75,30 @@
       "code": "SOI",
       "name": "Southern Oscillation Index",
       "name_zh": "南方涛动指数",
-      "value": -14.4,
+      "value": -7.8,
       "unit": "",
-      "window": "30-day to 2026-11-08",
+      "window": "30-day to 2026-11-22",
       "trend": [
         -16.6,
-        -14.4
+        -14.4,
+        -7.8
       ],
       "thresholds": {
         "el_nino": -7,
         "la_nina": 7
       },
-      "note": "BoM 11月10日公告：截至11月8日30天SOI为-14.4，较此前已核验10月25日的-16.6负值减小，但仍低于-7；不能仅据两点宣称事件结束或确定地区降水。11月12日人工读取公告顶部当期摘要；不混用页面后部旧年份说明。",
-      "source": "BoM Southern Hemisphere Monitoring · 2026-11-10发布",
+      "note": "BoM 11月24日当期摘要：截至11月22日30天SOI升至-7.8，较11月8日-14.4负值减小，机构解释含季节性波动；大气指标仍支持厄尔尼诺，不能凭SOI回升宣称结束或直接给作物评分加减分。11月28日读取顶部摘要；不混用后部旧年份。",
+      "source": "BoM Southern Hemisphere Monitoring · 2026-11-24发布",
       "stale": false,
       "trend_labels": [
         "30-day to 2026-10-25",
-        "30-day to 2026-11-08"
+        "30-day to 2026-11-08",
+        "30-day to 2026-11-22"
       ],
       "source_url": "https://www.bom.gov.au/climate/enso/",
-      "announced_on": "2026-11-10",
-      "observation_end": "2026-11-08",
-      "checked_on": "2026-11-12"
+      "announced_on": "2026-11-24",
+      "observation_end": "2026-11-22",
+      "checked_on": "2026-11-28"
     },
     {
       "code": "MEI_V2",
@@ -278,9 +280,10 @@
   "quality_notes": [
     "11月诊断正文Niño3.4为+2.5°C，周度原表截至11月4日为+3.3°C；观察期及指标差异尚未释清，分别保留，不擅自认定换算关系。",
     "SOI、MEI各按原观察窗解读，不当作今日实时值；旧模型未重算。",
-    "原三分类概率未核验发布期；不拿79%或60%的强度预测填成三分类值。"
+    "原三分类概率未核验发布期；不拿79%或60%的强度预测填成三分类值。",
+    "11月28日：BoM 11月24日公告的相对Niño3.4为+2.67°C（截至11月22日），与NOAA周度绝对海温异常不是同一指标，不替换原N34_SST。NOAA原序列仍18NOV2026、CPC诊断仍11月12日；SOI新值不代表其他窗口同步变新。"
   ],
-  "observation_summary": "ONI: 2.46（ASO 26）；N34_SST: 3.3（18NOV2026）；SOI: -14.4（30-day to 2026-11-08）；MEI_V2: 2.53（SO 2026 双月）",
+  "observation_summary": "ONI: 2.46（ASO 26）；N34_SST: 3.3（18NOV2026）；SOI: -7.8（30-day to 2026-11-22）；MEI_V2: 2.53（SO 2026 双月）",
   "narrative_origin": "manual_review",
   "discussion_checked_on": "2026-11-13"
 }

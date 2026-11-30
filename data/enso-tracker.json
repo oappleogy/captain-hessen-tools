@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-11-28",
+  "last_updated": "2026-11-30",
   "next_update": "2026-12-10",
-  "data_window": "ONI: ASO 26; N34_SST: 18NOV2026; SOI: 30-day to 2026-11-22; MEI_V2: SO 2026 双月",
+  "data_window": "ONI: ASO 26; N34_SST: 25NOV2026; SOI: 30-day to 2026-11-22; MEI_V2: SO 2026 双月",
   "current_state": {
     "label": "El Niño Advisory",
     "alert": "El Niño Advisory",
@@ -45,16 +45,16 @@
       "code": "N34_SST",
       "name": "Niño 3.4 SST Anomaly",
       "name_zh": "Niño 3.4 区海温异常",
-      "value": 3.3,
+      "value": 3.4,
       "unit": "°C",
-      "window": "18NOV2026",
+      "window": "25NOV2026",
       "trend": [
-        3.2,
         3.3,
         3.4,
         3.3,
         3.2,
-        3.3
+        3.3,
+        3.4
       ],
       "thresholds": {
         "el_nino": 0.5,
@@ -62,12 +62,12 @@
       },
       "source": "NOAA CPC · 周度 OISST",
       "trend_labels": [
-        "14OCT2026",
         "21OCT2026",
         "28OCT2026",
         "04NOV2026",
         "11NOV2026",
-        "18NOV2026"
+        "18NOV2026",
+        "25NOV2026"
       ],
       "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/wksst9120.for"
     },
@@ -224,7 +224,7 @@
       "label": "观察南美作物、东南亚降水、北美冬季需求；影响并非确定"
     }
   ],
-  "last_checked_at": "2026-11-30T08:22:18+08:00",
+  "last_checked_at": "2026-11-30T16:37:01+08:00",
   "discussion_as_of": "2026-11-12",
   "discussion_source": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml",
   "forecast_as_of": null,
@@ -283,7 +283,7 @@
     "原三分类概率未核验发布期；不拿79%或60%的强度预测填成三分类值。",
     "11月28日：BoM 11月24日公告的相对Niño3.4为+2.67°C（截至11月22日），与NOAA周度绝对海温异常不是同一指标，不替换原N34_SST。NOAA原序列仍18NOV2026、CPC诊断仍11月12日；SOI新值不代表其他窗口同步变新。"
   ],
-  "observation_summary": "ONI: 2.46（ASO 26）；N34_SST: 3.3（18NOV2026）；SOI: -7.8（30-day to 2026-11-22）；MEI_V2: 2.53（SO 2026 双月）",
+  "observation_summary": "ONI: 2.46（ASO 26）；N34_SST: 3.4（25NOV2026）；SOI: -7.8（30-day to 2026-11-22）；MEI_V2: 2.53（SO 2026 双月）",
   "narrative_origin": "manual_review",
   "discussion_checked_on": "2026-11-13"
 }

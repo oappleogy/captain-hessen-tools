@@ -23,8 +23,8 @@
       ],
       "cadence": "weekly",
       "baseline_as_of": "2026-05-15",
-      "last_checked": "2026-11-24",
-      "last_research_update": "2026-11-24",
+      "last_checked": "2026-11-30",
+      "last_research_update": "2026-11-30",
       "next_due": "2026-10-12",
       "review_state": "partial",
       "owner": "专题维护",
@@ -280,6 +280,21 @@
               "date": "2026-11-17"
             }
           ]
+        },
+        {
+          "date": "2026-11-30",
+          "title": "原Agility两行补成本证据：未来高毛利不是当期盈利",
+          "body": "修订S-1原文补入v4约12.5万美元BOM，以及1—9月营业成本578.30万、毛亏损542.22万美元。BOM不含完整部署运维成本；约1.1年回本、五年RaaS收入及高毛利路径仍属规划假设，设计产能不作产量。增强成本可核性，但不改变尚未证明规模盈利的判断；客户本期有效工时、验收和供应商归属收入仍待，117家评分不变。",
+          "event_date": null,
+          "announced_on": "2026-11-16",
+          "source_period": "BOM为申报时厂商口径、精确测量日未知；财务2026年1—9月；回本/毛利为未来假设",
+          "sources": [
+            {
+              "title": "Agility 11月16日S-1/A：Business第65—68页、九个月财务F-69；仅这些段落与表格",
+              "url": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026120842/ea0312344-s1a1_agility.htm",
+              "date": "2026-11-16"
+            }
+          ]
         }
       ],
       "checks": [
@@ -300,6 +315,10 @@
               "url": "https://www.bmwgroup.com/en/news/general/2026/humanoid-robot-in-leipzig.html"
             }
           ]
+        },
+        {
+          "date": "2026-11-30",
+          "result": "周一读取Agility 11月16日S-1/A商业经济性、成本及九个月报表指定段落，非全申报全文；官网近期发布目录未提供可替代原窗口的新客户工时。BMW/Atlas线索未获得新的已验收经营证据，不把检索无命中当未发生。原两行补证，其他八行/117评分和10月12日积压保持。"
         }
       ]
     },
@@ -1720,8 +1739,8 @@
       ],
       "cadence": "weekly",
       "baseline_as_of": "2026-05",
-      "last_checked": "2026-11-23",
-      "last_research_update": "2026-11-16",
+      "last_checked": "2026-11-30",
+      "last_research_update": "2026-11-30",
       "next_due": "2026-10-12",
       "review_state": "partial",
       "owner": "专题维护",
@@ -1856,6 +1875,21 @@
               "date": "2026-11-04"
             }
           ]
+        },
+        {
+          "date": "2026-11-30",
+          "title": "康宁原产业链字段补Q3收入与现金口径",
+          "body": "Corning原卡片补光通信分部收入23.79亿、分部净利5.32亿美元及企业网络增速。集团经营现金减现金Capex为5.16亿，公司调整后自由现金流6.61亿另含换算收益合约等现金，不能互换或全归光通信。证据增强需求兑现，但未拆FAU/CPO收入、验收和良率，Senko及旧等级保留；没有增加平行表。",
+          "event_date": null,
+          "announced_on": "2026-10-27",
+          "source_period": "2026Q3，2026-07-01至09-30；10月27日公告，11月30日补核，非今日业绩",
+          "sources": [
+            {
+              "title": "Corning 10月27日Q3公告：分部表、现金流表及非GAAP调节表",
+              "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474126000273/glw-20261027xex99xq32026.htm",
+              "date": "2026-10-27"
+            }
+          ]
         }
       ],
       "checks": [
@@ -1868,6 +1902,10 @@
               "url": "https://investor.lumentum.com/financial-news-releases/news-details/2026/Lumentum-Announces-First-Quarter-of-Fiscal-Year-2027-Financial-Results/default.aspx"
             }
           ]
+        },
+        {
+          "date": "2026-11-30",
+          "result": "周一补康宁Q3原分部、现金流及非GAAP调节表，SEC网页通道可读但本机curl403，读取范围如来源标题，不冒称下载成功或完整读10-Q。Lumentum/Coherent原财季不重填，产品拆分/验收/良率仍待，10月12日截止不延后。"
         }
       ]
     },
@@ -2611,8 +2649,8 @@
       ],
       "cadence": "monthly",
       "baseline_as_of": "2026-06-11",
-      "last_checked": "2026-11-28",
-      "last_research_update": "2026-11-28",
+      "last_checked": "2026-11-30",
+      "last_research_update": "2026-11-30",
       "next_due": "2026-11-13",
       "review_state": "partial",
       "owner": "专题维护",
@@ -2743,6 +2781,21 @@
           ],
           "event_date": "2026-11-22",
           "announced_on": "2026-11-24"
+        },
+        {
+          "date": "2026-11-30",
+          "title": "原周度海温卡推进至11月25日，正式诊断不随之改日",
+          "body": "NOAA原序列Niño3.4周度海温异常为+3.4°C，窗口25NOV2026，替换原18NOV的+3.3并同步六周趋势。只是同一指标新周观测，不将0.1度变化直接转作作物评分。CPC诊断仍11月12日；ONI ASO26、MEI SO2026、SOI截至11月22日的30天窗分别保留，区域降水与作物核验未完成。",
+          "event_date": "2026-11-25",
+          "announced_on": null,
+          "source_period": "NOAA周度序列以2026-11-25标记；文件未列独立公告日，11月30日实际读取",
+          "sources": [
+            {
+              "title": "NOAA CPC原始周度Niño区域海温序列",
+              "url": "https://www.cpc.ncep.noaa.gov/data/indices/wksst9120.for",
+              "date": "2026-11-30"
+            }
+          ]
         }
       ],
       "checks": [
@@ -4029,7 +4082,7 @@
       ],
       "cadence": "weekly",
       "baseline_as_of": "2026-10-15已审计快照",
-      "last_checked": "2026-11-24",
+      "last_checked": "2026-11-30",
       "last_research_update": null,
       "next_due": "2026-10-19",
       "review_state": "pipeline",
@@ -4105,6 +4158,10 @@
         {
           "date": "2026-11-24",
           "result": "HTTP可读且与main一致，但generated_at/last_observation_at仍10月14日，历史覆盖约8.78%；不把网站日期当采集恢复，未代跑或填造缺失，研究日和截止不动。"
+        },
+        {
+          "date": "2026-11-30",
+        "result": "周一实际回读公开summary并对照当前公开版本的audit：观察仍10月14日，完整回溯40702/463417约8.78%，queries_complete=false。未取得新采集产物，原始回补及固定队列抽样未完成；不将十月/十一月写成完整月报，不改研究日或10月19日截止。"
         }
       ]
     }

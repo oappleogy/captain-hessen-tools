@@ -1,5 +1,5 @@
 window.X402_DATA = {
-  "generated_utc": "2026-11-30T01:20:06.821372Z",
+  "generated_utc": "2026-12-01T01:20:08.396044Z",
   "source": "x402.org / AgentEconomy Dune aggregation / BaseAlpha Research",
   "market_30d": {
     "transactions": 75410000,
@@ -11,9 +11,9 @@ window.X402_DATA = {
     "window": "rolling_30_days"
   },
   "cumulative": {
-    "transactions": 208479111,
-    "volume_usd": 43829076.0,
-    "as_of": "2026-11-29T04:30:24.897668Z",
+    "transactions": 208978896,
+    "volume_usd": 43868806.0,
+    "as_of": "2026-11-30T04:59:46.594688Z",
     "facilitators_tracked": 18,
     "source": "agenteconomy.to / Dune queries"
   },
@@ -124,10 +124,10 @@ window.X402_DATA = {
     },
     {
       "date": "2026-11-01",
-      "transactions": 208479111,
-      "volume_usd": 43829076.0,
-      "period_transactions": 12516731,
-      "period_volume_usd": 1551269.0,
+      "transactions": 208978896,
+      "volume_usd": 43868806.0,
+      "period_transactions": 13016516,
+      "period_volume_usd": 1590999.0,
       "kind": "monthly_backfill"
     }
   ],
@@ -761,13 +761,15 @@ window.X402_DATA = {
       "transactions": 208479111,
       "volume_usd": 43829076.0,
       "kind": "daily_snapshot"
+    },
+    {
+      "date": "2026-12-01",
+      "transactions": 208978896,
+      "volume_usd": 43868806.0,
+      "kind": "daily_snapshot"
     }
   ],
   "daily_activity": [
-    {
-      "day": "2026-09-30",
-      "txs": 256414
-    },
     {
       "day": "2026-10-01",
       "txs": 243293
@@ -1003,6 +1005,10 @@ window.X402_DATA = {
     {
       "day": "2026-11-28",
       "txs": 504476
+    },
+    {
+      "day": "2026-11-29",
+      "txs": 478571
     }
   ],
   "market_24h": {
@@ -1010,10 +1016,10 @@ window.X402_DATA = {
     "volume_usd": 46025.86
   },
   "scan_30d": {
-    "transactions": 8071814,
-    "volume_usd": 2096834.87,
-    "buyers": 41885,
-    "sellers": 14298
+    "transactions": 8201666,
+    "volume_usd": 2170146.88,
+    "buyers": 41732,
+    "sellers": 13952
   },
   "leader": {
     "name": "BlockRun",

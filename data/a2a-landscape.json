@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "as_of": "2026-11-30",
-  "last_checked_at": "2026-11-30T04:24:15.643808+00:00",
+  "as_of": "2026-12-01",
+  "last_checked_at": "2026-12-01T04:27:34.273969+00:00",
   "coverage_note": "首轮公开证据基线；持续扩展，不代表穷尽全市场。成熟度是研究归类，不是认证或投资评级。",
   "summary": "通信与接入已有可用组件；跨组织信任、任务交付和支付后的责任闭环，是判断基础设施成色的关键。",
   "layers": [
@@ -434,18 +434,19 @@
       "stage": "规范已发布",
       "capability": "通过 HTTP 402 请求付费访问数字服务。",
       "source": "https://x402.org/",
-      "gap": "官方CHANGELOG列明批量结算签名修复版本：TS EVM/Go 2.32.0、Python 2.29.0；公告字段仍为空，实际部署、真实损失及跨SDK实测待查。",
+      "gap": "官方CHANGELOG列明批量结算签名修复版本：TS EVM/Go 2.32.0、Python 2.29.0；公告字段仍为空，实际部署、真实损失及跨SDK实测待查。 Go退款重试修复依赖PendingStore；空配置保留旧行为，TTL与并发边界待实测。",
       "scope": "核心",
       "related": [
         "coinbase",
         "nevermined"
       ],
-      "checked_at": "2026-11-30",
+      "checked_at": "2026-12-01",
       "adoption": "历史官网统计不等于真实Agent需求；11月6日官网读取未见旧交易面板，当前规模仍待独立核验。基金会成员不等于付费客户。",
       "participant": "x402 Foundation / Linux Foundation；Coinbase贡献协议",
       "extension_source": "https://github.com/google-agentic-commerce/a2a-x402/blob/main/spec/v0.2/spec.md",
       "governance_source": "https://x402.org/linux-foundation-announces-operational-launch-of-x402-foundation-to-standardize-internet-native-payments-for-ai-agents-and-applications/",
-      "security_source": "https://github.com/x402-foundation/x402/security/advisories/GHSA-5cgh-j82v-jvrj"
+      "security_source": "https://github.com/x402-foundation/x402/security/advisories/GHSA-5cgh-j82v-jvrj",
+      "refund_source": "https://github.com/x402-foundation/x402/pull/4357"
     },
     {
       "id": "coinbase",
@@ -1574,9 +1575,20 @@
       "layer": "payment",
       "source": "https://github.com/x402-foundation/x402/security/advisories/GHSA-5cgh-j82v-jvrj",
       "question": "11月30日读官方CHANGELOG确认TS EVM/Go 2.32.0、Python 2.29.0列修复；继续核验包内容、部署覆盖与实际损失，Java正式包发布待查。"
+    },
+    {
+      "name": "x402 Go退款超时恢复",
+      "layer": "payment",
+      "source": "https://github.com/x402-foundation/x402/pull/4357",
+      "question": "PR4357已合并并列入Go2.32.0 changelog；检查PendingStore配置、5分钟TTL及并发边界、实际部署。TS/Python同类问题在当时PR中留作后续，不能据此断言当前仍未修复。"
     }
   ],
   "checks": [
+    {
+      "date": "2026-12-01",
+      "status": "部分核验",
+      "note": "部分核验：对照11月30日并检索近7天，读x402 Go退款PR4357（11月20日合并）。超时后重试需先核对原退款交易；可选PendingStore为空仍保留旧行为，过期及并发边界待验证。其他队列未全量覆盖。"
+    },
     {
       "date": "2026-11-30",
       "status": "部分核验",
@@ -1850,7 +1862,7 @@
       "now": "已有用户确认后完成真实机票付款出票的合作案例；普遍开放与退改签仍待验证。",
       "status": "已有授权和付款方案",
       "gap": "预算怎么算、授权怎么撤回、失败会不会重复扣款，仍需逐项验证。",
-      "next": "像给代付卡设规则：需要实测单笔与累计预算、收款方限制、撤销延迟，以及管理员能否改掉限制。",
+      "next": "像给代付卡设规则：需要实测单笔与累计预算、收款方限制、撤销延迟，以及管理员能否改掉限制。 退款超时要先查原交易再重试；Go工具已有修复，但配置、过期与并发边界还需实测。",
       "projects": [
         "ap2",
         "x402",

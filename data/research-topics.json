@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "inventory_checked_at": "2026-11-28",
+  "inventory_checked_at": "2026-12-01",
   "timezone": "Asia/Shanghai",
   "rules": [
     "巡检日期不等于研究更新日期；数据观察期不等于公告日期。",
@@ -652,7 +652,7 @@
       ],
       "cadence": "weekly",
       "baseline_as_of": "2026-09-24",
-      "last_checked": "2026-11-28",
+      "last_checked": "2026-12-01",
       "last_research_update": "2026-11-03",
       "next_due": "2026-11-06",
       "review_state": "partial",
@@ -800,6 +800,10 @@
         {
           "date": "2026-11-28",
           "result": "HTTP回读仍为W46、asOf11月13日23:59CST；未见11月20日W47及27日W48的新产物。不把HTTP可访问当持续更新成功，不代跑、不新建任务，原截止和研究日保留。"
+        },
+        {
+          "date": "2026-12-01",
+          "result": "线上仍W46/asOf11月13日23:59CST；未见W47、W48、W49新产物。只验收公开产物，未代跑或新建独立任务；旧观察期及积压不延后。"
         }
       ]
     },
@@ -941,8 +945,8 @@
       ],
       "cadence": "quarterly",
       "baseline_as_of": "2026-06-24",
-      "last_checked": "2026-11-24",
-      "last_research_update": "2026-11-23",
+      "last_checked": "2026-12-01",
+      "last_research_update": "2026-12-01",
       "next_due": "2026-10-09",
       "review_state": "partial",
       "owner": "专题维护",
@@ -1130,6 +1134,26 @@
               "date": "2026-07-22"
             }
           ]
+        },
+        {
+          "date": "2026-12-01",
+          "title": "Bloom正式季报补开票桥接，收入不等于回款",
+          "body": "正式10-Q附注3补核：Q3合同资产期初428.298，期初余额中转应收33.539，新增已确认但期末未开票463.887，期末858.646百万美元；转应收不等于收现金。9M经营现金272.895、现金购置固定资产231.310百万，简单相减41.585，不是Q3或公司调整后FCF。Q3原单季经营现金-27.147百万及原现金变动口径保留。 客户逐单验收、期末合同资产后续实际回款、取消赔偿及机构一致预期仍未核全。10-Q为正式提交的未经审计报表；本次仅读损益、现金流、附注3和相关MD&A，不称全篇或合同全文已读。 证据增强现金兑现约束，不改变旧超预期评分或估值。",
+          "source_period": "Q3 7—9月合同资产；9M 1—9月现金；10月22日提交；12月1日补读",
+          "event_date": "2026-09-30",
+          "announced_on": "2026-10-22",
+          "sources": [
+            {
+              "title": "Bloom Q3 10-Q：损益、现金流及附注3合同资产表（非全篇）",
+              "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm",
+              "date": "2026-10-22"
+            },
+            {
+              "title": "SEC申报封面：10月22日提交、报告期9月30日",
+              "url": "https://www.sec.gov/Archives/edgar/data/1664703/0001628280-26-066931-index.htm",
+              "date": "2026-10-22"
+            }
+          ]
         }
       ],
       "checks": [
@@ -1212,8 +1236,8 @@
       ],
       "cadence": "monthly",
       "baseline_as_of": "2026-05",
-      "last_checked": "2026-11-24",
-      "last_research_update": "2026-11-24",
+      "last_checked": "2026-12-01",
+      "last_research_update": "2026-12-01",
       "next_due": "2026-11-11",
       "review_state": "partial",
       "owner": "专题维护",
@@ -1288,6 +1312,26 @@
               "date": "2026-10-08"
             }
           ]
+        },
+        {
+          "date": "2026-12-01",
+          "title": "董事会资本预算补回原说明，不当已实现产能",
+          "body": "11月10日董事会批准约409.267亿美元资本预算，用于先进制程、先进封装/成熟及特殊制程、厂房设施，以及2027年研发、维持性资本和资本化租赁资产。这是预算批准，不是2026年现金Capex实付、CoWoS专属预算或已投产产能；不能与全年Capex指引直接相加。 增强长期扩产投入意愿证据，不能确认交付、良率或瓶颈缓解。官方日历安排12月10日发布11月营收；尚未有本次入口可核的11月实值，保留10月值和旧产能/配额。",
+          "source_period": "11月10日预算决议；含2027用途；12月1日补核",
+          "event_date": "2026-11-10",
+          "announced_on": "2026-11-10",
+          "sources": [
+            {
+              "title": "TSMC 11月10日董事会决议，资本预算第3项",
+              "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000797/tsm-boardx202611xx.htm",
+              "date": "2026-11-10"
+            },
+            {
+              "title": "TSMC官方财务日历（时间可能调整）",
+              "url": "https://investor.tsmc.com/english/financial-calendar",
+              "date": "2026-12-01"
+            }
+          ]
         }
       ],
       "checks": [
@@ -1324,7 +1368,7 @@
       ],
       "cadence": "quarterly",
       "baseline_as_of": "2026-05",
-      "last_checked": "2026-11-24",
+      "last_checked": "2026-12-01",
       "last_research_update": "2026-11-23",
       "next_due": "2026-10-13",
       "review_state": "partial",
@@ -1491,6 +1535,17 @@
               "date": "2026-11-24"
             }
           ]
+        },
+        {
+          "date": "2026-12-01",
+          "result": "SEC当前返回8份13F-HR、无13F-HR/A、files为空；最新仍11月16日申报、观察期9月30日。仅核本次清单范围，23行及Q2比较不重复写新研究；公司行动、早期季度及期权条款未完成，原截止保留。",
+          "sources": [
+            {
+              "title": "SEC当前申报清单",
+              "url": "https://data.sec.gov/submissions/CIK0002045724.json",
+              "date": "2026-12-01"
+            }
+          ]
         }
       ]
     },
@@ -1609,9 +1664,9 @@
       ],
       "cadence": "daily",
       "baseline_as_of": "2026-10-08",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "last_research_update": null,
-      "next_due": "2026-12-01",
+      "next_due": "2026-12-02",
       "review_state": "pipeline",
       "owner": "既有A2A任务",
       "schedule": {
@@ -1728,6 +1783,10 @@
         {
           "date": "2026-11-30",
           "result": "中断后恢复发布前重新回读：11月30日04:24:15UTC独立产物已上线，与最新主分支逐字匹配。仅验收实际产物及发布，下次日检查12月1日，研究日不变；不重复执行独立任务。"
+        },
+        {
+          "date": "2026-12-01",
+          "result": "12月1日04:27:34UTC独立产物已上线，与最新origin/main逐字匹配；当期为x402 Go退款PR部分核验。只验收运行/发布，不重复研究或创建任务；研究日不变，日检查推进12月2日。"
         }
       ]
     },
@@ -1922,7 +1981,7 @@
       ],
       "cadence": "quarterly",
       "baseline_as_of": "2026-04",
-      "last_checked": "2026-11-24",
+      "last_checked": "2026-12-01",
       "last_research_update": "2026-11-24",
       "next_due": "2026-10-13",
       "review_state": "partial",
@@ -2072,6 +2131,17 @@
               "date": "2026-10-29"
             }
           ]
+        },
+        {
+          "date": "2026-12-01",
+          "result": "回读Amazon Q3公告：2026现金Capex指引约2200亿美元，单季经营现金42422、购置77259、处置/激励1381百万，与原字段一致。仅Amazon对应财务段复核，未完成全公司建设/合同/租赁核验；原研究日和压力模型不变，不把检索未覆盖写成没有新增。",
+          "sources": [
+            {
+              "title": "Amazon Q3官方公告与现金流表",
+              "url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/",
+              "date": "2026-10-29"
+            }
+          ]
         }
       ]
     },
@@ -2083,7 +2153,7 @@
       ],
       "cadence": "quarterly",
       "baseline_as_of": "2026-03",
-      "last_checked": "2026-11-24",
+      "last_checked": "2026-12-01",
       "last_research_update": "2026-11-24",
       "next_due": "2026-10-13",
       "review_state": "partial",
@@ -2248,6 +2318,17 @@
             },
             {
               "title": "Amazon Q3",
+              "url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/",
+              "date": "2026-10-29"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-01",
+          "result": "回读Amazon Q3公告：2026现金Capex指引约2200亿美元，单季经营现金42422、购置77259、处置/激励1381百万，与原字段一致。仅Amazon对应财务段复核，未完成全公司建设/合同/租赁核验；原研究日和压力模型不变，不把检索未覆盖写成没有新增。",
+          "sources": [
+            {
+              "title": "Amazon Q3官方公告与现金流表",
               "url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/",
               "date": "2026-10-29"
             }
@@ -2573,8 +2654,8 @@
       ],
       "cadence": "weekly",
       "baseline_as_of": "2026-04",
-      "last_checked": "2026-11-24",
-      "last_research_update": "2026-10-08",
+      "last_checked": "2026-12-01",
+      "last_research_update": "2026-12-01",
       "next_due": "2026-10-13",
       "review_state": "partial",
       "owner": "专题维护",
@@ -2598,6 +2679,31 @@
               "title": "EIA 十月短期能源展望",
               "url": "https://www.eia.gov/outlooks/steo/report/",
               "date": "2026-10-06"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-01",
+          "title": "补日本LNG库存及燃料余力反证，不推断晶圆厂停产",
+          "body": "11月22日发电用LNG库存182万吨，较前周减少10万吨；11月25日METI公布，由JOGMEC 11月30日周报转述。本次METI原PDF返回403，未读原图。是全国发电用口径，不是全用途库存或晶圆厂库存天数。 OCCTO 11月27日预测：11月28日—12月4日各区块燃料kWh余力率至少30%，12月5—11日至少24%；12月12日—2027年1月28日严寒情景最低余力3235百万kWh。它包含计划采购、消耗及跨区互济假设，不是当前实存电量、瞬时kW备用率或供电保证。 库存下降值得跟踪，但当前官方燃料预测削弱立即缺电推断；采购延误、需求及基荷机组停运仍是风险。企业库存、停产概率、替代成本和原权重未重估。",
+          "source_period": "库存11月22日；公告11月25日/周报30日；预测发布27日、覆盖11月28日至2027年1月28日",
+          "event_date": "2026-11-22",
+          "announced_on": "2026-11-25",
+          "sources": [
+            {
+              "title": "JOGMEC 11月30日周报：转述METI 11月25日库存公布",
+              "url": "https://journal.jogmec.go.jp/oilgas/nglng/index.html",
+              "date": "2026-11-30"
+            },
+            {
+              "title": "OCCTO 11月27日燃料余力预测，第1页原图",
+              "url": "https://www.occto.or.jp/assets/institution/shiji/261113_jukyukakunin/261127_kWh.pdf",
+              "date": "2026-11-27"
+            },
+            {
+              "title": "OCCTO 11月27日未来两周燃料余力率，第1页原图",
+              "url": "https://www.occto.or.jp/assets/institution/shiji/261113_jukyukakunin/261127_kWh_kanri.pdf",
+              "date": "2026-11-27"
             }
           ]
         }
@@ -2649,7 +2755,7 @@
       ],
       "cadence": "monthly",
       "baseline_as_of": "2026-06-11",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "last_research_update": "2026-11-30",
       "next_due": "2026-11-13",
       "review_state": "partial",
@@ -2896,6 +3002,10 @@
         {
           "date": "2026-11-28",
           "result": "逐个重取NOAA原文件，未见25NOV周值；不伪造最新周数据。BoM本机403、网页通道顶部当期摘要可读；仅SOI新增，CPC正式诊断和原概率/评分保留，地区验证积压不后移。"
+        },
+        {
+          "date": "2026-12-01",
+          "result": "回读CPC及NOAA三序列：正式诊断11月12日、下期12月10日；ONI ASO26=2.46、周SST25NOV2026=3.4、MEI SO26=2.53，与原字段一致。SOI仍保留11月24日发布/30天至11月22日的旧核验，本轮未重读BoM；不刷新研究日、指标窗口或区域作物评分。"
         }
       ]
     },
@@ -4082,7 +4192,7 @@
       ],
       "cadence": "weekly",
       "baseline_as_of": "2026-10-15已审计快照",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "last_research_update": null,
       "next_due": "2026-10-19",
       "review_state": "pipeline",
@@ -4161,7 +4271,11 @@
         },
         {
           "date": "2026-11-30",
-        "result": "周一实际回读公开summary并对照当前公开版本的audit：观察仍10月14日，完整回溯40702/463417约8.78%，queries_complete=false。未取得新采集产物，原始回补及固定队列抽样未完成；不将十月/十一月写成完整月报，不改研究日或10月19日截止。"
+          "result": "周一实际回读公开summary并对照当前公开版本的audit：观察仍10月14日，完整回溯40702/463417约8.78%，queries_complete=false。未取得新采集产物，原始回补及固定队列抽样未完成；不将十月/十一月写成完整月报，不改研究日或10月19日截止。"
+        },
+        {
+          "date": "2026-12-01",
+          "result": "线上summary仍10月14日产物，本次未恢复原始采集或完成新样本核验；历史覆盖不能当11月完整样本，研究日和原截止不变。"
         }
       ]
     }

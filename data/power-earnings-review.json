@@ -2,8 +2,8 @@
   "schema_version": 1,
   "kind": "earnings",
   "title": "供电链财报记录：原公司字段的数据来源",
-  "checked_on": "2026-11-23",
-  "scope": "六家公司、十条财季记录。此次只补GEV Q3精确财务、同口径现金差分及RPO兑现条件；其余行保留原核验日。单位百万美元，EPS美元/股；原评分、机构一致预期及估值未重算。",
+  "checked_on": "2026-12-01",
+  "scope": "六家公司、十条财季记录。本轮只补BE Q3正式10-Q合同资产流转与9M现金；其余九行保留原核验日。单位百万美元，EPS美元/股；原评分、机构一致预期及估值未重算。",
   "columns": [
     {
       "key": "label",
@@ -178,12 +178,12 @@
     },
     {
       "id": "BE-2026Q3",
-      "label": "BE · Bloom Energy（Q3初步）",
+      "label": "BE · Bloom Energy（Q3）",
       "period_end": "2026-09-30",
       "period": "2026-07-01至2026-09-30",
       "announced": "2026-10-22",
-      "checked_on": "2026-10-23",
-      "stage": "公司初步、未经审计季度实际；非完整10-Q",
+      "checked_on": "2026-12-01",
+      "stage": "正式提交10-Q；未经审计季度实际；本次仅核指定财务/合同段",
       "currency": "USD",
       "unit": "million",
       "revenue_musd": 1235.837,
@@ -195,17 +195,42 @@
       "contract_assets_cashflow_musd": -430.348,
       "accounts_receivable_cashflow_musd": -175.235,
       "deferred_revenue_customer_deposits_cashflow_musd": 309.333,
-      "known": "单季经营现金流-27.147百万美元；应收与合同资产分别占用175.235/430.348百万，递延收入及定金贡献309.333百万。原表千美元已除1000。",
+      "known": "正式10-Q附注3补核：Q3合同资产期初428.298，期初余额中转应收33.539，新增已确认但期末未开票463.887，期末858.646百万美元；转应收不等于收现金。9M经营现金272.895、现金购置固定资产231.310百万，简单相减41.585，不是Q3或公司调整后FCF。原公告单季经营现金-27.147百万；应收与合同资产分别占用175.235/430.348百万，递延收入及定金贡献309.333百万，保留原单季口径。",
       "guidance": "全年收入4400—4600百万美元、非GAAP EPS 3.10—3.40是10月22日指引，不是实现值。",
-      "unknown": "结果为初步且未经审计；合同资产转回款、客户验收、取消条款与机构一致预期仍未核全。",
-      "impact": "收入增长不代表现金同步回收。相较Q2正现金流，本季营运资本压力增加；继续验证回款，不据收入增速上调旧全链评分。",
+      "unknown": "客户逐单验收、期末合同资产后续实际回款、取消赔偿及机构一致预期仍未核全。10-Q为正式提交的未经审计报表；本次仅读损益、现金流、附注3和相关MD&A，不称全篇或合同全文已读。",
+      "impact": "正式报表补强收入增长证据，但大量已确认收入仍未开票，开票不等于回款；现金兑现约束增强，不据此上调原评分。",
       "sources": [
         {
           "title": "Bloom Q3官方初步业绩及单季现金流表",
           "url": "https://investor.bloomenergy.com/press-releases/press-release-details/2026/Bloom-Energy-Reports-Record-Third-Quarter-2026-Financial-Results-and-Raises-Full-Year-2026-Guidance/default.aspx",
           "date": "2026-10-22"
+        },
+        {
+          "title": "Bloom Q3 10-Q：损益、现金流及附注3合同资产表（非全篇）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm",
+          "date": "2026-10-22"
+        },
+        {
+          "title": "SEC申报封面：10月22日提交、报告期9月30日",
+          "url": "https://www.sec.gov/Archives/edgar/data/1664703/0001628280-26-066931-index.htm",
+          "date": "2026-10-22"
         }
-      ]
+      ],
+      "contract_assets_rollforward_musd": {
+        "period": "2026-07-01至2026-09-30",
+        "opening": 428.298,
+        "opening_assets_transferred_to_receivables": 33.539,
+        "revenue_recognized_unbilled_at_period_end": 463.887,
+        "closing": 858.646,
+        "collection_status": "转应收不等于收到现金"
+      },
+      "nine_month_cash_musd": {
+        "period": "2026-01-01至2026-09-30",
+        "operating_cash_flow": 272.895,
+        "purchases_of_property_plant_equipment": 231.31,
+        "simple_difference": 41.585,
+        "definition": "经营现金减现金购置固定资产；非单季、非调整后FCF"
+      }
     },
     {
       "id": "VRT-2026Q3",
@@ -443,5 +468,5 @@
     "各公司自由现金流及非GAAP调整定义不同，不能未经调节直接比较利润质量。",
     "各公司旧行保留当时未知项和各自核验日，后续已补结果另列新行；其余公司、完整现金来源与预期差仍待核。"
   ],
-  "last_updated": "2026-11-10"
+  "last_updated": "2026-12-01"
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-01",
-  "last_checked_at": "2026-12-01T04:27:34.273969+00:00",
+  "as_of": "2026-12-02",
+  "last_checked_at": "2026-12-02T02:10:23.627111+00:00",
   "coverage_note": "首轮公开证据基线；持续扩展，不代表穷尽全市场。成熟度是研究归类，不是认证或投资评级。",
   "summary": "通信与接入已有可用组件；跨组织信任、任务交付和支付后的责任闭环，是判断基础设施成色的关键。",
   "layers": [
@@ -1581,9 +1581,20 @@
       "layer": "payment",
       "source": "https://github.com/x402-foundation/x402/pull/4357",
       "question": "PR4357已合并并列入Go2.32.0 changelog；检查PendingStore配置、5分钟TTL及并发边界、实际部署。TS/Python同类问题在当时PR中留作后续，不能据此断言当前仍未修复。"
+    },
+    {
+      "name": "AWS AgentCore Payments",
+      "layer": "payment",
+      "source": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/payments-process-payment.html",
+      "question": "12月2日读流程文档：区分钱包与AWS_BILLING_X402，后者针对Marketplace卖家报价并需要Billing connector。准入、地区、定价、退款及真实采用待核验，暂不计入已核实项目。"
     }
   ],
   "checks": [
+    {
+      "date": "2026-12-02",
+      "status": "部分核验",
+      "note": "部分核验：对照12月1日并检索近7天，读AWS AgentCore支付流程：稳定币钱包x402/MPP与AWS账单x402分开；账单通道针对AWS Marketplace卖家报价，不等于任意商家付款。准入、费用、退款、真实采用进入队列；其他项目未全量复核。"
+    },
     {
       "date": "2026-12-01",
       "status": "部分核验",
@@ -2035,7 +2046,7 @@
       "model": "按成功处理笔数或交易额；另有网络等费用",
       "judgment": "可量化单价，规模待证明",
       "moat": "可靠结算、合规接入、风控与分发",
-      "evidence": "Coinbase 2026-03-11 公告：每月前 1,000 笔免费，之后 $0.001 / 笔（该 facilitator 服务口径）；Circle 2026-04-29 的免逐笔 gas 描述不等于零总费用，最低付款金额不作收费单价，完整费用待核验。 2026-11-03核验Coinbase Q3财报第14页：CDP TPV排除x402，不能代表Agent支付量，更不是Agent收入或利润。 P2Flux文档（2026-11-04核验）：逐笔结算收max(1%, $0.003)，预付批量模式3%；模式口径不同，不能当作行业统一费率。 Alchemy AgentPay价目（2026-11-08核验）：Growth每月$20含2万请求，超量$1.50/千请求；Free仅测试资金100请求/月。请求不等于成功交易，此处不是支付网络等全部费用或净收入。 2026-11-13核验PayAI：按网络每笔消耗积分，1美元=1000积分，首次1000积分免费；网络gas加价每日更新，不按金额抽成。动态单价表未加载，不能套用单一费率估收入。 2026-11-23核验Stripe机器支付：卡最低0.50美元，稳定币最低0.01 USDC；MPP会话可按更小增量计费但最低结算0.01 USDC。这是金额门槛，不是服务费率。 11月24日补核MPP会话：不足一分结算尾数会被舍弃，应区分计量收入与实际入账；示例单价不是平台统一费率。 批量结算凭证验证通过不等于已入账；本轮安全公告未披露实际损失金额。",
+      "evidence": "Coinbase 2026-03-11 公告：每月前 1,000 笔免费，之后 $0.001 / 笔（该 facilitator 服务口径）；Circle 2026-04-29 的免逐笔 gas 描述不等于零总费用，最低付款金额不作收费单价，完整费用待核验。 2026-11-03核验Coinbase Q3财报第14页：CDP TPV排除x402，不能代表Agent支付量，更不是Agent收入或利润。 P2Flux文档（2026-11-04核验）：逐笔结算收max(1%, $0.003)，预付批量模式3%；模式口径不同，不能当作行业统一费率。 Alchemy AgentPay价目（2026-11-08核验）：Growth每月$20含2万请求，超量$1.50/千请求；Free仅测试资金100请求/月。请求不等于成功交易，此处不是支付网络等全部费用或净收入。 2026-11-13核验PayAI：按网络每笔消耗积分，1美元=1000积分，首次1000积分免费；网络gas加价每日更新，不按金额抽成。动态单价表未加载，不能套用单一费率估收入。 2026-11-23核验Stripe机器支付：卡最低0.50美元，稳定币最低0.01 USDC；MPP会话可按更小增量计费但最低结算0.01 USDC。这是金额门槛，不是服务费率。 11月24日补核MPP会话：不足一分结算尾数会被舍弃，应区分计量收入与实际入账；示例单价不是平台统一费率。 批量结算凭证验证通过不等于已入账；本轮安全公告未披露实际损失金额。 AWS文档另列Marketplace报价通过AWS账单支付的路径；账单金额不等于平台收入，费率与退款待查。",
       "source": "https://www.coinbase.com/developer-platform/discover/launches/x402facilitator-polygon",
       "checked_at": "2026-10-08",
       "evidence_source": "https://investor.coinbase.com/files/content_files/Q3_26-Earnings-Deck.pdf",
@@ -2043,7 +2054,8 @@
       "alchemy_pricing_source": "https://agentpay.alchemy.com/pricing",
       "payai_source": "https://facilitator.payai.network/pricing",
       "stripe_source": "https://docs.stripe.com/payments/machine",
-      "stripe_sessions_source": "https://docs.stripe.com/payments/machine/mpp/sessions"
+      "stripe_sessions_source": "https://docs.stripe.com/payments/machine/mpp/sessions",
+      "aws_payment_source": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/payments-process-payment.html"
     },
     {
       "layer": "commerce",

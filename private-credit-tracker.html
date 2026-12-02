@@ -453,7 +453,7 @@ function renderLines(lines) {
           <span class="line-arrow">▾</span>
         </div>
         <div class="line-body">
-          <div class="line-desc">${escapeHtml(line.desc)}</div>
+          <div class="line-desc">${line.id === 'default' ? '<strong>OBDC Q3核验 · 2026-12-02</strong><br/>'+escapeHtml("OBDC九月底NAV $14.32（六月$14.26），成本/公允值非应计2.9%/0.8%（六月2.8%/0.8%），净债务/权益1.13倍（六月1.11倍）。Q3 GAAP NII每股$0.34，调整后$0.33；基本分红$0.31、补充分红$0.01。11月3日董事会宣布Q4基本分红$0.31，预期2027年1月15日前支付，非已到账。小幅净值修复与杠杆上升并存；这不是全部私贷或非上市基金赎回样本。")+'<br/><a href="https://www.blueowlcapitalcorporation.com/investors/news-events/press-releases/detail/96/blue-owl-capital-corporation-announces-september-30-2026" target="_blank" rel="noopener noreferrer">公司11月4日公告：业绩摘要、财务表与分红条款</a><br/>观察期：2026年7—9月；余额截至9月30日。其他BDC与下列原行业数值未逐项复核，不能当今日实值。<br/><br/>' : ''}${escapeHtml(line.desc)}</div>
           <div class="signals-title">关键信号</div>
           ${signals}
         </div>

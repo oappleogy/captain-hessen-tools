@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "inventory_checked_at": "2026-12-01",
+  "inventory_checked_at": "2026-12-02",
   "timezone": "Asia/Shanghai",
   "rules": [
     "巡检日期不等于研究更新日期；数据观察期不等于公告日期。",
@@ -330,8 +330,8 @@
       ],
       "cadence": "weekly",
       "baseline_as_of": "2026-09-30",
-      "last_checked": "2026-11-28",
-      "last_research_update": "2026-11-28",
+      "last_checked": "2026-12-02",
+      "last_research_update": "2026-12-02",
       "next_due": "2026-10-14",
       "review_state": "partial",
       "owner": "专题维护",
@@ -343,7 +343,8 @@
       },
       "pending": [
         "Ginkgo Q3收入追补与9M/H1现金桥接已补；设备验收、同批客户付费复购、平台单位利润及cash burn附录调节仍缺。金斯瑞H1 AIDD金额及匿名重复使用案例已补，独立利润、复购率、现金和其他供应商归因、临床分层招募仍未闭环。",
-        "同规格多买方实验猴采购、外购成本、原产业地图和旧估值仍待补；Twist Q4及11月16日10-K全年/Q4现金桥接已于11月23日核验，后续现金自给仍待，不改10月14日积压截止。"
+        "同规格多买方实验猴采购、外购成本、原产业地图和旧估值仍待补；Twist Q4及11月16日10-K全年/Q4现金桥接已于11月23日核验，后续现金自给仍待，不改10月14日积压截止。",
+        "12月2日Evotec现金表及Eurofins 9M公司发布稿已补；Evotec受限资金/契约、Eurofins BioMAP付费/复购/利润仍缺，不把集团或板块改善替代产品验证。"
       ],
       "updates": [
         {
@@ -564,6 +565,26 @@
           ],
           "event_date": null,
           "announced_on": "2026-11-25"
+        },
+        {
+          "date": "2026-12-02",
+          "title": "Evotec现金压力与Eurofins板块恢复回填原档案",
+          "body": "Evotec 9M经营现金-1.55016亿欧元，现金桥接及金融负债补齐；订单改善不代表现金兑现。Eurofins公司发布稿补读：BioPharma九个月15.76亿欧元、有机+0.9%，Q3有机+2.9%；全年增速预期下调，BioMAP产品利润仍缺。原六家24项、公司分组和估值保持，新增证据回填对应行；其他四家仅指定来源复查，不宣称全部缺口完成。",
+          "source_period": "9M/Q3 2026；资产负债9月30日；原预测与实际分开",
+          "sources": [
+            {
+              "title": "Evotec 9M正式PDF",
+              "url": "https://www.evotec.com/uploads/download-files/IR-ESG/Financial_Publications/2026/Interim-Statement-9M-2026-English.pdf",
+              "date": "2026-11-05"
+            },
+            {
+              "title": "Eurofins公司9M发布稿",
+              "url": "https://www.businesswire.com/news/home/20261020427998/en/Eurofins-Delivers-Improving-Organic-Growth-Through-9M-2026-Remains-on-Track-for-2026-and-Mid-Term-Profitability-Objectives",
+              "date": "2026-10-21"
+            }
+          ],
+          "event_date": null,
+          "announced_on": null
         }
       ],
       "checks": [
@@ -641,6 +662,10 @@
         {
           "date": "2026-11-28",
           "result": "新证据已回填原页面与数据；本次仅金斯瑞增量交叉核验，其他五家、临床资源、实验猴多买方样本等未补全，原到期与未完成事项保持可见。"
+        },
+        {
+          "date": "2026-12-02",
+          "result": "周三按原24项检查：两家公司补实，其他四家指定来源无新增可回填数据。公开短视频11月27日演讲只读描述；临床登记仍10月13日/预计320人，FDA仍草案。采购正文受限，未补足同规格多买方样本，原到期不后移。"
         }
       ]
     },
@@ -652,7 +677,7 @@
       ],
       "cadence": "weekly",
       "baseline_as_of": "2026-09-24",
-      "last_checked": "2026-12-01",
+      "last_checked": "2026-12-02",
       "last_research_update": "2026-11-03",
       "next_due": "2026-11-06",
       "review_state": "partial",
@@ -804,6 +829,10 @@
         {
           "date": "2026-12-01",
           "result": "线上仍W46/asOf11月13日23:59CST；未见W47、W48、W49新产物。只验收公开产物，未代跑或新建独立任务；旧观察期及积压不延后。"
+        },
+        {
+          "date": "2026-12-02",
+          "result": "线上仍W46/asOf11月13日23:59CST，未取得后续W47—W49新周报；HTTP200不是成功更新，不重复建立或代跑独立任务，原截止保留。"
         }
       ]
     },
@@ -1664,9 +1693,9 @@
       ],
       "cadence": "daily",
       "baseline_as_of": "2026-10-08",
-      "last_checked": "2026-12-01",
+      "last_checked": "2026-12-02",
       "last_research_update": null,
-      "next_due": "2026-12-02",
+      "next_due": "2026-12-03",
       "review_state": "pipeline",
       "owner": "既有A2A任务",
       "schedule": {
@@ -1787,6 +1816,10 @@
         {
           "date": "2026-12-01",
           "result": "12月1日04:27:34UTC独立产物已上线，与最新origin/main逐字匹配；当期为x402 Go退款PR部分核验。只验收运行/发布，不重复研究或创建任务；研究日不变，日检查推进12月2日。"
+        },
+        {
+          "date": "2026-12-02",
+          "result": "12月2日独立产物HTTP回读与最新公开主分支一致，完成日频运行/发布验收；没有重建任务或代称全覆盖研究，SDK/国内平台/生产采用待办保留。"
         }
       ]
     },
@@ -2365,7 +2398,7 @@
       ],
       "cadence": "daily",
       "baseline_as_of": "2026-10-08",
-      "last_checked": "2026-11-24",
+      "last_checked": "2026-12-02",
       "last_research_update": "2026-11-04",
       "next_due": "2026-10-09",
       "review_state": "partial",
@@ -2533,6 +2566,10 @@
         {
           "date": "2026-11-24",
           "result": "本轮仅验公开产物/页面HTTP与当前main一致及mini既有健康日志；不是逐条独立核验全部行业事实、报价或风险结论。未取得足以改写本专题字段的已核新证据，研究日和原截止保持。"
+        },
+        {
+          "date": "2026-12-02",
+          "result": "周三复读AISI事件调查原文，未新增生产成功率、独立修复闭环或付费收入证据；原研究日和评分不动。日频时间线文件生成成功不等于内层事件已逐条核验。"
         }
       ]
     },
@@ -2755,7 +2792,7 @@
       ],
       "cadence": "monthly",
       "baseline_as_of": "2026-06-11",
-      "last_checked": "2026-12-01",
+      "last_checked": "2026-12-02",
       "last_research_update": "2026-11-30",
       "next_due": "2026-11-13",
       "review_state": "partial",
@@ -3006,6 +3043,10 @@
         {
           "date": "2026-12-01",
           "result": "回读CPC及NOAA三序列：正式诊断11月12日、下期12月10日；ONI ASO26=2.46、周SST25NOV2026=3.4、MEI SO26=2.53，与原字段一致。SOI仍保留11月24日发布/30天至11月22日的旧核验，本轮未重读BoM；不刷新研究日、指标窗口或区域作物评分。"
+        },
+        {
+          "date": "2026-12-02",
+          "result": "线上last_updated12月2日；重取CPC诊断仍11月12日、NOAA oni.ascii.txt最新ASO2026异常2.51，与自动产物一致（昨日文件2.46；修订原因未说明）。周SST25NOV=3.4、SOI30天至11月22日-7.8、MEI SO26=2.53仅沿用已核窗口，本轮未重新核这三条原序列。不把外层新日期当全部指标今日验证，不改诊断、概率或评分。"
         }
       ]
     },
@@ -3208,8 +3249,8 @@
       ],
       "cadence": "daily",
       "baseline_as_of": "2026-10-08",
-      "last_checked": "2026-11-24",
-      "last_research_update": "2026-11-04",
+      "last_checked": "2026-12-02",
+      "last_research_update": "2026-12-02",
       "next_due": "2026-10-09",
       "review_state": "partial",
       "owner": "既有日报管线 + 专题核验",
@@ -3220,8 +3261,8 @@
         "quarterly": "财报后：BDC非应计、NAV和杠杆"
       },
       "pending": [
-        "已补ARCC Q3，其他BDC的同口径NAV、非应计、杠杆及赎回/违约原文仍未补全；10月9日积压保留。",
-        "11月4日新闻产物最新事件10月23日；本轮财报研究不代表整个新闻时间轴已逐项核验。"
+        "ARCC与OBDC Q3已补；其他BDC、逐项违约与赎回原文仍未完整核验，10月9日积压保留。",
+        "12月2日新闻产物内部最新事件仍10月23日；财报研究补充不代表新闻时间轴已恢复或逐项核验。"
       ],
       "updates": [
         {
@@ -3253,6 +3294,21 @@
               "date": "2026-10-27"
             }
           ]
+        },
+        {
+          "date": "2026-12-02",
+          "title": "OBDC第三季度回填原违约追踪线",
+          "body": "OBDC九月底每股NAV14.32美元，较六月14.26略升；非应计成本2.9%、公允值0.8%，净杠杆1.13倍。Q3 GAAP NII0.34美元、调整后0.33，基本/补充分红0.31/0.01。净值改善不代表杠杆或信用风险消失；Q4基本分红是11月3日宣告待支付。与资产管理公司OWL、非上市基金赎回口径区分，原行业数字未全部复核。",
+          "source_period": "Q3 2026及9月30日余额；Q4分红为董事会宣告",
+          "sources": [
+            {
+              "title": "OBDC官方Q3结果及财务表",
+              "url": "https://www.blueowlcapitalcorporation.com/investors/news-events/press-releases/detail/96/blue-owl-capital-corporation-announces-september-30-2026",
+              "date": "2026-11-04"
+            }
+          ],
+          "event_date": "2026-09-30",
+          "announced_on": "2026-11-04"
         }
       ],
       "checks": [
@@ -3343,6 +3399,10 @@
         {
           "date": "2026-11-24",
           "result": "本轮仅验公开产物/页面HTTP与当前main一致及mini既有健康日志；不是逐条独立核验全部行业事实、报价或风险结论。未取得足以改写本专题字段的已核新证据，研究日和原截止保持。"
+        },
+        {
+          "date": "2026-12-02",
+          "result": "已读OBDC摘要、财务表、非应计及流动性说明，未称10-Q/电话会全文已读。自动新闻文件12月2日，内部最新事件仍10月23日；不是新闻全量恢复。原五条追踪线、默认tab与评分不改，其他BDC未补齐。"
         }
       ]
     },
@@ -3895,7 +3955,7 @@
       ],
       "cadence": "weekly",
       "baseline_as_of": "2026-06-17",
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-02",
       "last_research_update": "2026-11-04",
       "next_due": "2026-10-14",
       "review_state": "partial",
@@ -3970,6 +4030,12 @@
             }
           ]
         }
+      ],
+      "checks": [
+        {
+          "date": "2026-12-02",
+          "result": "周三复核沃格官方新闻列表与10月28日ACCON原文，仍为工艺控制自述，无新增客户验收、良率或可归属收入。官方公告入口静态列表仅呈现8月半年报，不用它否定已核Q3；Q3原字段/研究日不改，旧评分与完整材料供应商核验仍待。"
+        }
       ]
     },
     {
@@ -3980,7 +4046,7 @@
       ],
       "cadence": "quarterly",
       "baseline_as_of": "2026-06-17",
-      "last_checked": "2026-11-23",
+      "last_checked": "2026-12-02",
       "last_research_update": "2026-11-23",
       "next_due": "2026-10-14",
       "review_state": "partial",
@@ -4060,6 +4126,12 @@
               "date": "2026-10-30"
             }
           ]
+        }
+      ],
+      "checks": [
+        {
+          "date": "2026-12-02",
+          "result": "周三复核沃格官方新闻列表与10月28日ACCON原文，仍为工艺控制自述，无新增客户验收、良率或可归属收入。官方公告入口静态列表仅呈现8月半年报，不用它否定已核Q3；Q3原字段/研究日不改，旧评分与完整材料供应商核验仍待。"
         }
       ]
     },

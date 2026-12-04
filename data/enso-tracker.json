@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-04",
   "next_update": "2026-12-10",
-  "data_window": "ONI: ASO 26; N34_SST: 25NOV2026; SOI: 30-day to 2026-11-22; MEI_V2: SO 2026 双月",
+  "data_window": "ONI: SON 26; N34_SST: 25NOV2026; SOI: 30-day to 2026-11-22; MEI_V2: SO 2026 双月",
   "current_state": {
     "label": "El Niño Advisory",
     "alert": "El Niño Advisory",
@@ -15,24 +15,24 @@
       "code": "ONI",
       "name": "Oceanic Niño Index",
       "name_zh": "海洋尼诺指数",
-      "value": 2.51,
+      "value": 2.73,
       "unit": "°C",
-      "window": "ASO 26",
+      "window": "SON 26",
       "trend": [
-        0.46,
         0.95,
         1.39,
         1.8,
         2.16,
-        2.51
+        2.51,
+        2.73
       ],
       "trend_labels": [
-        "MAM 26",
         "AMJ 26",
         "MJJ 26",
         "JJA 26",
         "JAS 26",
-        "ASO 26"
+        "ASO 26",
+        "SON 26"
       ],
       "thresholds": {
         "el_nino": 0.5,
@@ -224,7 +224,7 @@
       "label": "观察南美作物、东南亚降水、北美冬季需求；影响并非确定"
     }
   ],
-  "last_checked_at": "2026-12-03T08:20:51+08:00",
+  "last_checked_at": "2026-12-04T08:23:41+08:00",
   "discussion_as_of": "2026-11-12",
   "discussion_source": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml",
   "forecast_as_of": null,
@@ -283,7 +283,7 @@
     "原三分类概率未核验发布期；不拿79%或60%的强度预测填成三分类值。",
     "11月28日：BoM 11月24日公告的相对Niño3.4为+2.67°C（截至11月22日），与NOAA周度绝对海温异常不是同一指标，不替换原N34_SST。NOAA原序列仍18NOV2026、CPC诊断仍11月12日；SOI新值不代表其他窗口同步变新。"
   ],
-  "observation_summary": "ONI: 2.51（ASO 26）；N34_SST: 3.4（25NOV2026）；SOI: -7.8（30-day to 2026-11-22）；MEI_V2: 2.53（SO 2026 双月）",
+  "observation_summary": "ONI: 2.73（SON 26）；N34_SST: 3.4（25NOV2026）；SOI: -7.8（30-day to 2026-11-22）；MEI_V2: 2.53（SO 2026 双月）",
   "narrative_origin": "manual_review",
   "discussion_checked_on": "2026-11-13"
 }

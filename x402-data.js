@@ -1,5 +1,5 @@
 window.X402_DATA = {
-  "generated_utc": "2026-12-03T01:20:09.250954Z",
+  "generated_utc": "2026-12-04T01:20:09.493472Z",
   "source": "x402.org / AgentEconomy Dune aggregation / BaseAlpha Research",
   "market_30d": {
     "transactions": 75410000,
@@ -787,6 +787,12 @@ window.X402_DATA = {
       "transactions": 210269503,
       "volume_usd": 44054985.0,
       "kind": "daily_snapshot"
+    },
+    {
+      "date": "2026-12-04",
+      "transactions": 210269503,
+      "volume_usd": 44054985.0,
+      "kind": "daily_snapshot"
     }
   ],
   "daily_activity": [
@@ -1036,10 +1042,10 @@ window.X402_DATA = {
     "volume_usd": 46025.86
   },
   "scan_30d": {
-    "transactions": 8315362,
-    "volume_usd": 2223924.55,
-    "buyers": 41546,
-    "sellers": 13768
+    "transactions": 8221936,
+    "volume_usd": 2242876.32,
+    "buyers": 40879,
+    "sellers": 13739
   },
   "leader": {
     "name": "BlockRun",

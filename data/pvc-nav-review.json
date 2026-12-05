@@ -2,8 +2,8 @@
   "schema_version": 1,
   "kind": "nav",
   "title": "已核验的 NAV 与同日价格快照",
-  "checked_on": "2026-11-23",
-  "scope": "原九基金主表原位维护：DXYZ Q3 NAV至9月30日，未获同日市价；RONB/AGIX同日净值与价格至11月20日。VCX/ARKVX/USVC/XOVR只记录实际访问缺口，NSLR/RVI沿原期；不同日不拼算溢价。",
+  "checked_on": "2026-12-05",
+  "scope": "原九基金主表原位维护：RONB同日净值/价格至12月4日、持仓12月3日；AGIX同日净值/价格/净资产至12月3日；ARKVX仅核改名及原费用说明。VCX/USVC/XOVR只记本次访问缺口，DXYZ/NSLR/RVI沿原期未重审；不混日期计算溢价。",
   "columns": [
     {
       "key": "label",
@@ -53,7 +53,7 @@
       "announced": "2026-09-09",
       "current_price": null,
       "known": "9月9日招股补充文件同时披露9月8日每份NAV和收盘价。10亿美元ATM是可发行上限，不是已募集金额。",
-      "unknown": "11月23日官网可读绩效仍为3月31日；本次SEC返回最近目录无晚于9月的NAV文件，仅限返回范围。保留9月8日快照，不从绩效收益率反推NAV。",
+      "unknown": "12月5日官网可读绩效仍截至3月31日，未取得更新同日NAV/价格快照；不把旧绩效当今日净值。其他披露未全量检索，原九月快照保留。",
       "impact": "原页626%溢价不能再作为当前结论；本表约75.67%也是9月8日的历史快照，不能据此推断今日套利空间。",
       "sources": [
         {
@@ -61,7 +61,7 @@
           "url": "https://www.sec.gov/Archives/edgar/data/1867090/000121390026098534/ea0303702-01_424b2.htm"
         }
       ],
-      "checked_on": "2026-11-23"
+      "checked_on": "2026-12-05"
     },
     {
       "id": "DXYZ",
@@ -251,17 +251,40 @@
       "price": null,
       "price_date": null,
       "announced": null,
-      "known": "官网将ARKVX标为Class D；为区间型封闭式基金，份额不在交易所上市。官网列净费用2.90%、总费用3.49%，依据2025-10-28招股说明书，豁免可按条件终止；不能把不同类别费用/NAV混用。",
-      "unknown": "11月23日Class D公开页NAV及日期仍空，普通下载403；web可读不等于取得净值。保留缺失；费率仍引用2025-10-28说明书，更新费用与实际回购未核全。",
-      "impact": "无市场报价不等于0%溢价；净值申购不提供随时退出保障，旧单一3.49%费用说法需要区分总费率和豁免后费率。",
+      "known": "官网明确自11月24日起更名ARK Venture & Innovation Fund，投资目标及策略未因更名改变。ARKVX为Class D的区间型封闭式基金；官网仍引2025-10-28说明书列净费用2.90%、总费用3.49%，豁免存在可终止条件。",
+      "unknown": "12月5日实际读取官网正文，NAV及日期仍空；不能把更名当新净值、策略变更或新费用公告。实际回购与最新完整费用未核全，NAV缺失保留。",
+      "impact": "原名称与说明原位修正，不改变原估值/持仓；无市场报价不等于0%溢价，净值申购不保证随时退出。",
       "sources": [
         {
           "title": "ARK Venture官方Class D页面",
           "url": "https://www.ark-funds.com/funds/arkvx"
         }
       ],
-      "checked_on": "2026-11-23",
-      "current_price": null
+      "checked_on": "2026-12-05",
+      "current_price": null,
+      "history": [
+        {
+          "id": "ARKVX",
+          "label": "ARKVX · Class D",
+          "nav": null,
+          "nav_date": null,
+          "nav_status": "missing",
+          "price": null,
+          "price_date": null,
+          "announced": null,
+          "known": "官网将ARKVX标为Class D；为区间型封闭式基金，份额不在交易所上市。官网列净费用2.90%、总费用3.49%，依据2025-10-28招股说明书，豁免可按条件终止；不能把不同类别费用/NAV混用。",
+          "unknown": "11月23日Class D公开页NAV及日期仍空，普通下载403；web可读不等于取得净值。保留缺失；费率仍引用2025-10-28说明书，更新费用与实际回购未核全。",
+          "impact": "无市场报价不等于0%溢价；净值申购不提供随时退出保障，旧单一3.49%费用说法需要区分总费率和豁免后费率。",
+          "sources": [
+            {
+              "title": "ARK Venture官方Class D页面",
+              "url": "https://www.ark-funds.com/funds/arkvx"
+            }
+          ],
+          "checked_on": "2026-11-23",
+          "current_price": null
+        }
+      ]
     },
     {
       "id": "USVC",
@@ -273,7 +296,7 @@
       "price_date": null,
       "announced": "2026-07-28",
       "known": "7月28日SEC文件列3月31日财务报告NAV 20.39。基金按下一计算NAV接受申购；顾问拟在正常条件下建议每季回购不超过净资产5%，董事会可不发起回购，投资者无自主赎回权。",
-      "unknown": "11月23日官方NAV仍为$--.--占位符；保留3月财报20.39，不写成11月交易NAV。完整回购执行未核。",
+      "unknown": "12月5日官方NAV仍为$--.--占位符；保留3月财报20.39，不写成十二月交易NAV。完整回购执行未核。",
       "impact": "撤销“季度赎回≤5%”容易造成的保证赎回印象；20.39是3月财报数，绝不能标成10月日净值，也不能计算市场溢价。",
       "sources": [
         {
@@ -285,7 +308,7 @@
           "url": "https://usvc.com/nav"
         }
       ],
-      "checked_on": "2026-11-23",
+      "checked_on": "2026-12-05",
       "current_price": null
     },
     {
@@ -298,7 +321,7 @@
       "price_date": null,
       "announced": null,
       "known": "官方说明SpaceX敞口经SPV持有；底层公司上市后，SPV可继续持有直到满足分配公开股票的条件。ETF份额每日交易不等于SPV资产立即可变现。",
-      "unknown": "11月23日官方嵌入数据均为0.00且无有效日期，判为占位而非零净值；旧18.74报价及权重仍保留原观察期，不计算当前溢价。",
+      "unknown": "12月5日官方嵌入数据入口访问失败，未取得正文，不能声称今日仍为0.00。11月23日观察为无日期占位值；旧18.74报价及权重保留原期，不计算当前溢价。",
       "impact": "旧SpaceX 22.3%权重与18.74报价保持历史；未取得有效同日数据不计算溢价，不采信“ETF不会有溢价”的营销概括。",
       "sources": [
         {
@@ -310,29 +333,29 @@
           "url": "https://ershares.ssnc.cloud/fund-data/xovr"
         }
       ],
-      "checked_on": "2026-11-23",
+      "checked_on": "2026-12-05",
       "current_price": null
     },
     {
       "id": "RONB",
       "label": "RONB · Baron First Principles ETF",
-      "nav": 23.1,
-      "nav_date": "2026-11-20",
+      "nav": 24.69,
+      "nav_date": "2026-12-04",
       "nav_status": "reported",
-      "price": 23.2,
-      "price_date": "2026-11-20",
+      "price": 24.72,
+      "price_date": "2026-12-04",
       "announced": null,
-      "known": "11月20日NAV/市价23.10/23.20美元，显示值复算溢价约0.43%，官网亦为0.43%。11月19日逐日持仓表SPCX26.66%、Anthropic4.16%；季度简介旧权重不混用，规模335.89百万美元仍为9月30日。",
-      "unknown": "价格经舍入；OpenAI/xAI等未复核敞口与旧规模保留原观察期，不能将SPCX与旧xAI视作无重叠的当前合计。权重变化受价格及份额变化影响，不能直接推断主动买卖。",
-      "impact": "回填同日净值/价格及已读两项持仓；原图保留不同日期标记。较11月12日约0.20%溢价扩大，但仍是历史快照，不代表当前套利收益。",
+      "known": "12月4日NAV/市价24.69/24.72美元，显示值复算溢价约0.12%，官网亦为0.12%。12月3日逐日持仓SPCX35.97%、Anthropic5.07%；净资产规模335.89百万美元仍为9月30日。",
+      "unknown": "价格经舍入，持仓与价格不是同日。OpenAI/xAI等旧敞口未复核，不与SPCX相加为当前总敞口；规模旧日期保持。未据权重变化推断净买卖。",
+      "impact": "原字段及图表回填；较11月20日约0.43%溢价收窄，持仓集中度仍需跟踪，不是无风险套利或旧预测验证。",
       "sources": [
         {
           "title": "RONB官方分日期净值、价格与持仓",
           "url": "https://www.baroncapitalgroup.com/product-detail/baron-first-principles-etf-ronb",
-          "date": "首次发布时间未标；净值/价格观察日2026-11-20"
+          "date": "首次发布时间未标；净值/市价2026-12-04，持仓2026-12-03"
         }
       ],
-      "checked_on": "2026-11-23",
+      "checked_on": "2026-12-05",
       "current_price": null,
       "history": [
         {
@@ -443,29 +466,51 @@
           ],
           "checked_on": "2026-11-13",
           "current_price": null
+        },
+        {
+          "id": "RONB",
+          "label": "RONB · Baron First Principles ETF",
+          "nav": 23.1,
+          "nav_date": "2026-11-20",
+          "nav_status": "reported",
+          "price": 23.2,
+          "price_date": "2026-11-20",
+          "announced": null,
+          "known": "11月20日NAV/市价23.10/23.20美元，显示值复算溢价约0.43%，官网亦为0.43%。11月19日逐日持仓表SPCX26.66%、Anthropic4.16%；季度简介旧权重不混用，规模335.89百万美元仍为9月30日。",
+          "unknown": "价格经舍入；OpenAI/xAI等未复核敞口与旧规模保留原观察期，不能将SPCX与旧xAI视作无重叠的当前合计。权重变化受价格及份额变化影响，不能直接推断主动买卖。",
+          "impact": "回填同日净值/价格及已读两项持仓；原图保留不同日期标记。较11月12日约0.20%溢价扩大，但仍是历史快照，不代表当前套利收益。",
+          "sources": [
+            {
+              "title": "RONB官方分日期净值、价格与持仓",
+              "url": "https://www.baroncapitalgroup.com/product-detail/baron-first-principles-etf-ronb",
+              "date": "首次发布时间未标；净值/价格观察日2026-11-20"
+            }
+          ],
+          "checked_on": "2026-11-23",
+          "current_price": null
         }
       ]
     },
     {
       "id": "AGIX",
       "label": "AGIX · KraneShares Public-Private AI & Technology ETF",
-      "nav": 34.07,
-      "nav_date": "2026-11-20",
+      "nav": 39.18,
+      "nav_date": "2026-12-03",
       "nav_status": "reported",
-      "price": 33.7,
-      "price_date": "2026-11-20",
+      "price": 39.18,
+      "price_date": "2026-12-03",
       "announced": null,
-      "known": "11月20日NAV/市价34.07/33.70美元，复算折价约1.09%；净资产882.526917百万美元，份额25900002。规模与份额均按同日官方值。",
-      "unknown": "不是11月23日实时行情。底层私募估值未逐项核验；净资产/份额变动不能直接当投资盈亏。官网溢折价历史天数仍异常，不采用该项统计。",
-      "impact": "原净值、市价、规模和折溢价图原位回填；较11月12日约0.15%溢价变为约1.09%折价，不代表旧预测已验证或可无风险退出。",
+      "known": "12月3日NAV/市价均39.18美元，按显示值复算折溢价0.00%；同日净资产380.013102百万美元、份额9700002。",
+      "unknown": "两项价格均经舍入，0.00%不等于精确平价或零交易成本；不是12月5日即时行情。底层私募估值未逐项核实；官网季度溢折价天数异常仍不采用。",
+      "impact": "原净值、市价、规模和折溢价图回填；由11月20日约1.09%折价变为显示值接近平价。资产/份额变化不能直接当投资盈亏。",
       "sources": [
         {
           "title": "AGIX官方日净值、市场价与净资产",
-          "date": "首次发布时间未标；净值/价格观察日2026-11-20",
+          "date": "首次发布时间未标；净值/价格/净资产观察日2026-12-03",
           "url": "https://kraneshares.com/etf/agix/"
         }
       ],
-      "checked_on": "2026-11-23",
+      "checked_on": "2026-12-05",
       "current_price": null,
       "history": [
         {
@@ -597,6 +642,28 @@
             }
           ],
           "checked_on": "2026-11-13",
+          "current_price": null
+        },
+        {
+          "id": "AGIX",
+          "label": "AGIX · KraneShares Public-Private AI & Technology ETF",
+          "nav": 34.07,
+          "nav_date": "2026-11-20",
+          "nav_status": "reported",
+          "price": 33.7,
+          "price_date": "2026-11-20",
+          "announced": null,
+          "known": "11月20日NAV/市价34.07/33.70美元，复算折价约1.09%；净资产882.526917百万美元，份额25900002。规模与份额均按同日官方值。",
+          "unknown": "不是11月23日实时行情。底层私募估值未逐项核验；净资产/份额变动不能直接当投资盈亏。官网溢折价历史天数仍异常，不采用该项统计。",
+          "impact": "原净值、市价、规模和折溢价图原位回填；较11月12日约0.15%溢价变为约1.09%折价，不代表旧预测已验证或可无风险退出。",
+          "sources": [
+            {
+              "title": "AGIX官方日净值、市场价与净资产",
+              "date": "首次发布时间未标；净值/价格观察日2026-11-20",
+              "url": "https://kraneshares.com/etf/agix/"
+            }
+          ],
+          "checked_on": "2026-11-23",
           "current_price": null
         }
       ]

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "inventory_checked_at": "2026-12-02",
+  "inventory_checked_at": "2026-12-05",
   "timezone": "Asia/Shanghai",
   "rules": [
     "巡检日期不等于研究更新日期；数据观察期不等于公告日期。",
@@ -677,7 +677,7 @@
       ],
       "cadence": "weekly",
       "baseline_as_of": "2026-09-24",
-      "last_checked": "2026-12-02",
+      "last_checked": "2026-12-05",
       "last_research_update": "2026-11-03",
       "next_due": "2026-11-06",
       "review_state": "partial",
@@ -833,6 +833,10 @@
         {
           "date": "2026-12-02",
           "result": "线上仍W46/asOf11月13日23:59CST，未取得后续W47—W49新周报；HTTP200不是成功更新，不重复建立或代跑独立任务，原截止保留。"
+        },
+        {
+          "date": "2026-12-05",
+          "result": "12月4日周五之后回读仍W46/asOf11月13日23:59CST；未取得后续W47—W49周报，HTTP200不等于新周报。未代跑独立任务，原截止保留。"
         }
       ]
     },
@@ -1586,7 +1590,7 @@
       ],
       "cadence": "daily",
       "baseline_as_of": "2026-10-08",
-      "last_checked": "2026-11-24",
+      "last_checked": "2026-12-05",
       "last_research_update": null,
       "next_due": "2026-10-09",
       "review_state": "pipeline",
@@ -1681,6 +1685,10 @@
         {
           "date": "2026-11-24",
           "result": "独立产物generated_utc11月24日01:20，累计源as_of为11月23日04:37且标live，但official_30d仍stale_fallback；累计源恢复与30天旧缓存分开判断，不据外层日期认定全部数据源恢复。"
+        },
+        {
+          "date": "2026-12-05",
+          "result": "12月5日generated_utc01:20，累计源as_of12月4日06:47且标live；official_30d仍stale_fallback。只核日期/源状态，未独立复核全部链上付费或清洗数据，保留截止与缺口。"
         }
       ]
     },
@@ -1693,9 +1701,9 @@
       ],
       "cadence": "daily",
       "baseline_as_of": "2026-10-08",
-      "last_checked": "2026-12-02",
+      "last_checked": "2026-12-05",
       "last_research_update": null,
-      "next_due": "2026-12-03",
+      "next_due": "2026-12-06",
       "review_state": "pipeline",
       "owner": "既有A2A任务",
       "schedule": {
@@ -1820,6 +1828,10 @@
         {
           "date": "2026-12-02",
           "result": "12月2日独立产物HTTP回读与最新公开主分支一致，完成日频运行/发布验收；没有重建任务或代称全覆盖研究，SDK/国内平台/生产采用待办保留。"
+        },
+        {
+          "date": "2026-12-05",
+          "result": "独立产物as_of12月5日、last_checked_at00:58:41UTC，HTTP与最新公开仓一致；完成运行/发布日验收，不冒称全项目生产采用验证，不重复建任务。"
         }
       ]
     },
@@ -2792,8 +2804,8 @@
       ],
       "cadence": "monthly",
       "baseline_as_of": "2026-06-11",
-      "last_checked": "2026-12-02",
-      "last_research_update": "2026-11-30",
+      "last_checked": "2026-12-05",
+      "last_research_update": "2026-12-05",
       "next_due": "2026-11-13",
       "review_state": "partial",
       "owner": "专题维护",
@@ -2804,7 +2816,7 @@
         "quarterly": "季节切换：地区影响与反证复核"
       },
       "pending": [
-        "十一月诊断已核；SOI已补至11月22日30天窗。区域降水、作物关键期和三分类概率尚未完成，不改变模型与历史评分，也不推进11月13日未完成截止。",
+        "十一月诊断已核；SOI至11月22日30天窗。已补澳洲十二月作物/降雨时点分化，其他产区降水与关键期、三分类概率尚未完成；不改模型或推进11月13日未完成截止。",
         "十一月诊断Niño3.4 +2.5°C与周表04NOV +3.3°C差异尚未释清，不自行认定换算关系。"
       ],
       "updates": [
@@ -2939,6 +2951,26 @@
               "date": "2026-11-30"
             }
           ]
+        },
+        {
+          "date": "2026-12-05",
+          "title": "澳洲作物反证回填原产业影响条目",
+          "body": "原小麦“干旱导致出口配额收紧”改为ABARES同源作物/面积预测及未证实出口配额说明。强ENSO不必然造成全国同向减产；保留其他地区旧情景、不自动改评分。此农业证据不是新的ENSO诊断或三分类概率。",
+          "source_period": "2026/27作物年十二月预测",
+          "event_date": "2026/27作物年",
+          "announced_on": "2026-12-01",
+          "sources": [
+            {
+              "title": "ABARES十二月作物报告：网页全国和各州表；PDF下载403，非PDF全文",
+              "url": "https://www.agriculture.gov.au/abares/research-topics/agricultural-outlook/australian-crop-report/december-2026",
+              "date": "2026-12-01"
+            },
+            {
+              "title": "ABARES官方发布日历",
+              "url": "https://www.agriculture.gov.au/abares/products/release-schedule",
+              "date": "2026-12-01"
+            }
+          ]
         }
       ],
       "checks": [
@@ -3047,6 +3079,14 @@
         {
           "date": "2026-12-02",
           "result": "线上last_updated12月2日；重取CPC诊断仍11月12日、NOAA oni.ascii.txt最新ASO2026异常2.51，与自动产物一致（昨日文件2.46；修订原因未说明）。周SST25NOV=3.4、SOI30天至11月22日-7.8、MEI SO26=2.53仅沿用已核窗口，本轮未重新核这三条原序列。不把外层新日期当全部指标今日验证，不改诊断、概率或评分。"
+        },
+        {
+          "date": "2026-12-05",
+          "result": "原小麦“干旱导致出口配额收紧”改为ABARES同源作物/面积预测及未证实出口配额说明。强ENSO不必然造成全国同向减产；保留其他地区旧情景、不自动改评分。此农业证据不是新的ENSO诊断或三分类概率。"
+        },
+        {
+          "date": "2026-12-05",
+          "result": "分别重取官方序列：ONI SON2026=2.73（ASO2.51）；周SST仍25NOV2026=3.4；MEI仍SO2026=2.53；BoM顶部仍11月24日发布、30天SOI至11月22日-7.8。线上外层12月4日，正式CPC discussion仍11月12日、下期12月10日，不能当所有窗口都是十二月。本轮未改自动数据。"
         }
       ]
     },
@@ -3058,7 +3098,7 @@
       ],
       "cadence": "monthly",
       "baseline_as_of": "2026-04",
-      "last_checked": "2026-11-03",
+      "last_checked": "2026-12-05",
       "last_research_update": "2026-10-08",
       "next_due": "2026-10-19",
       "review_state": "partial",
@@ -3068,7 +3108,7 @@
         "quarterly": "季度：支付、融资与储备份额分别复核"
       },
       "pending": [
-        "十月期已见官方索引，PDF正文/统计窗未核；需补新期数据与历史序列，原四月图表保持历史。"
+        "十一月期官方PDF文本已取得，统计十月；全球/国际图形列对应及完整历史序列尚未视觉核验，原旧图保持原观察期，不填未经核实的新占比。"
       ],
       "updates": [
         {
@@ -3128,6 +3168,16 @@
               "date": "2026-10-22"
             }
           ]
+        },
+        {
+          "date": "2026-12-05",
+          "result": "找到十一月Global Currency Tracker官方PDF，文本显示十月观察期；读取第3页支付与第9页方法文字，直接下载403，截图通道未返回可审阅图像。全球/国际左右列和整条历史序列尚未视觉核完，不将抽取顺序误填原图；原值/日期继续保留，不记全文已核。",
+          "sources": [
+            {
+              "title": "SWIFT十一月报告（十月数据），本次文本范围可读、图像未核",
+              "url": "https://www.swift.com/sites/default/files/files/global_currency_tracker_november_2026.pdf"
+            }
+          ]
         }
       ]
     },
@@ -3139,7 +3189,7 @@
       ],
       "cadence": "monthly",
       "baseline_as_of": "2026-04",
-      "last_checked": "2026-11-28",
+      "last_checked": "2026-12-05",
       "last_research_update": "2026-11-28",
       "next_due": "2026-10-19",
       "review_state": "partial",
@@ -3238,6 +3288,16 @@
         {
           "date": "2026-11-28",
           "result": "中英文官方表和中文第1页图像已核；原图保留、单位纠错、月度数据回填。参与者/网络与全部历史序列未核齐，原next_due不后移。"
+        },
+        {
+          "date": "2026-12-05",
+          "result": "12月5日读取官方CIPS服务业务统计仍显示十月80.7万笔/20.5万亿元，1—10月769.6万笔/182.8万亿元，与原表一致；本次入口未见十一月值，不据此保证未发布。参与者与旧地域表未完成，不改研究日和截止。",
+          "sources": [
+            {
+              "title": "CIPS官方业务统计",
+              "url": "https://www.cips.com.cn/kjjqgs/cipsfw/"
+            }
+          ]
         }
       ]
     },
@@ -3414,8 +3474,8 @@
       ],
       "cadence": "weekly",
       "baseline_as_of": "2026-04",
-      "last_checked": "2026-11-12",
-      "last_research_update": "2026-11-12",
+      "last_checked": "2026-12-05",
+      "last_research_update": "2026-12-05",
       "next_due": "2026-10-15",
       "review_state": "partial",
       "owner": "专题维护",
@@ -3426,7 +3486,7 @@
         "quarterly": "季度：供需情景与成本曲线"
       },
       "pending": [
-        "十一月STEO预测已回填Brent原说明；WTI库存仍截至10月30日。即时价格、最新周度库存、期限结构、出口份额、SPR和绕行实际能力未完整核验，保留各自原观察期与10月15日积压。"
+        "美国商业/库欣/SPR库存已回填至11月27日；十一月STEO预测保留原期。即时价格、期限结构、出口份额、储备可用天数和绕行实际能力未完整核验，10月15日积压不后移。"
       ],
       "updates": [
         {
@@ -3471,6 +3531,26 @@
               "date": "2026-11-10"
             }
           ]
+        },
+        {
+          "date": "2026-12-05",
+          "title": "原WTI卡回填库存与库欣，并修复来源展开报错",
+          "body": "EIA12月2日周报、11月27日周末：商业原油4.222亿桶、周增330万桶、较五年同期均值低2%；炼厂利用率97.8%。表4图像核库欣2500万桶、周减60万桶，SPR2.705亿桶、周减300万桶。回填原库存说明/存储字段；商业补库与局部库存下降并存，不确认价格方向。现价、出口量、设施参数和储备天数仍未重核；旧模型保留。来源展开引用错误变量一并修正。",
+          "source_period": "截至2026-11-27一周，库存为期末值",
+          "event_date": "2026-11-27",
+          "announced_on": "2026-12-02",
+          "sources": [
+            {
+              "title": "EIA当期摘要及表4（图像已核）",
+              "url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_02/wpsr_2026_12_02.php",
+              "date": "2026-12-02"
+            },
+            {
+              "title": "EIA表4库存，百万桶",
+              "url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_02/download/table4.pdf",
+              "date": "2026-12-02"
+            }
+          ]
         }
       ],
       "checks": [
@@ -3481,6 +3561,10 @@
         {
           "date": "2026-11-12",
           "result": "EIA 11月10日STEO使用截至11月5日输入：预计2026年余下时间Brent近100美元/桶，2027年Q4均价77美元/桶，以中东除伊朗外多数产量2027年中恢复战前水平为条件。已回填原Brent说明与来源，支持短期运输约束但不支持高价永久外推；不是即时现货、期货或价差。旧四月报价与美国10月30日库存各保留原期，国家评分/绕行参数未重算。"
+        },
+        {
+          "date": "2026-12-05",
+          "result": "EIA12月2日周报、11月27日周末：商业原油4.222亿桶、周增330万桶、较五年同期均值低2%；炼厂利用率97.8%。表4图像核库欣2500万桶、周减60万桶，SPR2.705亿桶、周减300万桶。回填原库存说明/存储字段；商业补库与局部库存下降并存，不确认价格方向。现价、出口量、设施参数和储备天数仍未重核；旧模型保留。来源展开引用错误变量一并修正。"
         }
       ]
     },
@@ -3492,7 +3576,7 @@
       ],
       "cadence": "daily",
       "baseline_as_of": "2026-10-08",
-      "last_checked": "2026-11-24",
+      "last_checked": "2026-12-05",
       "last_research_update": null,
       "next_due": "2026-10-09",
       "review_state": "pipeline",
@@ -3595,6 +3679,10 @@
         {
           "date": "2026-11-24",
           "result": "本轮仅验公开产物/页面HTTP与当前main一致及mini既有健康日志；不是逐条独立核验全部行业事实、报价或风险结论。未取得足以改写本专题字段的已核新证据，研究日和原截止保持。"
+        },
+        {
+          "date": "2026-12-05",
+          "result": "产物生成12月5日00:15UTC，油价与所抽PX/纯苯/苯乙烯观察期12月4日；PX库存0本次未取得原始库存证据，不认定真实零库存。文件今日不代表报价今日，未独立重核全品种。"
         }
       ]
     },
@@ -3606,8 +3694,8 @@
       ],
       "cadence": "weekly",
       "baseline_as_of": "2026-04",
-      "last_checked": "2026-11-12",
-      "last_research_update": "2026-11-12",
+      "last_checked": "2026-12-05",
+      "last_research_update": "2026-12-05",
       "next_due": "2026-10-10",
       "review_state": "partial",
       "owner": "专题维护",
@@ -3669,6 +3757,26 @@
               "date": "2026-11-10"
             }
           ]
+        },
+        {
+          "date": "2026-12-05",
+          "title": "澳洲新作预测回填：区域与品种分化",
+          "body": "ABARES十二月报告预测2026/27冬作6890万吨，较九月上调13%；澳麦3195.9万吨同比-11.2%、面积-14.8%，菜籽857.2万吨同比+11.7%。昆士兰冬作同比-44%、新南威尔士-21%，南方部分产区改善；昆州十月强雨对冬作来得太晚并影响品质，却利夏作播种。回填原天气说明、澳洲地图与小麦原字段，削弱强ENSO等于全国同向减产的推论。不是最终收成或全球现货短缺；天气已进入供需预测的部分不再重复加分，原分数/方向/全球WASDE表不动，出口库存与其余产区仍缺。",
+          "source_period": "2026/27作物年十二月预测；面积/产量同比基期2025/26",
+          "event_date": "2026/27作物年",
+          "announced_on": "2026-12-01",
+          "sources": [
+            {
+              "title": "ABARES十二月作物报告：网页全国和各州表；PDF下载403，非PDF全文",
+              "url": "https://www.agriculture.gov.au/abares/research-topics/agricultural-outlook/australian-crop-report/december-2026",
+              "date": "2026-12-01"
+            },
+            {
+              "title": "ABARES官方发布日历",
+              "url": "https://www.agriculture.gov.au/abares/products/release-schedule",
+              "date": "2026-12-01"
+            }
+          ]
         }
       ],
       "checks": [
@@ -3683,6 +3791,10 @@
         {
           "date": "2026-11-12",
           "result": "逐页核验WASDE-677第8/23/28页全球行及脚注，原排序表和筛选说明同步回填。小麦/玉米/碾米/大豆库存较十月修正为+4.78/+1.50/+1.32/-0.78百万吨，库消比33.85%/21.39%/37.13%/27.89%。大豆由轻微产量盈余转为0.30百万吨预测差额，不代表已实现短缺。前三种边际宽松反驳一律紧缺，天气若已入供需不可重复加分。十月表保留历史，棕榈油仍十月未复核；20品种、股票和双锁/三锁评分未改。"
+        },
+        {
+          "date": "2026-12-05",
+          "result": "ABARES十二月报告预测2026/27冬作6890万吨，较九月上调13%；澳麦3195.9万吨同比-11.2%、面积-14.8%，菜籽857.2万吨同比+11.7%。昆士兰冬作同比-44%、新南威尔士-21%，南方部分产区改善；昆州十月强雨对冬作来得太晚并影响品质，却利夏作播种。回填原天气说明、澳洲地图与小麦原字段，削弱强ENSO等于全国同向减产的推论。不是最终收成或全球现货短缺；天气已进入供需预测的部分不再重复加分，原分数/方向/全球WASDE表不动，出口库存与其余产区仍缺。"
         }
       ]
     },
@@ -3694,8 +3806,8 @@
       ],
       "cadence": "daily",
       "baseline_as_of": "2026-05-05",
-      "last_checked": "2026-11-23",
-      "last_research_update": "2026-11-23",
+      "last_checked": "2026-12-05",
+      "last_research_update": "2026-12-05",
       "next_due": "2026-10-09",
       "review_state": "partial",
       "owner": "专题维护",
@@ -3916,6 +4028,30 @@
               "url": "https://kraneshares.com/etf/agix/"
             }
           ]
+        },
+        {
+          "date": "2026-12-05",
+          "title": "原九基金表回填RONB/AGIX同日快照及ARKVX名称",
+          "body": "RONB12月4日NAV/市价24.69/24.72美元、约0.12%溢价，12月3日SPCX/Anthropic35.97%/5.07%。AGIX12月3日NAV/市价均39.18美元，净资产380.013102百万、9700002份；舍入平价不是精确零成本。ARKVX官网确认11月24日更名且目标/策略不变，NAV仍空。VCX/USVC/XOVR只记录访问范围，DXYZ/NSLR/RVI未重审；旧估值、历史费用及未核敞口保留，不把不同日拼成当前套利。",
+          "source_period": "RONB价格12月4日/持仓12月3日；AGIX12月3日；ARKVX更名11月24日",
+          "event_date": "2026-11-24至2026-12-04",
+          "announced_on": "日值首次披露时间未标；12月5日读取",
+          "sources": [
+            {
+              "title": "RONB官方分日期净值、价格与持仓",
+              "url": "https://www.baroncapitalgroup.com/product-detail/baron-first-principles-etf-ronb",
+              "date": "首次发布时间未标；净值/市价2026-12-04，持仓2026-12-03"
+            },
+            {
+              "title": "AGIX官方日净值、市场价与净资产",
+              "date": "首次发布时间未标；净值/价格/净资产观察日2026-12-03",
+              "url": "https://kraneshares.com/etf/agix/"
+            },
+            {
+              "title": "ARK Venture官方Class D页面",
+              "url": "https://www.ark-funds.com/funds/arkvx"
+            }
+          ]
         }
       ],
       "checks": [
@@ -3944,6 +4080,10 @@
               "url": "https://ershares.ssnc.cloud/fund-data/xovr"
             }
           ]
+        },
+        {
+          "date": "2026-12-05",
+          "result": "RONB12月4日NAV/市价24.69/24.72美元、约0.12%溢价，12月3日SPCX/Anthropic35.97%/5.07%。AGIX12月3日NAV/市价均39.18美元，净资产380.013102百万、9700002份；舍入平价不是精确零成本。ARKVX官网确认11月24日更名且目标/策略不变，NAV仍空。VCX/USVC/XOVR只记录访问范围，DXYZ/NSLR/RVI未重审；旧估值、历史费用及未核敞口保留，不把不同日拼成当前套利。"
         }
       ]
     },

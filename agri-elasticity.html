@@ -2714,9 +2714,9 @@
   </div>
 
   <div class="enso-intro">
-    <div class="enso-intro-head">当前状态 · Current Status</div>
-    <p>赤道太平洋已<b>确认进入厄尔尼诺形成阶段</b>。周度 Niño 3.4 SST 异常达 <span class="hl">+0.9°C</span>(5月13日当周),远超 +0.5°C 阈值。IRI/CPC 多模型集合给出 <span class="hl">MJJ 起厄尔尼诺概率 97–98%</span>,模型一致性罕见地高;CPC 5月14日诊断讨论确认 82% 概率 MJJ 形成,但峰值强度仍不确定(无单一强度类别超过 37%)。</p>
-    <p>D2 天气维度已进入<b>厄尔尼诺确认叠加状态</b>——印尼/马来干旱风险<b>正在兑现</b>(棕榈利多窗口已开启)、南美洲南部多雨(大豆供给双刃)、印度季风减弱(糖利多)、澳洲东部小麦减产风险上升、美中西玉米授粉期(7–8月)反而温和(玉米利空)。概率从此前的"可能"升级为"几乎确定"。</p>
+    <div class="enso-intro-head">原五月状态与十二月产区核验 · 不同观察期</div>
+    <p>原五月判断（保留历史观察期，不是十二月预测）：赤道太平洋已<b>确认进入厄尔尼诺形成阶段</b>。周度 Niño 3.4 SST 异常达 <span class="hl">+0.9°C</span>(5月13日当周),远超 +0.5°C 阈值。IRI/CPC 多模型集合给出 <span class="hl">MJJ 起厄尔尼诺概率 97–98%</span>,模型一致性罕见地高;CPC 5月14日诊断讨论确认 82% 概率 MJJ 形成,但峰值强度仍不确定(无单一强度类别超过 37%)。</p>
+    <p>原五月D2判断将东南亚、印度与澳洲干旱视为利多线索，南美与美国影响方向不同；这些区域损失及价格方向本轮未全量复核，不能把旧“正在兑现”当十二月事实。<b>澳洲反证：</b><a href="https://www.agriculture.gov.au/abares/research-topics/agricultural-outlook/australian-crop-report/december-2026" target="_blank" rel="noopener noreferrer">ABARES十二月报告</a>（官方日历12月1日，12月5日读正文及国别/州表）预测2026/27冬作总产量6890万吨，较九月预测上调13%；小麦3195.9万吨、同比-11.2%，菜籽857.2万吨、同比+11.7%。昆士兰偏弱而南澳、维州较好，十月降雨对冬作收获和夏作播种作用不同。<b>判断削弱：</b>强ENSO不等于全国同向减产；供需表已计入的损失不能再次叠加天气分。仍是预测，出口可用量、品质和最终收成待核；原评分与其他地区旧参数保留。</p>
   </div>
 
   <div class="phase-tabs" role="tablist">
@@ -3850,7 +3850,7 @@ const ensoRegions = [
     lanina:{ sig:'wet', climate:'多雨 · 洪涝风险', yield:'丰产但洪涝', products:['SB 原糖'], dir:'−', note:'泰国稻作/甘蔗湿润利好,但极端洪涝可能损毁' },
     neutral:{sig:'neutral', climate:'常态', yield:'稳定', products:[], dir:'0', note:'波动由政策主导' } },
   { id:'aus', name:'澳洲东部', nameEn:'Eastern Australia', countries:'昆士兰 · 新南威尔士', x:1080, y:418, size:26,
-    elnino:{ sig:'drought', climate:'东部干旱 · 林火风险', yield:'小麦 −10% ~ −20%', products:['ZW 小麦','CT 棉花'], dir:'+', note:'澳洲是厄尔尼诺年最稳定的减产区之一 · 2018-19 产量降至 30 年低' },
+    elnino:{ sig:'drought', climate:'2026生长期干旱，十月雨增', yield:'旧情景小麦 −10% ~ −20%（未重估）', products:['ZW 小麦','CT 棉花'], dir:'+', note:'12月1日ABARES对2026/27预测：昆士兰冬作220万吨、同比-44%；新南威尔士1480万吨、同比-21%。昆州十月雨量历史第二高，但对冬作来得太晚并影响收获品质，却改善夏作土壤水分。不是全国统一减产；原方向及情景幅度未重估。来源见本栏ABARES链接，12月5日核验。' },
     lanina:{ sig:'wet', climate:'东部多雨', yield:'小麦丰产', products:['ZW 小麦'], dir:'−', note:'2020-23 三年拉尼娜 · 澳洲小麦连续创纪录' },
     neutral:{sig:'neutral', climate:'常态', yield:'基本稳定', products:[], dir:'0', note:'ENSO 之外 IOD 印度洋偶极子也强烈影响澳洲' } },
   { id:'eafrica', name:'东非 · 咖啡', nameEn:'East Africa', countries:'埃塞俄比亚 · 肯亚', x:676, y:318, size:22,
@@ -3918,7 +3918,7 @@ const ensoImpactData = [
   { code:'RM', name:'罗布斯塔', exch:'ICE', el:'+ 中利多', la:'− 轻利空', mech:'越南咖啡带干旱;湄公河流域灌溉受限', eld:'pos', lad:'neg' },
   { code:'ZS', name:'大豆', exch:'CBOT', el:'混合', la:'+ 强利多', mech:'阿根廷受益 vs 巴西南部受伤;拉尼娜对阿根廷毁灭性', eld:'mix', lad:'pos' },
   { code:'ZC', name:'玉米', exch:'CBOT', el:'− 轻利空', la:'+ 中利多', mech:'厄尔尼诺年美中西温和授粉;拉尼娜年美中西干旱', eld:'neg', lad:'pos' },
-  { code:'ZW', name:'小麦', exch:'CBOT', el:'+ 中利多', la:'+ 轻利多', mech:'澳洲东部干旱减产;印度减产禁运;黑海受战争主导', eld:'pos', lad:'pos' },
+  { code:'ZW', name:'小麦', exch:'CBOT', el:'+ 中利多', la:'+ 轻利多', mech:'12月ABARES：澳洲小麦预测同比-11.2%，面积同比-14.8%，产区分化；不是已实现全球缺口。印度/黑海旧判断未重核', eld:'pos', lad:'pos' },
   { code:'CT', name:'棉花', exch:'ICE', el:'+ 轻利多', la:'+ 中利多', mech:'拉尼娜年德州干旱严重;印度季风影响次要', eld:'pos', lad:'pos' },
   { code:'RS', name:'菜籽', exch:'ICE', el:'− 轻利空', la:'+ 中利多', mech:'加拿大草原对 ENSO 弱;但拉尼娜叠加可致大旱(2021)', eld:'neg', lad:'pos' },
   { code:'CC', name:'可可', exch:'ICE', el:'○ 中性', la:'○ 中性', mech:'西非对 ENSO 遥相关弱,主要靠大西洋/Sahel 系统', eld:'zero', lad:'zero' },
@@ -4122,7 +4122,7 @@ const ensoMarketScores = [
     advice:'棕榈减产传导+45Z 生柴政策托底。三油共振板块性机会,跟随棕榈油方向但弹性更弱。' },
   { code:'ZW', name:'小麦',      dir:'long',    dirLabel:'做多',
     certainty:3, elasticity:3, timing:3, liquidity:5, total:14,
-    advice:'澳洲东部减产+印度禁运延续。但黑海战争主导 > ENSO 信号,信噪比低。观察 7-9 月澳洲冬麦生长。' },
+    advice:'12月5日核验ABARES：2026/27澳麦预测3195.9万吨、同比-11.2%，含面积下降；全国冬作较九月预测上调13%。削弱把强ENSO直接当全国减产的判断；关注收获品质和出口可用量。原做多标签/14分是未重估历史，不是本轮交易建议。' },
   { code:'RM', name:'罗布斯塔',  dir:'long',    dirLabel:'做多',
     certainty:4, elasticity:4, timing:4, liquidity:3, total:15,
     advice:'越南/印尼干旱窗口已开。但 ICE 合约薄,单边风险大。与阿咖价差交易更稳。' },
@@ -4250,7 +4250,7 @@ const futuresScreeners = [
   {
     rank:6, code:'ZW', name:'小麦', bias:'watch', biasLabel:'观察',
     scores:[3,5,2,4,2,5], total:21,
-    thesis:'<b>主逻辑:</b> <a href="https://esmis.nal.usda.gov/sites/default/release-files/796142/wasde1126.pdf#page=8" target="_blank" rel="noopener noreferrer">十一月 WASDE</a>预测2026/27全球生产缺口率0.25%、库消比33.85%，不是今日现货缺口；旧0.8%已替换，原评分未重算。<br><b>观察:</b> 澳洲天气、出口政策与可动用库存。<br><b>风险:</b> 全球库存不全可出口，不能直接推导行情强度。',
+    thesis:'<b>主逻辑:</b> <a href="https://esmis.nal.usda.gov/sites/default/release-files/796142/wasde1126.pdf#page=8" target="_blank" rel="noopener noreferrer">十一月 WASDE</a>预测2026/27全球生产缺口率0.25%、库消比33.85%，不是今日现货缺口；旧0.8%已替换，原评分未重算。<br><b>观察:</b> <a href="https://www.agriculture.gov.au/abares/research-topics/agricultural-outlook/australian-crop-report/december-2026" target="_blank" rel="noopener noreferrer">12月ABARES</a>澳麦3195.9万吨、同比-11.2%为2026/27预测；面积-14.8%，不是纯天气损失。不能以澳洲数替换全球WASDE或重复加天气分，出口可用库存仍待。<br><b>风险:</b> 全球库存不全可出口，不能直接推导行情强度。',
     matrixCode:'ZW'
   },
   {

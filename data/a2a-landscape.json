@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-03",
-  "last_checked_at": "2026-12-03T02:10:44.755996+00:00",
+  "as_of": "2026-12-05",
+  "last_checked_at": "2026-12-05T00:58:41.307720+00:00",
   "coverage_note": "首轮公开证据基线；持续扩展，不代表穷尽全市场。成熟度是研究归类，不是认证或投资评级。",
   "summary": "通信与接入已有可用组件；跨组织信任、任务交付和支付后的责任闭环，是判断基础设施成色的关键。",
   "layers": [
@@ -1003,6 +1003,21 @@
       "related": [],
       "checked_at": "2026-11-28",
       "adoption": "11月12日联合案例：用户确认后完成真实航班付款出票。非规模采用证据。"
+    },
+    {
+      "id": "aws-agentcore-payments",
+      "name": "Amazon Bedrock AgentCore Payments",
+      "participant": "AWS",
+      "layer": "payment",
+      "stage": "有官方接入文档",
+      "scope": "扩展",
+      "capability": "统一Amazon Pay、Stripe、PayPal收款意图；买家确认具体商户与金额，再由商户后台完成支付；另有钱包微支付与AWS账单路径。",
+      "source": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/payments-agentic-commerce.html",
+      "checked_at": "2026-12-05",
+      "related": [],
+      "adoption": "本轮核验官方文档，未独立核验真实客户规模。",
+      "gap": "收款支持5个美欧区域及USD/EUR，仍受支付商账户限制；买家确认不认证身份，退款争议webhook由商户自接。",
+      "pricing_source": "https://aws.amazon.com/bedrock/agentcore/pricing/"
     }
   ],
   "events": [
@@ -1586,12 +1601,17 @@
       "name": "AWS AgentCore Payments",
       "layer": "payment",
       "source": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/payments-process-payment.html",
-      "question": "12月3日补官方计费：编排API不另收费，第三方处理/钱包操作与其他云能力照常收费。Marketplace退款联系卖家批准后出账调整。地区准入、完整费用和真实采用仍待核验。",
+      "question": "12月5日纳入官方文档基线；收款支持5个美欧区域、USD/EUR，批准不等于身份认证，退款争议通知需自接。继续查账户准入、真实采用、跨通道预算与售后实测。",
       "pricing_source": "https://aws.amazon.com/bedrock/agentcore/pricing/",
       "refund_source": "https://docs.aws.amazon.com/marketplace/latest/buyerguide/buyer-paying-for-products.html"
     }
   ],
   "checks": [
+    {
+      "date": "2026-12-05",
+      "status": "部分核验",
+      "note": "部分核验：对照12月3日并回看近7天；AWS收款文档明确买家确认不等于身份认证，退款争议通知由支付商直达商户webhook，AgentCore不转发。补地区币种与参与者基线；12月4日无完成记录，其他队列未全量覆盖。"
+    },
     {
       "date": "2026-12-03",
       "status": "部分核验",
@@ -1899,7 +1919,8 @@
         "alchemy-agentpay",
         "travelport",
         "booked-ai",
-        "basis-theory"
+        "basis-theory",
+        "aws-agentcore-payments"
       ]
     },
     {

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-05",
-  "last_checked_at": "2026-12-05T00:58:41.307720+00:00",
+  "as_of": "2026-12-06",
+  "last_checked_at": "2026-12-06T02:21:27.301793+00:00",
   "coverage_note": "首轮公开证据基线；持续扩展，不代表穷尽全市场。成熟度是研究归类，不是认证或投资评级。",
   "summary": "通信与接入已有可用组件；跨组织信任、任务交付和支付后的责任闭环，是判断基础设施成色的关键。",
   "layers": [
@@ -96,11 +96,13 @@
         "gateway",
         "coinbase"
       ],
-      "checked_at": "2026-11-06",
+      "checked_at": "2026-12-06",
       "adoption": "未在本轮独立核验生产规模",
       "participant": "MCP 社区",
       "protocol_version": "2026-07-28",
-      "version_source": "https://github.com/modelcontextprotocol/modelcontextprotocol/releases"
+      "version_source": "https://github.com/modelcontextprotocol/modelcontextprotocol/releases",
+      "release_plan_source": "https://blog.modelcontextprotocol.io/posts/mcp-release-cycle/",
+      "release_plan": "11月11日宣布半年发布节奏，下一规范目标2027-03-30；这是计划，不改变现有消息或版本协商。"
     },
     {
       "id": "anp",
@@ -1018,9 +1020,46 @@
       "adoption": "本轮核验官方文档，未独立核验真实客户规模。",
       "gap": "收款支持5个美欧区域及USD/EUR，仍受支付商账户限制；买家确认不认证身份，退款争议webhook由商户自接。",
       "pricing_source": "https://aws.amazon.com/bedrock/agentcore/pricing/"
+    },
+    {
+      "id": "krungthai-agent-pay",
+      "name": "Krungthai Bank / PromptPay Agent支付概念验证",
+      "participant": "Krungthai Bank、Mastercard、National ITMX",
+      "layer": "payment",
+      "stage": "概念验证",
+      "scope": "扩展",
+      "capability": "探索让购物助手通过关联银行账户付款；公告引述PromptPay Request to Pay概念验证。",
+      "source": "https://www.mastercard.com/news/ap/en/newsroom/press-releases/en/2026/mastercard-and-krungthai-bank-expand-agentic-commerce-with-bank-account-payments/",
+      "checked_at": "2026-12-06",
+      "related": [],
+      "adoption": "12月1日联合公告中的概念验证，非普遍开放或独立客户规模证据。",
+      "gap": "开放日期、商户范围、收费、授权撤销和退款争议均待核验；与Krungthai Card卡支付试点分开。"
     }
   ],
   "events": [
+    {
+      "id": "krungthai-promptpay-poc-20261201",
+      "date": "2026-12-01",
+      "announced_at": "2026-12-01",
+      "observed_at": "2026-12-06",
+      "title": "泰国银行账户Agent支付概念验证",
+      "type": "概念验证",
+      "layer": "payment",
+      "summary": "Mastercard与Krungthai Bank探索银行账户付款；National ITMX在公告中描述PromptPay Request to Pay概念验证。",
+      "impact": "新增银行账户付款路径的早期证据，尚不能视为消费者可直接使用。",
+      "source": "https://www.mastercard.com/news/ap/en/newsroom/press-releases/en/2026/mastercard-and-krungthai-bank-expand-agentic-commerce-with-bank-account-payments/",
+      "projects": [
+        "krungthai-agent-pay"
+      ],
+      "notify": false,
+      "reader_title": "购物助手也在试着用银行账户结账",
+      "reader_summary": "泰国团队正在验证：让助手发起购物付款，再沿用熟悉的银行账户支付方式。",
+      "reader_impact": "目前仍是概念验证。能在哪些商家用、收多少手续费、出错怎么退款，还要继续查。",
+      "previous_state": "本地图未收录该银行账户路线",
+      "new_state": "已核验12月1日公告中的概念验证，非正式开放",
+      "evidence_type": "厂商联合公告及参与方引述，未独立复现",
+      "next_step": "查银行与商户独立证据、开放范围、费用及售后责任"
+    },
     {
       "id": "x402-voucher-advisory-20261118",
       "date": "2026-11-18",
@@ -1432,7 +1471,7 @@
     {
       "name": "Higress / Spring AI Alibaba / AgentScope",
       "layer": "network",
-      "question": "HiMarket 上架指南已核验；Higress PR #4650 规范仓库缓存页仍Open（缓存10月20日），自述未发布镜像；实时合并状态、发布与兼容实测仍待核验。 11月10日补核Nacos 3.3.0正式发布；RAD迁移与跨框架实测继续查。 11月28日核验Nacos 3.3.1安全结构迁移要求，升级兼容仍需实测。"
+      "question": "12月6日读取PR4650官方页面（抓取约2天前）仍Open；不当作已发布。实时合并、镜像发布、回调保护与互操作仍待核验；Nacos 3.3.1升级兼容需实测。"
     },
     {
       "name": "支付宝 / Ant International",
@@ -1604,9 +1643,26 @@
       "question": "12月5日纳入官方文档基线；收款支持5个美欧区域、USD/EUR，批准不等于身份认证，退款争议通知需自接。继续查账户准入、真实采用、跨通道预算与售后实测。",
       "pricing_source": "https://aws.amazon.com/bedrock/agentcore/pricing/",
       "refund_source": "https://docs.aws.amazon.com/marketplace/latest/buyerguide/buyer-paying-for-products.html"
+    },
+    {
+      "name": "Krungthai银行账户Agent支付",
+      "layer": "payment",
+      "source": "https://www.mastercard.com/news/ap/en/newsroom/press-releases/en/2026/mastercard-and-krungthai-bank-expand-agentic-commerce-with-bank-account-payments/",
+      "question": "概念验证已读；继续核验正式开放、实际商户、费用、授权撤销和退款争议。不得混同4月Krungthai Card卡支付试点。"
+    },
+    {
+      "name": "MCP下一规范与SDK配套",
+      "layer": "protocol",
+      "source": "https://blog.modelcontextprotocol.io/posts/mcp-release-cycle/",
+      "question": "下一规范目标2027-03-30；跟踪提案冻结、Tier1 SDK beta和稳定支持，计划不等于发布。"
     }
   ],
   "checks": [
+    {
+      "date": "2026-12-06",
+      "status": "部分核验",
+      "note": "部分核验：对照12月5日并检索近7天；补12月1日Krungthai银行账户付款概念验证，非正式开放；补MCP11月11日发布节奏计划；Higress4650官方抓取页仍Open，实时状态未确认。AGNTCY检索未取得有效新证据；其余协议、SDK、支付及中国生态队列未全量覆盖，不等于无变化。"
+    },
     {
       "date": "2026-12-05",
       "status": "部分核验",
@@ -2074,7 +2130,7 @@
       "model": "按成功处理笔数或交易额；另有网络等费用",
       "judgment": "可量化单价，规模待证明",
       "moat": "可靠结算、合规接入、风控与分发",
-      "evidence": "Coinbase 2026-03-11 公告：每月前 1,000 笔免费，之后 $0.001 / 笔（该 facilitator 服务口径）；Circle 2026-04-29 的免逐笔 gas 描述不等于零总费用，最低付款金额不作收费单价，完整费用待核验。 2026-11-03核验Coinbase Q3财报第14页：CDP TPV排除x402，不能代表Agent支付量，更不是Agent收入或利润。 P2Flux文档（2026-11-04核验）：逐笔结算收max(1%, $0.003)，预付批量模式3%；模式口径不同，不能当作行业统一费率。 Alchemy AgentPay价目（2026-11-08核验）：Growth每月$20含2万请求，超量$1.50/千请求；Free仅测试资金100请求/月。请求不等于成功交易，此处不是支付网络等全部费用或净收入。 2026-11-13核验PayAI：按网络每笔消耗积分，1美元=1000积分，首次1000积分免费；网络gas加价每日更新，不按金额抽成。动态单价表未加载，不能套用单一费率估收入。 2026-11-23核验Stripe机器支付：卡最低0.50美元，稳定币最低0.01 USDC；MPP会话可按更小增量计费但最低结算0.01 USDC。这是金额门槛，不是服务费率。 11月24日补核MPP会话：不足一分结算尾数会被舍弃，应区分计量收入与实际入账；示例单价不是平台统一费率。 批量结算凭证验证通过不等于已入账；本轮安全公告未披露实际损失金额。 AWS文档另列Marketplace报价通过AWS账单支付的路径；账单金额不等于平台收入，费率与退款待查。 2026-12-03核验AWS：支付编排API无额外收费，处理费由PSP收取；微支付按CDP/Privy钱包操作收费，其他云能力另计。未把示例价格当统一费率。",
+      "evidence": "Coinbase 2026-03-11 公告：每月前 1,000 笔免费，之后 $0.001 / 笔（该 facilitator 服务口径）；Circle 2026-04-29 的免逐笔 gas 描述不等于零总费用，最低付款金额不作收费单价，完整费用待核验。 2026-11-03核验Coinbase Q3财报第14页：CDP TPV排除x402，不能代表Agent支付量，更不是Agent收入或利润。 P2Flux文档（2026-11-04核验）：逐笔结算收max(1%, $0.003)，预付批量模式3%；模式口径不同，不能当作行业统一费率。 Alchemy AgentPay价目（2026-11-08核验）：Growth每月$20含2万请求，超量$1.50/千请求；Free仅测试资金100请求/月。请求不等于成功交易，此处不是支付网络等全部费用或净收入。 2026-11-13核验PayAI：按网络每笔消耗积分，1美元=1000积分，首次1000积分免费；网络gas加价每日更新，不按金额抽成。动态单价表未加载，不能套用单一费率估收入。 2026-11-23核验Stripe机器支付：卡最低0.50美元，稳定币最低0.01 USDC；MPP会话可按更小增量计费但最低结算0.01 USDC。这是金额门槛，不是服务费率。 11月24日补核MPP会话：不足一分结算尾数会被舍弃，应区分计量收入与实际入账；示例单价不是平台统一费率。 批量结算凭证验证通过不等于已入账；本轮安全公告未披露实际损失金额。 AWS文档另列Marketplace报价通过AWS账单支付的路径；账单金额不等于平台收入，费率与退款待查。 2026-12-03核验AWS：支付编排API无额外收费，处理费由PSP收取；微支付按CDP/Privy钱包操作收费，其他云能力另计。未把示例价格当统一费率。 12月6日补核Krungthai银行账户概念验证，公告未披露费率或分成，不能据此推算收入。",
       "source": "https://www.coinbase.com/developer-platform/discover/launches/x402facilitator-polygon",
       "checked_at": "2026-10-08",
       "evidence_source": "https://investor.coinbase.com/files/content_files/Q3_26-Earnings-Deck.pdf",
@@ -2084,7 +2140,8 @@
       "stripe_source": "https://docs.stripe.com/payments/machine",
       "stripe_sessions_source": "https://docs.stripe.com/payments/machine/mpp/sessions",
       "aws_payment_source": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/payments-process-payment.html",
-      "aws_pricing_source": "https://aws.amazon.com/bedrock/agentcore/pricing/"
+      "aws_pricing_source": "https://aws.amazon.com/bedrock/agentcore/pricing/",
+      "krungthai_source": "https://www.mastercard.com/news/ap/en/newsroom/press-releases/en/2026/mastercard-and-krungthai-bank-expand-agentic-commerce-with-bank-account-payments/"
     },
     {
       "layer": "commerce",

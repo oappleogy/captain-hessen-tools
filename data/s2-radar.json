@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-07T07:32:49",
-  "data_as_of": "2026-12-04",
-  "data_lag_days": 3,
+  "timestamp": "2026-12-07T21:02:57",
+  "data_as_of": "2026-12-07",
+  "data_lag_days": 0,
   "system_state": {
     "state": "STRESSED_MILD",
     "label": "轻度承压",
@@ -43,7 +43,7 @@
     },
     "F": {
       "name": "F｜反馈",
-      "score": -0.14,
+      "score": -0.19,
       "state": "►",
       "light": "yellow",
       "note": "情绪混合，反馈方向尚未确认",
@@ -53,27 +53,27 @@
     },
     "C": {
       "name": "C｜协调",
-      "score": -0.14,
+      "score": -0.2,
       "state": "►",
       "light": "yellow",
       "note": "部分信号出现分化，协调性下降",
       "confidence": "★★★",
       "name_cn": "市场协调",
-      "status": "neutral"
+      "status": "stressed"
     },
     "N": {
       "name": "N｜叙事",
-      "score": -0.15,
+      "score": -0.22,
       "state": "►",
       "light": "yellow",
       "note": "叙事出现分化或转向迹象",
       "confidence": "★★",
       "name_cn": "叙事共识",
-      "status": "neutral"
+      "status": "stressed"
     },
     "T": {
       "name": "T｜技术失配",
-      "score": 0.03,
+      "score": 0.08,
       "state": "►",
       "light": "yellow",
       "note": "技术-制度出现摩擦，部分行业承压",
@@ -129,8 +129,9 @@
     "early_warning": "无"
   },
   "extremes": {
-    "count": 1,
+    "count": 2,
     "categories": [
+      "VIX恐慌指数=22.8 (历史90%分位)",
       "Nasdaq波动率(VXN)=30.3 (历史95%分位)"
     ]
   },
@@ -147,11 +148,11 @@
     "china": "外部压力减轻，国内市场可以回归自身逻辑。关注政策方向和行业催化剂。"
   },
   "key_metrics": {
-    "extreme_count": 1,
+    "extreme_count": 2,
     "vix": {
-      "value": 21.7,
-      "percentile": 87,
-      "desc": "市场恐惧情绪偏高"
+      "value": 22.8,
+      "percentile": 90,
+      "desc": "市场恐惧情绪极端，过去三年罕见"
     },
     "credit_spread": {
       "value": 3.48,

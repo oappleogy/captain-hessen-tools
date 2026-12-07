@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-07",
   "market": "US",
   "market_label": "美股",
   "regime_position_cap": {
@@ -13,17 +13,17 @@
   },
   "opportunity_sizing": [
     {
-      "opportunity": "看多美股科技/AI（景气39低于体制'easing'预期下界50）",
-      "sector": "科技/AI",
-      "type": "regime_mismatch",
-      "win_rate": 0.6,
-      "win_rate_source": "保守默认值（待vault/decisions积累后替换）",
+      "opportunity": "看多美股银行/金融（地产/REITs需求尚未传导）",
+      "sector": "银行/金融↔地产/REITs",
+      "type": "supply_chain_scissors",
+      "win_rate": 0.55,
+      "win_rate_source": "保守默认值（传导时滞不确定）",
       "payoff_ratio": 1.5,
       "payoff_source": "默认1.5",
-      "kelly_raw": 0.3333,
-      "kelly_safe": 0.1667,
-      "suggested_size": "16.7%",
-      "suggested_size_pct": 16.7,
+      "kelly_raw": 0.25,
+      "kelly_safe": 0.125,
+      "suggested_size": "12.5%",
+      "suggested_size_pct": 12.5,
       "cap_binding": "25%单笔上限未触发",
       "viable": true
     },
@@ -45,35 +45,45 @@
   ],
   "portfolio_risk": {
     "factor_concentration": {
-      "利率": {
-        "level": "低",
-        "count": 1,
-        "sectors": [
-          "科技/AI"
-        ],
-        "details": [
-          "科技/AI(高(r=+15))"
-        ]
-      },
       "风险(VIX)": {
         "level": "高",
         "count": 2,
         "sectors": [
-          "科技/AI",
+          "银行/金融",
           "银行/金融"
         ],
         "details": [
-          "科技/AI(高(v=+12))",
+          "银行/金融(高(v=+15))",
           "银行/金融(高(v=+15))"
+        ]
+      },
+      "利率": {
+        "level": "低",
+        "count": 1,
+        "sectors": [
+          "地产/REITs"
+        ],
+        "details": [
+          "地产/REITs(极高(r=+30))"
+        ]
+      },
+      "美元": {
+        "level": "低",
+        "count": 1,
+        "sectors": [
+          "地产/REITs"
+        ],
+        "details": [
+          "地产/REITs(中(d=-10))"
         ]
       }
     },
     "warnings": [
-      "风险(VIX)因子集中度偏高（2个持仓: 科技/AI, 银行/金融），考虑对冲或减仓",
+      "风险(VIX)因子集中度偏高（2个持仓: 银行/金融, 银行/金融），考虑对冲或减仓",
       "注意: 风险(VIX)因子上有方向对冲——可能降低净暴露但增加交易成本"
     ],
     "involved_sectors": [
-      "科技/AI",
+      "地产/REITs",
       "银行/金融"
     ]
   },

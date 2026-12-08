@@ -2,8 +2,8 @@
   "schema_version": 1,
   "kind": "earnings",
   "title": "供电链财报记录：原公司字段的数据来源",
-  "checked_on": "2026-12-05",
-  "scope": "六家公司、十条财季记录。本轮只补BE Q3正式10-Q合同资产流转与9M现金；其余九行保留原核验日。单位百万美元，EPS美元/股；原评分、机构一致预期及估值未重算。 12月5日仅在原GEV Q3行补12月3日会议的订单预期与SoftBank项目收款口径；Q3实际值及其他公司原观察期不变。",
+  "checked_on": "2026-12-08",
+  "scope": "六家公司、十条财季记录。本轮只补BE Q3正式10-Q合同资产流转与9M现金；其余九行保留原核验日。单位百万美元，EPS美元/股；原评分、机构一致预期及估值未重算。 12月5日仅在原GEV Q3行补12月3日会议的订单预期与SoftBank项目收款口径；Q3实际值及其他公司原观察期不变。 12月8日补VRT Q3附注递延收入和10月26日UIG季后交割；原单季数值、其余九行与各自观察期不变。",
   "columns": [
     {
       "key": "label",
@@ -238,7 +238,7 @@
       "period_end": "2026-09-30",
       "period": "2026-07-01至2026-09-30",
       "announced": "2026-10-28",
-      "checked_on": "2026-11-03",
+      "checked_on": "2026-12-08",
       "stage": "公司未经审计季度实际",
       "currency": "USD",
       "unit": "million",
@@ -249,15 +249,51 @@
       "adjusted_eps": 2.21,
       "operating_cash_flow_musd": 794,
       "adjusted_free_cash_flow_musd": 652.2,
-      "known": "单季经营现金流794，资本开支139.1及资本化软件2.7，复算调整后自由现金流652.2百万美元；不是九个月现金流2660.6。",
+      "known": "单季经营现金流794，资本开支139.1及资本化软件2.7，复算调整后自由现金流652.2百万美元；不是九个月现金流2660.6。 10月28日10-Q附注4：9月30日流动递延收入4120.5、非流动125.2百万美元，2025年底分别1814.7、107.6；Q3从流动递延收入确认619.1百万，余额增长不能直接当现金流或新收入。附注3：UIG于10月26日交割，支付14.5亿美元现金，另最多11.5亿美元附EBITDA条件、分两笔潜在对价，不是已支付。交割在季后，不计入Q3收入/现金。",
       "guidance": "2026全年收入14650百万美元、调整后EPS7.15为10月28日指引中值，非实际结果。",
-      "unknown": "订单兑现、取消条款、统一机构预期仍待核；并购贡献不能全部当有机增长。",
-      "impact": "补上Q3收入与正现金流证据，但不能据此称全链双超预期或刷新旧估值。",
+      "unknown": "订单兑现、取消条款、统一机构预期仍待核；并购贡献不能全部当有机增长。 客户逐单取消/验收条件仍缺；UIG收购会计与或有对价计量待年报，本轮仅补读附注3/4相关段，不称全篇或合同全文核验。",
+      "impact": "补上Q3收入与正现金流证据，但不能据此称全链双超预期或刷新旧估值。 递延收入转化证据增强，但余额不等于已履约；季后并购增加后续现金支出观察节点，不改变Q3现金或旧评分。",
       "sources": [
         {
           "title": "Vertiv Q3官方业绩及单季现金流",
           "url": "https://investors.vertiv.com/news/news-details/2026/Vertiv-Reports-Strong-Third-Quarter-2026-with-Net-Sales-Growth-of-61-Organic-Orders-Growth-over-100-and-Diluted-EPS-Growth-of-91-Adjusted-Diluted-EPS-Growth-of-78-Raises-Full-Year-2026-Guidance-Across-All-Key-Metrics/default.aspx",
           "date": "2026-10-28"
+        },
+        {
+          "title": "Vertiv Q3 10-Q附注3季后事项、附注4递延收入表；非客户合同全文",
+          "url": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026067893/vrt-20260930.htm",
+          "date": "2026-10-28"
+        }
+      ],
+      "history": [
+        {
+          "id": "VRT-2026Q3",
+          "label": "VRT · Vertiv（Q3）",
+          "period_end": "2026-09-30",
+          "period": "2026-07-01至2026-09-30",
+          "announced": "2026-10-28",
+          "checked_on": "2026-11-03",
+          "stage": "公司未经审计季度实际",
+          "currency": "USD",
+          "unit": "million",
+          "revenue_musd": 4312.8,
+          "revenue_yoy_pct": 61,
+          "organic_yoy_pct": 55,
+          "gaap_eps": 1.95,
+          "adjusted_eps": 2.21,
+          "operating_cash_flow_musd": 794,
+          "adjusted_free_cash_flow_musd": 652.2,
+          "known": "单季经营现金流794，资本开支139.1及资本化软件2.7，复算调整后自由现金流652.2百万美元；不是九个月现金流2660.6。",
+          "guidance": "2026全年收入14650百万美元、调整后EPS7.15为10月28日指引中值，非实际结果。",
+          "unknown": "订单兑现、取消条款、统一机构预期仍待核；并购贡献不能全部当有机增长。",
+          "impact": "补上Q3收入与正现金流证据，但不能据此称全链双超预期或刷新旧估值。",
+          "sources": [
+            {
+              "title": "Vertiv Q3官方业绩及单季现金流",
+              "url": "https://investors.vertiv.com/news/news-details/2026/Vertiv-Reports-Strong-Third-Quarter-2026-with-Net-Sales-Growth-of-61-Organic-Orders-Growth-over-100-and-Diluted-EPS-Growth-of-91-Adjusted-Diluted-EPS-Growth-of-78-Raises-Full-Year-2026-Guidance-Across-All-Key-Metrics/default.aspx",
+              "date": "2026-10-28"
+            }
+          ]
         }
       ]
     },
@@ -518,5 +554,5 @@
     "各公司自由现金流及非GAAP调整定义不同，不能未经调节直接比较利润质量。",
     "各公司旧行保留当时未知项和各自核验日，后续已补结果另列新行；其余公司、完整现金来源与预期差仍待核。"
   ],
-  "last_updated": "2026-12-05"
+  "last_updated": "2026-12-08"
 }

@@ -114,7 +114,7 @@ function loadFinancialReview(){
       c.dc=row.ongoing_adjusted_ebitda_musd!=null?'持续经营调整EBITDA $'+row.ongoing_adjusted_ebitda_musd+'M（Q3，非单列AI收入）':c.dc+'（原Q1字段，未复核）';
       c.note=financialText(row);c.review=row;
     });});
-    document.getElementById('financial-status').textContent='财报字段：六家公司已有2026Q3数据；12月1日补BE合同资产及9M现金，12月5日补GEV会议预收款/订单预期，Q3实际值不改。预收款不等于收入；其他行保留各自核验日，其余公司、机构预期、旧评分和估值未更新。';
+    document.getElementById('financial-status').textContent='财报字段：六家公司已有2026Q3数据；12月8日补VRT季报递延收入及10月26日UIG交割，原BE合同资产、GEV预收款和Q3实际值保留。合同负债不等于收入，季后并购付款不计入Q3现金；其他行保留各自核验日，其余公司、机构预期、旧评分和估值未更新。';
     renderContent();
   }).catch(function(){document.getElementById('financial-status').textContent='财报数据读取失败，已有字段保留其显示观察期，不表示本轮更新成功；请重试。';});
 }

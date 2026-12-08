@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "inventory_checked_at": "2026-12-06",
+  "inventory_checked_at": "2026-12-08",
   "timezone": "Asia/Shanghai",
   "rules": [
     "巡检日期不等于研究更新日期；数据观察期不等于公告日期。",
@@ -701,7 +701,7 @@
       ],
       "cadence": "weekly",
       "baseline_as_of": "2026-09-24",
-      "last_checked": "2026-12-06",
+      "last_checked": "2026-12-08",
       "last_research_update": "2026-11-03",
       "next_due": "2026-11-06",
       "review_state": "partial",
@@ -865,6 +865,10 @@
         {
           "date": "2026-12-06",
           "result": "12月4日周五后回读仍为2026-W46、asOf=11月13日23:59CST；W47—W49尚未取得新产物。页面可访问不等于新周报成功，不推进原11月6日积压，不重复建任务。"
+        },
+        {
+          "date": "2026-12-08",
+          "result": "线上原页及数据HTTP200，但周报仍W46、asOf11月13日23:59CST，未取得后续完整周产物；可达不等于恢复。仅检查独立任务成果，不重建或代跑任务，研究日与原超期不改。"
         }
       ]
     },
@@ -1006,8 +1010,8 @@
       ],
       "cadence": "quarterly",
       "baseline_as_of": "2026-06-24",
-      "last_checked": "2026-12-05",
-      "last_research_update": "2026-12-05",
+      "last_checked": "2026-12-08",
+      "last_research_update": "2026-12-08",
       "next_due": "2026-10-09",
       "review_state": "partial",
       "owner": "专题维护",
@@ -1230,6 +1234,21 @@
               "date": "2026-12-03"
             }
           ]
+        },
+        {
+          "date": "2026-12-08",
+          "title": "VRT原公司行补递延收入与季后并购付款",
+          "body": "9月30日流动/非流动递延收入4120.5/125.2百万美元，Q3从流动递延收入确认619.1百万；余额增加不等于本期现金。UIG10月26日已交割，现金14.5亿美元与最多11.5亿美元附条件对价分开，不能计入Q3。原单季数据和其他九行保留，增强履约转化观察但逐单取消/验收仍缺，不重排旧评分或延后积压。",
+          "source_period": "Q3 7—9月及9月30日余额；另列10月26日季后交割；12月8日补读10-Q附注3/4",
+          "event_date": "2026-09-30 / 2026-10-26",
+          "announced_on": "2026-10-28",
+          "sources": [
+            {
+              "title": "Vertiv Q3 10-Q附注3季后事项、附注4递延收入表；非客户合同全文",
+              "url": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026067893/vrt-20260930.htm",
+              "date": "2026-10-28"
+            }
+          ]
         }
       ],
       "checks": [
@@ -1305,6 +1324,17 @@
         {
           "date": "2026-12-05",
           "result": "12月3日官方会议逐字稿第1—3页核收款先于收入、Q4与2027合同/档期预期；回填原GEV说明与guidance字段，Q3实际值不变。增强需求承诺但不把预付款/档期当盈利；客户合同、验收和取消条件仍缺，原积压不后移。"
+        },
+        {
+          "date": "2026-12-08",
+          "result": "9月30日流动/非流动递延收入4120.5/125.2百万美元，Q3从流动递延收入确认619.1百万；余额增加不等于本期现金。UIG10月26日已交割，现金14.5亿美元与最多11.5亿美元附条件对价分开，不能计入Q3。原单季数据和其他九行保留，增强履约转化观察但逐单取消/验收仍缺，不重排旧评分或延后积压。",
+          "sources": [
+            {
+              "title": "Vertiv Q3 10-Q附注3季后事项、附注4递延收入表；非客户合同全文",
+              "url": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026067893/vrt-20260930.htm",
+              "date": "2026-10-28"
+            }
+          ]
         }
       ]
     },
@@ -1316,7 +1346,7 @@
       ],
       "cadence": "monthly",
       "baseline_as_of": "2026-05",
-      "last_checked": "2026-12-01",
+      "last_checked": "2026-12-08",
       "last_research_update": "2026-12-01",
       "next_due": "2026-11-11",
       "review_state": "partial",
@@ -1436,6 +1466,20 @@
               "date": "首次发布日期未标明"
             }
           ]
+        },
+        {
+          "date": "2026-12-08",
+          "result": "官方2026月营收原表十一月仍空，十月586890百万新台币保留；官方日历十一月计划12月10日13:30台北公布。未提前填十一月值；本次仅月报/日历，不代表CoWoS产能、客户订单及全部工厂验证完成，研究日与截止不变。",
+          "sources": [
+            {
+              "title": "TSMC原月营收表",
+              "url": "https://investor.tsmc.com/english/monthly-revenue/2026"
+            },
+            {
+              "title": "TSMC官方披露日历",
+              "url": "https://investor.tsmc.com/english/financial-calendar"
+            }
+          ]
         }
       ]
     },
@@ -1448,7 +1492,7 @@
       ],
       "cadence": "quarterly",
       "baseline_as_of": "2026-05",
-      "last_checked": "2026-12-01",
+      "last_checked": "2026-12-08",
       "last_research_update": "2026-11-23",
       "next_due": "2026-10-13",
       "review_state": "partial",
@@ -1626,6 +1670,16 @@
               "date": "2026-12-01"
             }
           ]
+        },
+        {
+          "date": "2026-12-08",
+          "result": "SEC提交列表经网页通道读取成功（本机直接下载403）：最新13F-HR仍11月16日提交、9月30日观察期、0000935836-26-000610；未见更新的13F-HR/A。现有23行及Q2比较不变；不是实时持仓，也未复核全部13D/G与未披露资产，原积压不后移。",
+          "sources": [
+            {
+              "title": "SEC公司提交原始索引",
+              "url": "https://data.sec.gov/submissions/CIK0002045724.json"
+            }
+          ]
         }
       ]
     },
@@ -1637,7 +1691,7 @@
       ],
       "cadence": "daily",
       "baseline_as_of": "2026-10-08",
-      "last_checked": "2026-12-06",
+      "last_checked": "2026-12-08",
       "last_research_update": null,
       "next_due": "2026-10-09",
       "review_state": "pipeline",
@@ -1740,6 +1794,10 @@
         {
           "date": "2026-12-06",
           "result": "生成时间12月6日01:20:10UTC，累计来源as_of=12月5日05:05:12UTC；official_30d仍stale_fallback。生成成功不等于30日官方窗口已恢复，不改研究日或截止。"
+        },
+        {
+          "date": "2026-12-08",
+          "result": "产物生成12月8日01:20UTC，累计来源截至12月7日05:03UTC；official_30d仍stale_fallback、cumulative为live，不能用新生成日称全部交易窗口新鲜。HTTP与主分支一致；本轮未审计交易清洗或真实购买，不改研究日/截止。"
         }
       ]
     },
@@ -1752,9 +1810,9 @@
       ],
       "cadence": "daily",
       "baseline_as_of": "2026-10-08",
-      "last_checked": "2026-12-06",
+      "last_checked": "2026-12-08",
       "last_research_update": null,
-      "next_due": "2026-12-07",
+      "next_due": "2026-12-09",
       "review_state": "pipeline",
       "owner": "既有A2A任务",
       "schedule": {
@@ -1887,6 +1945,10 @@
         {
           "date": "2026-12-06",
           "result": "线上JSON与当前公开仓一致：as_of=2026-12-06、last_checked_at=02:21:27UTC；原A2A页HTTP200。仅验收独立任务本日产物/发布，不代做全项目生产采用核验，不重复创建任务。"
+        },
+        {
+          "date": "2026-12-08",
+          "result": "独立产物as_of12月8日、last_checked_at01:04:55UTC，JSON与原页HTTP200并与当前公开主分支一致；产物注明接续12月7日未完成发布，本任务不补写7日成功。仅完成限定运行/发布验收，不代称协议/SDK/真实生产采用全覆盖，不重复创建任务。"
         }
       ]
     },
@@ -1898,8 +1960,8 @@
       ],
       "cadence": "weekly",
       "baseline_as_of": "2026-05",
-      "last_checked": "2026-11-30",
-      "last_research_update": "2026-11-30",
+      "last_checked": "2026-12-08",
+      "last_research_update": "2026-12-08",
       "next_due": "2026-10-12",
       "review_state": "partial",
       "owner": "专题维护",
@@ -2049,6 +2111,21 @@
               "date": "2026-10-27"
             }
           ]
+        },
+        {
+          "date": "2026-12-08",
+          "title": "Lumentum原交易字段更新目标时间，尚非完成收购",
+          "body": "Marvell12月1日管理层将交割目标提前至自然年2027年底，原11月2日预计2028H1保留为历史。仍受股东、监管及其他条件约束，不把乐观目标当批准或已合并。仅推进交易时间判断，原两家公司九月财季数据、CPO收入缺口、采购条件与旧等级不变。",
+          "source_period": "12月1日管理层交易目标；原财务仍各自九月财季",
+          "event_date": "2026-12-01",
+          "announced_on": "2026-12-01",
+          "sources": [
+            {
+              "title": "Marvell 12月1日官方公告：交易更新段；不是批准文件",
+              "url": "https://investor.marvell.com/news-events/press-releases/detail/1045/marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction",
+              "date": "2026-12-01"
+            }
+          ]
         }
       ],
       "checks": [
@@ -2065,6 +2142,17 @@
         {
           "date": "2026-11-30",
           "result": "周一补康宁Q3原分部、现金流及非GAAP调节表，SEC网页通道可读但本机curl403，读取范围如来源标题，不冒称下载成功或完整读10-Q。Lumentum/Coherent原财季不重填，产品拆分/验收/良率仍待，10月12日截止不延后。"
+        },
+        {
+          "date": "2026-12-08",
+          "result": "Marvell12月1日管理层将交割目标提前至自然年2027年底，原11月2日预计2028H1保留为历史。仍受股东、监管及其他条件约束，不把乐观目标当批准或已合并。仅推进交易时间判断，原两家公司九月财季数据、CPO收入缺口、采购条件与旧等级不变。",
+          "sources": [
+            {
+              "title": "Marvell 12月1日官方公告：交易更新段；不是批准文件",
+              "url": "https://investor.marvell.com/news-events/press-releases/detail/1045/marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction",
+              "date": "2026-12-01"
+            }
+          ]
         }
       ]
     },
@@ -2081,7 +2169,7 @@
       ],
       "cadence": "quarterly",
       "baseline_as_of": "2026-04",
-      "last_checked": "2026-12-01",
+      "last_checked": "2026-12-08",
       "last_research_update": "2026-11-24",
       "next_due": "2026-10-13",
       "review_state": "partial",
@@ -2242,6 +2330,22 @@
               "date": "2026-10-29"
             }
           ]
+        },
+        {
+          "date": "2026-12-08",
+          "result": "周二复核Amazon/Alphabet原Q3财务段：Amazon单季经营现金42422、购置77259、处置/激励1381百万美元及全年现金Capex约2200亿美元预测；Alphabet单季Capex514亿、FCF负91亿及全年1950—2050亿预测，与原字段一致。只核这两家相关段，不称四家现金/租赁/订单全量完成，不改旧模型、研究日或截止。",
+          "sources": [
+            {
+              "title": "Amazon Q3官方现金流表/指引",
+              "url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/default.aspx",
+              "date": "2026-10-29"
+            },
+            {
+              "title": "Alphabet Q3官方法说财务段",
+              "url": "https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/default.aspx",
+              "date": "2026-10-28"
+            }
+          ]
         }
       ]
     },
@@ -2253,7 +2357,7 @@
       ],
       "cadence": "quarterly",
       "baseline_as_of": "2026-03",
-      "last_checked": "2026-12-01",
+      "last_checked": "2026-12-08",
       "last_research_update": "2026-11-24",
       "next_due": "2026-10-13",
       "review_state": "partial",
@@ -2431,6 +2535,22 @@
               "title": "Amazon Q3官方公告与现金流表",
               "url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/",
               "date": "2026-10-29"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-08",
+          "result": "周二复核Amazon/Alphabet原Q3财务段：Amazon单季经营现金42422、购置77259、处置/激励1381百万美元及全年现金Capex约2200亿美元预测；Alphabet单季Capex514亿、FCF负91亿及全年1950—2050亿预测，与原字段一致。只核这两家相关段，不称四家现金/租赁/订单全量完成，不改旧模型、研究日或截止。",
+          "sources": [
+            {
+              "title": "Amazon Q3官方现金流表/指引",
+              "url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/default.aspx",
+              "date": "2026-10-29"
+            },
+            {
+              "title": "Alphabet Q3官方法说财务段",
+              "url": "https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/default.aspx",
+              "date": "2026-10-28"
             }
           ]
         }
@@ -2758,8 +2878,8 @@
       ],
       "cadence": "weekly",
       "baseline_as_of": "2026-04",
-      "last_checked": "2026-12-01",
-      "last_research_update": "2026-12-01",
+      "last_checked": "2026-12-08",
+      "last_research_update": "2026-12-08",
       "next_due": "2026-10-13",
       "review_state": "partial",
       "owner": "专题维护",
@@ -2810,6 +2930,31 @@
               "date": "2026-11-27"
             }
           ]
+        },
+        {
+          "date": "2026-12-08",
+          "title": "原事实表补年度LNG处理量与合同限制",
+          "body": "JOGMEC12月7日调查：FY2025日本企业处理11310万吨，其中进口6794、境外转售4517万吨（取整差，转售可能重复）。另22买家合同调查：受目的地限制的年度合同量2400万吨、37%，较FY2024的40%下降；不含现货，不等于实际交付或可立即调用量。增强合同调配灵活性证据，不修改对澳依赖或停工模型。最新库存原PDF仍受阻，原182万吨/11月22日保留，不称今日库存；其他区域与燃料预测未全量重核。",
+          "source_period": "FY2025实际处理量及年度合同量；2026年7—8月调查；非十二月库存",
+          "event_date": "FY2025；2026年7—8月调查",
+          "announced_on": "2026-12-07",
+          "sources": [
+            {
+              "title": "JOGMEC官方年度调查发布",
+              "url": "https://www.jogmec.go.jp/english/news/release/release_00467.html",
+              "date": "2026-12-07"
+            },
+            {
+              "title": "LNG处理量原表第2—4页；第4页图像核验",
+              "url": "https://journal.jogmec.go.jp/content/300805453.pdf",
+              "date": "2026-12-07"
+            },
+            {
+              "title": "LNG合同原表第2—3页；第3页图像核验",
+              "url": "https://journal.jogmec.go.jp/content/300805427.pdf",
+              "date": "2026-12-07"
+            }
+          ]
         }
       ],
       "checks": [
@@ -2848,6 +2993,27 @@
               "date": "2026-11-24"
             }
           ]
+        },
+        {
+          "date": "2026-12-08",
+          "result": "JOGMEC12月7日调查：FY2025日本企业处理11310万吨，其中进口6794、境外转售4517万吨（取整差，转售可能重复）。另22买家合同调查：受目的地限制的年度合同量2400万吨、37%，较FY2024的40%下降；不含现货，不等于实际交付或可立即调用量。增强合同调配灵活性证据，不修改对澳依赖或停工模型。最新库存原PDF仍受阻，原182万吨/11月22日保留，不称今日库存；其他区域与燃料预测未全量重核。",
+          "sources": [
+            {
+              "title": "JOGMEC官方年度调查发布",
+              "url": "https://www.jogmec.go.jp/english/news/release/release_00467.html",
+              "date": "2026-12-07"
+            },
+            {
+              "title": "LNG处理量原表第2—4页；第4页图像核验",
+              "url": "https://journal.jogmec.go.jp/content/300805453.pdf",
+              "date": "2026-12-07"
+            },
+            {
+              "title": "LNG合同原表第2—3页；第3页图像核验",
+              "url": "https://journal.jogmec.go.jp/content/300805427.pdf",
+              "date": "2026-12-07"
+            }
+          ]
         }
       ]
     },
@@ -2859,7 +3025,7 @@
       ],
       "cadence": "monthly",
       "baseline_as_of": "2026-06-11",
-      "last_checked": "2026-12-06",
+      "last_checked": "2026-12-08",
       "last_research_update": "2026-12-05",
       "next_due": "2026-11-13",
       "review_state": "partial",
@@ -3146,6 +3312,32 @@
         {
           "date": "2026-12-06",
           "result": "线上外层last_updated=12月4日、last_checked_at=12月6日，内层discussion_as_of仍11月12日；指标窗口分别SON26、25NOV2026、30日至11月22日、SO2026。CPC本期和BoM11月24日顶部摘要复查；不同窗口不合并，未改产业判断和研究日。"
+        },
+        {
+          "date": "2026-12-08",
+          "result": "逐层核验：线上外层12月8日、CPC正式讨论仍11月12日，下次计划12月10日。重取三份官方序列，与既有管线一致：ONI SON2026=2.73；周Niño3.4 02DEC2026=3.5；MEI ON2026=2.63。BoM顶部仍11月24日发布，SOI30日至11月22日=-7.8，不用网页后部旧文替代本期。既有管线已更新的指标不重复发布；不同窗口与地区影响缺口保留，不改研究日/概率/评分。",
+          "sources": [
+            {
+              "title": "CPC正式讨论",
+              "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml"
+            },
+            {
+              "title": "NOAA周海温",
+              "url": "https://www.cpc.ncep.noaa.gov/data/indices/wksst9120.for"
+            },
+            {
+              "title": "NOAA ONI",
+              "url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt"
+            },
+            {
+              "title": "NOAA MEI",
+              "url": "https://psl.noaa.gov/enso/mei/data/meiv2.data"
+            },
+            {
+              "title": "BoM顶部当期摘要",
+              "url": "https://www.bom.gov.au/climate/enso/"
+            }
+          ]
         }
       ]
     },
@@ -3639,7 +3831,7 @@
       ],
       "cadence": "daily",
       "baseline_as_of": "2026-10-08",
-      "last_checked": "2026-12-06",
+      "last_checked": "2026-12-08",
       "last_research_update": null,
       "next_due": "2026-10-09",
       "review_state": "pipeline",
@@ -3750,6 +3942,10 @@
         {
           "date": "2026-12-06",
           "result": "生成12月6日00:15:29UTC；商品与油价观察日仍12月4日。PX库存0缺独立原始证据，不当实测零；周末旧交易日合理，但本轮未重核全量报价。"
+        },
+        {
+          "date": "2026-12-08",
+          "result": "线上生成12月8日00:15UTC，抽样PX及WTI/Brent日期12月7日，HTTP与主分支一致。PX库存0未独立证实为真实零，月度统计和商品基本面未全核；不以生成日替代观察日，不改研究日/截止。"
         }
       ]
     },
@@ -4539,7 +4735,7 @@
       ],
       "cadence": "weekly",
       "baseline_as_of": "2026-10-15已审计快照",
-      "last_checked": "2026-12-06",
+      "last_checked": "2026-12-08",
       "last_research_update": null,
       "next_due": "2026-10-19",
       "review_state": "pipeline",
@@ -4627,6 +4823,10 @@
         {
           "date": "2026-12-06",
           "result": "线上summary生成仍10月14日21:16UTC、观测截至20:54UTC，历史覆盖约8.78%；没有新部署或活动窗口，不因HTTP200标恢复。"
+        },
+        {
+          "date": "2026-12-08",
+          "result": "原产物HTTP与主分支一致，但生成/最后观察仍10月14日；同口径回溯40702/463417，8.783%，待回溯422715。没有新的实际部署数据，不能据可达性或目录量宣称恢复研究；保持原研究日及超期。"
         }
       ]
     }

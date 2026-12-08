@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-04",
+  "last_updated": "2026-12-08",
   "next_update": "2026-12-10",
-  "data_window": "ONI: SON 26; N34_SST: 25NOV2026; SOI: 30-day to 2026-11-22; MEI_V2: SO 2026 双月",
+  "data_window": "ONI: SON 26; N34_SST: 02DEC2026; SOI: 30-day to 2026-11-22; MEI_V2: ON 2026 双月",
   "current_state": {
     "label": "El Niño Advisory",
     "alert": "El Niño Advisory",
@@ -45,16 +45,16 @@
       "code": "N34_SST",
       "name": "Niño 3.4 SST Anomaly",
       "name_zh": "Niño 3.4 区海温异常",
-      "value": 3.4,
+      "value": 3.5,
       "unit": "°C",
-      "window": "25NOV2026",
+      "window": "02DEC2026",
       "trend": [
-        3.3,
         3.4,
         3.3,
         3.2,
         3.3,
-        3.4
+        3.4,
+        3.5
       ],
       "thresholds": {
         "el_nino": 0.5,
@@ -62,12 +62,12 @@
       },
       "source": "NOAA CPC · 周度 OISST",
       "trend_labels": [
-        "21OCT2026",
         "28OCT2026",
         "04NOV2026",
         "11NOV2026",
         "18NOV2026",
-        "25NOV2026"
+        "25NOV2026",
+        "02DEC2026"
       ],
       "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/wksst9120.for"
     },
@@ -104,11 +104,10 @@
       "code": "MEI_V2",
       "name": "Multivariate ENSO Index v2",
       "name_zh": "多变量 ENSO 指数 v2",
-      "value": 2.53,
+      "value": 2.63,
       "unit": "",
-      "window": "SO 2026 双月",
+      "window": "ON 2026 双月",
       "trend": [
-        -1.06,
         -0.77,
         -0.76,
         -0.95,
@@ -119,7 +118,8 @@
         2.41,
         2.54,
         2.37,
-        2.53
+        2.53,
+        2.63
       ],
       "thresholds": {
         "el_nino": 0.5,
@@ -128,9 +128,8 @@
       "source": "NOAA PSL · MEI.v2",
       "stale": false,
       "note": "NOAA官方双月标准化指数，无量纲；不是海温°C或预测概率。缺测值-999已排除；文件未列公告日。",
-      "observation_end_month": "2026-10",
+      "observation_end_month": "2026-11",
       "trend_labels": [
-        "ON 2025 双月",
         "ND 2025 双月",
         "DJ 2026 双月",
         "JF 2026 双月",
@@ -141,7 +140,8 @@
         "JJ 2026 双月",
         "JA 2026 双月",
         "AS 2026 双月",
-        "SO 2026 双月"
+        "SO 2026 双月",
+        "ON 2026 双月"
       ],
       "source_url": "https://psl.noaa.gov/enso/mei/data/meiv2.data"
     }
@@ -224,7 +224,7 @@
       "label": "观察南美作物、东南亚降水、北美冬季需求；影响并非确定"
     }
   ],
-  "last_checked_at": "2026-12-07T08:22:52+08:00",
+  "last_checked_at": "2026-12-08T08:24:47+08:00",
   "discussion_as_of": "2026-11-12",
   "discussion_source": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml",
   "forecast_as_of": null,
@@ -283,7 +283,7 @@
     "原三分类概率未核验发布期；不拿79%或60%的强度预测填成三分类值。",
     "11月28日：BoM 11月24日公告的相对Niño3.4为+2.67°C（截至11月22日），与NOAA周度绝对海温异常不是同一指标，不替换原N34_SST。NOAA原序列仍18NOV2026、CPC诊断仍11月12日；SOI新值不代表其他窗口同步变新。"
   ],
-  "observation_summary": "ONI: 2.73（SON 26）；N34_SST: 3.4（25NOV2026）；SOI: -7.8（30-day to 2026-11-22）；MEI_V2: 2.53（SO 2026 双月）",
+  "observation_summary": "ONI: 2.73（SON 26）；N34_SST: 3.5（02DEC2026）；SOI: -7.8（30-day to 2026-11-22）；MEI_V2: 2.63（ON 2026 双月）",
   "narrative_origin": "manual_review",
   "discussion_checked_on": "2026-11-13"
 }

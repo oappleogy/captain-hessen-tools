@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-06",
-  "last_checked_at": "2026-12-06T02:21:27.301793+00:00",
+  "as_of": "2026-12-08",
+  "last_checked_at": "2026-12-08T01:04:55.528885+00:00",
   "coverage_note": "首轮公开证据基线；持续扩展，不代表穷尽全市场。成熟度是研究归类，不是认证或投资评级。",
   "summary": "通信与接入已有可用组件；跨组织信任、任务交付和支付后的责任闭环，是判断基础设施成色的关键。",
   "layers": [
@@ -1034,9 +1034,48 @@
       "related": [],
       "adoption": "12月1日联合公告中的概念验证，非普遍开放或独立客户规模证据。",
       "gap": "开放日期、商户范围、收费、授权撤销和退款争议均待核验；与Krungthai Card卡支付试点分开。"
+    },
+    {
+      "id": "antom-agent-pay",
+      "name": "Antom Agent支付接入",
+      "participant": "Antom（蚂蚁国际）",
+      "layer": "payment",
+      "stage": "真实交易及试点披露",
+      "scope": "扩展",
+      "capability": "支持预先授权的咖啡购买，以及企业规则内购买数字服务的AP4M试点。",
+      "source": "https://www.mastercard.com/news/ap/en/newsroom/press-releases/en/2026/mastercard-and-ant-international-advance-trusted-agentic-commerce-in-asia-pacific/",
+      "checked_at": "2026-12-08",
+      "related": [],
+      "adoption": "11月19日厂商披露消费者真实交易与新加坡企业试点；非独立审计。",
+      "gap": "交易实际发生日、商户、金额、开放范围、费率和退款争议未披露；不等同国内支付宝或AMP全面互通。"
     }
   ],
   "events": [
+    {
+      "id": "antom-agentpay-pilot-20261119",
+      "date": "2026-11-19",
+      "date_basis": "公告日期；交易实际发生日期未披露",
+      "announced_at": "2026-11-19",
+      "observed_at": "2026-12-07",
+      "title": "Antom披露消费者交易与AP4M企业试点",
+      "type": "采用证据",
+      "layer": "payment",
+      "summary": "Mastercard公告称Antom支持助手按预先确认意图购买咖啡，并完成企业规则内采购数字服务的AP4M新加坡试点。",
+      "impact": "授权记录与实际付款有具体案例；未证明规模化开放、收入或退款保障。",
+      "source": "https://www.mastercard.com/news/ap/en/newsroom/press-releases/en/2026/mastercard-and-ant-international-advance-trusted-agentic-commerce-in-asia-pacific/",
+      "projects": [
+        "antom-agent-pay",
+        "mastercard"
+      ],
+      "notify": true,
+      "reader_title": "助手按你事先同意的要求买咖啡，已有真实交易披露",
+      "reader_summary": "Antom支持的一次咖啡购买使用可核验的用户授权；另一企业试点按预设规则购买数字服务。",
+      "reader_impact": "从方案走到具体交易，但还不能推断到处可用；收费、退单和争议责任仍需核验。",
+      "previous_state": "已有AP4M发布与支付接入公告",
+      "new_state": "厂商披露消费者真实交易及已完成企业试点",
+      "evidence_type": "厂商公告，未独立审计",
+      "next_step": "核验商户或客户原文、开放范围、收费及退款争议"
+    },
     {
       "id": "krungthai-promptpay-poc-20261201",
       "date": "2026-12-01",
@@ -1655,9 +1694,26 @@
       "layer": "protocol",
       "source": "https://blog.modelcontextprotocol.io/posts/mcp-release-cycle/",
       "question": "下一规范目标2027-03-30；跟踪提案冻结、Tier1 SDK beta和稳定支持，计划不等于发布。"
+    },
+    {
+      "name": "Antom真实交易与AP4M售后",
+      "layer": "payment",
+      "source": "https://www.mastercard.com/news/ap/en/newsroom/press-releases/en/2026/mastercard-and-ant-international-advance-trusted-agentic-commerce-in-asia-pacific/",
+      "question": "查独立商户/客户证据、真实发生日、金额、开放范围、费用和退款争议；与国内支付宝和AMP分开。"
+    },
+    {
+      "name": "Agent商务协议与钱包信任边界研究",
+      "layer": "identity",
+      "source": "https://arxiv.org/abs/2612.03456",
+      "question": "12月2日预印本，12月7日核验摘要；全文、固定版本代码与独立复现待查，不视为已证实生产漏洞。"
     }
   ],
   "checks": [
+    {
+      "date": "2026-12-08",
+      "status": "部分核验与续检",
+      "note": "接续12月7日未完成发布的检查，对照12月6日成功记录并检索近7天；历史补录11月19日Antom交易与AP4M试点。12月7日A2A发布页Latest仍1.0.1；新增12月2日信任边界论文待查。其余协议、SDK、国内平台及支付队列未全量覆盖。"
+    },
     {
       "date": "2026-12-06",
       "status": "部分核验",
@@ -1953,7 +2009,7 @@
       "layer": "payment",
       "title": "按你同意的范围付款",
       "analogy": "像给一张有限额的代付卡",
-      "now": "已有用户确认后完成真实机票付款出票的合作案例；普遍开放与退改签仍待验证。",
+      "now": "已有机票付款出票及预先授权购买咖啡的真实交易披露；企业限额采购数字服务已有试点。普遍开放与售后仍待验证。",
       "status": "已有授权和付款方案",
       "gap": "预算怎么算、授权怎么撤回、失败会不会重复扣款，仍需逐项验证。",
       "next": "像给代付卡设规则：需要实测单笔与累计预算、收款方限制、撤销延迟，以及管理员能否改掉限制。 退款超时要先查原交易再重试；Go工具已有修复，但配置、过期与并发边界还需实测。",
@@ -1976,7 +2032,8 @@
         "travelport",
         "booked-ai",
         "basis-theory",
-        "aws-agentcore-payments"
+        "aws-agentcore-payments",
+        "antom-agent-pay"
       ]
     },
     {
@@ -2130,7 +2187,7 @@
       "model": "按成功处理笔数或交易额；另有网络等费用",
       "judgment": "可量化单价，规模待证明",
       "moat": "可靠结算、合规接入、风控与分发",
-      "evidence": "Coinbase 2026-03-11 公告：每月前 1,000 笔免费，之后 $0.001 / 笔（该 facilitator 服务口径）；Circle 2026-04-29 的免逐笔 gas 描述不等于零总费用，最低付款金额不作收费单价，完整费用待核验。 2026-11-03核验Coinbase Q3财报第14页：CDP TPV排除x402，不能代表Agent支付量，更不是Agent收入或利润。 P2Flux文档（2026-11-04核验）：逐笔结算收max(1%, $0.003)，预付批量模式3%；模式口径不同，不能当作行业统一费率。 Alchemy AgentPay价目（2026-11-08核验）：Growth每月$20含2万请求，超量$1.50/千请求；Free仅测试资金100请求/月。请求不等于成功交易，此处不是支付网络等全部费用或净收入。 2026-11-13核验PayAI：按网络每笔消耗积分，1美元=1000积分，首次1000积分免费；网络gas加价每日更新，不按金额抽成。动态单价表未加载，不能套用单一费率估收入。 2026-11-23核验Stripe机器支付：卡最低0.50美元，稳定币最低0.01 USDC；MPP会话可按更小增量计费但最低结算0.01 USDC。这是金额门槛，不是服务费率。 11月24日补核MPP会话：不足一分结算尾数会被舍弃，应区分计量收入与实际入账；示例单价不是平台统一费率。 批量结算凭证验证通过不等于已入账；本轮安全公告未披露实际损失金额。 AWS文档另列Marketplace报价通过AWS账单支付的路径；账单金额不等于平台收入，费率与退款待查。 2026-12-03核验AWS：支付编排API无额外收费，处理费由PSP收取；微支付按CDP/Privy钱包操作收费，其他云能力另计。未把示例价格当统一费率。 12月6日补核Krungthai银行账户概念验证，公告未披露费率或分成，不能据此推算收入。",
+      "evidence": "Coinbase 2026-03-11 公告：每月前 1,000 笔免费，之后 $0.001 / 笔（该 facilitator 服务口径）；Circle 2026-04-29 的免逐笔 gas 描述不等于零总费用，最低付款金额不作收费单价，完整费用待核验。 2026-11-03核验Coinbase Q3财报第14页：CDP TPV排除x402，不能代表Agent支付量，更不是Agent收入或利润。 P2Flux文档（2026-11-04核验）：逐笔结算收max(1%, $0.003)，预付批量模式3%；模式口径不同，不能当作行业统一费率。 Alchemy AgentPay价目（2026-11-08核验）：Growth每月$20含2万请求，超量$1.50/千请求；Free仅测试资金100请求/月。请求不等于成功交易，此处不是支付网络等全部费用或净收入。 2026-11-13核验PayAI：按网络每笔消耗积分，1美元=1000积分，首次1000积分免费；网络gas加价每日更新，不按金额抽成。动态单价表未加载，不能套用单一费率估收入。 2026-11-23核验Stripe机器支付：卡最低0.50美元，稳定币最低0.01 USDC；MPP会话可按更小增量计费但最低结算0.01 USDC。这是金额门槛，不是服务费率。 11月24日补核MPP会话：不足一分结算尾数会被舍弃，应区分计量收入与实际入账；示例单价不是平台统一费率。 批量结算凭证验证通过不等于已入账；本轮安全公告未披露实际损失金额。 AWS文档另列Marketplace报价通过AWS账单支付的路径；账单金额不等于平台收入，费率与退款待查。 2026-12-03核验AWS：支付编排API无额外收费，处理费由PSP收取；微支付按CDP/Privy钱包操作收费，其他云能力另计。未把示例价格当统一费率。 12月6日补核Krungthai银行账户概念验证，公告未披露费率或分成，不能据此推算收入。 Antom11月19日交易与试点公告未披露费率、分成或规模，不能据此推算收入。",
       "source": "https://www.coinbase.com/developer-platform/discover/launches/x402facilitator-polygon",
       "checked_at": "2026-10-08",
       "evidence_source": "https://investor.coinbase.com/files/content_files/Q3_26-Earnings-Deck.pdf",
@@ -2141,7 +2198,8 @@
       "stripe_sessions_source": "https://docs.stripe.com/payments/machine/mpp/sessions",
       "aws_payment_source": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/payments-process-payment.html",
       "aws_pricing_source": "https://aws.amazon.com/bedrock/agentcore/pricing/",
-      "krungthai_source": "https://www.mastercard.com/news/ap/en/newsroom/press-releases/en/2026/mastercard-and-krungthai-bank-expand-agentic-commerce-with-bank-account-payments/"
+      "krungthai_source": "https://www.mastercard.com/news/ap/en/newsroom/press-releases/en/2026/mastercard-and-krungthai-bank-expand-agentic-commerce-with-bank-account-payments/",
+      "antom_source": "https://www.mastercard.com/news/ap/en/newsroom/press-releases/en/2026/mastercard-and-ant-international-advance-trusted-agentic-commerce-in-asia-pacific/"
     },
     {
       "layer": "commerce",

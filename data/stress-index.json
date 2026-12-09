@@ -1,5 +1,5 @@
 {
-  "score": 51.2,
+  "score": 50.1,
   "level": "yellow",
   "label": "组合风险",
   "desc": "多变量同时偏离基准，注意组合风险敞口",
@@ -7,80 +7,80 @@
     {
       "variable": "vix",
       "name": "VIX",
-      "current": 23.26,
+      "current": 21.83,
       "base": 16,
-      "deviation_pct": 45.4,
+      "deviation_pct": 36.4,
       "weight": 0.3,
       "weight_pct": 30,
-      "contribution": 618.3
+      "contribution": 397.5
     },
     {
       "variable": "oil",
       "name": "WTI油价",
-      "current": 81.07,
+      "current": 82.16,
       "base": 75,
-      "deviation_pct": 8.1,
+      "deviation_pct": 9.5,
       "weight": 0.2,
       "weight_pct": 20,
-      "contribution": 13.1
+      "contribution": 18.1
     },
     {
       "variable": "credit_spread",
       "name": "信用利差",
-      "current": 3.55,
+      "current": 3.63,
       "base": 1.5,
-      "deviation_pct": 136.7,
+      "deviation_pct": 142.0,
       "weight": 0.25,
       "weight_pct": 25,
-      "contribution": 4671.7
+      "contribution": 5041.0
     },
     {
       "variable": "usdjpy",
       "name": "USD/JPY",
-      "current": 160.22,
+      "current": 160.81,
       "base": 145,
-      "deviation_pct": 10.5,
+      "deviation_pct": 10.9,
       "weight": 0.1,
       "weight_pct": 10,
-      "contribution": 11.0
+      "contribution": 11.9
     },
     {
       "variable": "dxy",
       "name": "DXY",
-      "current": 104.67,
+      "current": 104.75,
       "base": 100,
-      "deviation_pct": 4.7,
+      "deviation_pct": 4.8,
       "weight": 0.15,
       "weight_pct": 15,
-      "contribution": 3.3
+      "contribution": 3.5
     }
   ],
   "hard_alerts_count": 2,
   "significant_deviations": [
     {
       "name": "信用利差",
-      "current": 3.55,
+      "current": 3.63,
       "base": 1.5,
-      "deviation_pct": 136.7,
+      "deviation_pct": 142.0,
       "direction": "偏高",
       "level": "极端偏离"
     },
     {
       "name": "天然气TTF",
-      "current": 75.56,
+      "current": 74.51,
       "base": 35,
-      "deviation_pct": 115.9,
+      "deviation_pct": 112.9,
       "direction": "偏高",
       "level": "极端偏离"
     },
     {
       "name": "VIX",
-      "current": 23.26,
+      "current": 21.83,
       "base": 16,
-      "deviation_pct": 45.4,
+      "deviation_pct": 36.4,
       "direction": "偏高",
       "level": "显著偏离"
     }
   ],
-  "timestamp": "2026-12-08 08:15"
+  "timestamp": "2026-12-09 08:15"
 }

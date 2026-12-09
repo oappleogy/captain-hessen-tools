@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-08 08:16",
-  "date": "2026-12-08",
+  "last_updated": "2026-12-09 08:16",
+  "date": "2026-12-09",
   "generation_model": "MiniMax-M2.5",
   "source_counts": {
     "wallstreetcn": 0,
@@ -11,17 +11,23 @@
   "keywords": [
     {
       "keyword": "美股科技股承压",
-      "heat": 94,
+      "heat": 84,
       "category": "finance",
-      "summary": "英伟达股回落拖累科技板块，美股三大指数集体收跌",
+      "summary": "美股期货走弱且英伟达与摩根大通承压，全球科技股风险偏好降温。",
       "sources": [
-        "MarketWatch"
+        "财联社",
+        "Bloomberg.com"
       ],
       "evidence": [
         {
-          "source": "Google News / MarketWatch",
-          "time": "12-08 05:30",
-          "text": "Stock Market News, Dec. 7, 2026: Dow closes down by more than 300 points, S&amp;P 500 and Nasdaq fall as selloff in Nvidia shares pressure tech sector - MarketWatch"
+          "source": "财联社",
+          "time": "12-09 07:33",
+          "text": "财联社12月9日电，标普500指数期货下跌0.3%，纳斯达克100指数期货下跌0.4%。"
+        },
+        {
+          "source": "Google News / Bloomberg.com",
+          "time": "12-09 05:20",
+          "text": "Stock Bounce Fades as Nvidia Wavers, JPMorgan Dips: Markets Wrap - Bloomberg.com"
         }
       ],
       "tool": {
@@ -30,310 +36,339 @@
       }
     },
     {
-      "keyword": "日本经济增速放缓",
-      "heat": 89,
-      "category": "macro",
-      "summary": "日本三季度名义GDP环比增0.3%，年化下降0.8%",
-      "sources": [
-        "财联社"
-      ],
-      "evidence": [
-        {
-          "source": "财联社",
-          "time": "12-08 07:51",
-          "text": "财联社12月8日电，日本第三季度名义GDP环比增长0.3%，预估为0.4%。日本第三季度GDP折合年率-0.8%，预估为-0.1%。"
-        }
-      ]
-    },
-    {
-      "keyword": "伊朗问题发布会",
-      "heat": 86,
-      "category": "geo",
-      "summary": "美国财长将就伊朗问题召开发布会，政策信号受关注",
-      "sources": [
-        "财联社"
-      ],
-      "evidence": [
-        {
-          "source": "财联社",
-          "time": "12-08 07:52",
-          "text": "财联社12月8日电，美国财长贝森特将于美东时间12月8日上午9:30就伊朗问题举行新闻发布会。"
-        }
-      ]
-    },
-    {
-      "keyword": "特斯拉与太空探索合并终止",
-      "heat": 84,
-      "category": "industry",
-      "summary": "特斯拉与太空探索公司因价格未谈妥取消潜在大型并购",
-      "sources": [
-        "AP News"
-      ],
-      "evidence": [
-        {
-          "source": "Google News / AP News",
-          "time": "12-08 03:46",
-          "text": "Tesla and SpaceX call off potentially biggest merger ever after failing to agree on a price - AP News"
-        }
-      ]
-    },
-    {
-      "keyword": "AI冲击北约加密",
+      "keyword": "伊朗核工业",
       "heat": 82,
-      "category": "ai-tech",
-      "summary": "北约负责人警告AI可能更快破解加密，影响安全预期",
+      "category": "geo",
+      "summary": "伊朗官员称核工业不会停摆并拒绝美方浓缩与移交要求，核局势仍紧。",
       "sources": [
-        "Financial Times"
+        "财联社"
       ],
       "evidence": [
         {
-          "source": "Google News / Financial Times",
-          "time": "12-08 00:00",
-          "text": "AI could break Nato’s encryption sooner than feared, chief warns - Financial Times"
+          "source": "财联社",
+          "time": "12-09 08:08",
+          "text": "【伊官员：伊朗本国核工业不会停止发展】财联社12月9日电，伊朗原子能组织主席伊斯拉米当地时间8日表示，伊朗核工业发展没有停止、也不会停止。他强调，伊朗核工业“稳健、强大且不断进步”，即使某一领域遭受打击，但仍完全在正常运转并持续发展。伊斯拉米说，伊朗最高领袖穆杰塔巴未授权开展核谈判，伊方目前也并无相关计划。美方关于伊朗停止境内铀浓缩、移交核材料的要求不可接受。"
         }
       ]
     },
     {
-      "keyword": "战争规则全球声明",
+      "keyword": "美元强势退坡",
       "heat": 80,
+      "category": "macro",
+      "summary": "中金预计美国利率与增长优势逐渐收窄，美元指数中枢面临下移压力。",
+      "sources": [
+        "财联社"
+      ],
+      "evidence": [
+        {
+          "source": "财联社",
+          "time": "12-09 08:01",
+          "text": "【中金2027年美元展望：强美元或逐步退坡】财联社12月9日电，中金公司研报指出，2027年美元指数仍受到美国相对利率和增长优势支撑，但这一优势可能逐步收窄，美元中枢面临下移压力。美国就业市场仍有韧性，核心服务通胀回落偏慢，AI投资继续支撑经济增长，美联储维持限制性利率的时间可能长于此前预期。但随着核心通胀逐步回落，额外加息预期存在回撤空间，高融资成本对住房、企业投资和居民消费的滞后影响也可能逐步"
+        }
+      ]
+    },
+    {
+      "keyword": "俄乌持续互袭",
+      "heat": 78,
       "category": "geo",
-      "summary": "逾百个州签署维护战争规则声明，全球规范压力上升",
+      "summary": "双方报告打击交通能源、无人机及人员集结区目标，冲突外溢风险升温。",
+      "sources": [
+        "财联社"
+      ],
+      "evidence": [
+        {
+          "source": "财联社",
+          "time": "12-09 07:38",
+          "text": "【俄称打击乌多处目标 乌称击退俄多次进攻】财联社12月9日电，俄罗斯国防部8日发布战报显示，俄军打击了多个区域的乌方交通和能源基础设施、生产车间、无人机储存地点，以及乌武装部队和外国雇佣兵临时部署点。俄防空系统拦截并击落乌军多枚美制“海马斯”火箭弹和固定翼无人机。乌克兰武装部队总参谋部8日发布战况信息称，过去一天，乌空军、导弹部队和炮兵打击了俄方人员集结区、无人机指挥中心以及火炮系统，并击退俄军多"
+        }
+      ]
+    },
+    {
+      "keyword": "鸿蒙端侧AI",
+      "heat": 76,
+      "category": "ai-tech",
+      "summary": "国产操作系统生态形成正向循环，机构看好端侧AI普及加速。",
+      "sources": [
+        "财联社"
+      ],
+      "evidence": [
+        {
+          "source": "财联社",
+          "time": "12-09 08:06",
+          "text": "①华为鸿蒙首席科学家称国产操作系统打破困境，用户与应用正步入良性循环，机构看好鸿蒙智能的升级将带来端侧AI普及的加速，这家公司开源鸿蒙代码贡献位居前列；\n②DeepSeek再投机器人公司，分析师称通用大模型有望加速具身智能的递归自我改进RSI进程，从而推动更多的商业化应用逐渐加速落地，这家公司正式接到客户发出的人形机器人外覆盖件小批量采购订单；\n③Wedbush上调多只网络安全股目标价，理由包括A"
+        },
+        {
+          "source": "财联社",
+          "time": "12-09 07:39",
+          "text": "①人形机器人+AI应用，卡位视觉算法行业头部，已协助多家终端厂商首代产品量产出货并贡献收入，这家公司核心感知算法交付头部机器人客户；\n②华为昇腾+端侧AI，这家公司取得华为算力生态部件伙伴认证，将华为算力部件集成进自研整机以解决方案交付，量产智能终端已内置人脸跟随、AI降噪等端侧功能。"
+        }
+      ]
+    },
+    {
+      "keyword": "DeepSeek具身智能",
+      "heat": 75,
+      "category": "ai-tech",
+      "summary": "DeepSeek再投机器人公司，通用大模型与机器人商业化融合预期升温。",
+      "sources": [
+        "财联社"
+      ],
+      "evidence": [
+        {
+          "source": "财联社",
+          "time": "12-09 08:06",
+          "text": "①华为鸿蒙首席科学家称国产操作系统打破困境，用户与应用正步入良性循环，机构看好鸿蒙智能的升级将带来端侧AI普及的加速，这家公司开源鸿蒙代码贡献位居前列；\n②DeepSeek再投机器人公司，分析师称通用大模型有望加速具身智能的递归自我改进RSI进程，从而推动更多的商业化应用逐渐加速落地，这家公司正式接到客户发出的人形机器人外覆盖件小批量采购订单；\n③Wedbush上调多只网络安全股目标价，理由包括A"
+        }
+      ]
+    },
+    {
+      "keyword": "英伟达技术转移指控",
+      "heat": 74,
+      "category": "ai-tech",
+      "summary": "美方指控中国企业借合作将英伟达技术转移至中国，科技管制风险上升。",
       "sources": [
         "Reuters"
       ],
       "evidence": [
         {
           "source": "Google News / Reuters",
-          "time": "12-08 02:53",
-          "text": "More than 100 states sign declaration to uphold rules of war amid rising global violations - Reuters"
-        }
-      ]
-    },
-    {
-      "keyword": "日韩股市低开",
-      "heat": 78,
-      "category": "finance",
-      "summary": "韩国KOSPI低开2.11%，日经225低开0.91%",
-      "sources": [
-        "财联社"
-      ],
-      "evidence": [
-        {
-          "source": "财联社",
-          "time": "12-08 08:00",
-          "text": "财联社12月8日电，韩国KOSPI指数开盘下跌2.11%；日经225指数低开0.91%。"
-        }
-      ]
-    },
-    {
-      "keyword": "日本长债收益率",
-      "heat": 75,
-      "category": "finance",
-      "summary": "日本30年期国债收益率下行5个基点至3.930%",
-      "sources": [
-        "财联社"
-      ],
-      "evidence": [
-        {
-          "source": "财联社",
-          "time": "12-08 07:55",
-          "text": "财联社12月8日电，日本30年期国债收益率下跌5个基点至3.930%。"
-        }
-      ]
-    },
-    {
-      "keyword": "社保基金投资新规",
-      "heat": 73,
-      "category": "finance",
-      "summary": "社保境内投资新规纳入基础设施REITs，比例上限为40%",
-      "sources": [
-        "财联社"
-      ],
-      "evidence": [
-        {
-          "source": "财联社",
-          "time": "12-08 07:57",
-          "text": "【中信建投：社保基金境内投资管理新规落地 多元增量资金可期】财联社12月8日电，中信建投证券研报指出，全国社保基金境内投资管理新规正式落地，将此前专项批复纳入的基础设施REITs投资准入制度化，与股票等合计适用40%的比例上限。相较2001年原办法，新规进一步拓宽投资范围、优化集中度约束；相较2023年征求意见稿，REITs主要投资安排基本延续，进一步强化长周期考核机制。参考海外成熟市场养老金配置"
-        }
-      ]
-    },
-    {
-      "keyword": "集运旺季提前启动",
-      "heat": 71,
-      "category": "industry",
-      "summary": "地中海等航线提前抢运，集装箱航运旺季提前启动",
-      "sources": [
-        "财联社"
-      ],
-      "evidence": [
-        {
-          "source": "财联社",
-          "time": "12-08 07:23",
-          "text": "【多条航线出现“抢运” 集运旺季提前启动】财联社12月8日电，距离2027年春节还有约2个月的时间，集装箱航运市场的旺季已提前到来，地中海航线、北美航线及东南亚航线均出现集中“抢运”的现象。航运领域的上市公司已采取行动，进一步加大对全球航线网络的布局力度。"
-        }
-      ]
-    },
-    {
-      "keyword": "亚马逊加注蓝色起源",
-      "heat": 70,
-      "category": "industry",
-      "summary": "亚马逊参与蓝色起源超百亿美元融资，商业航天估值受议",
-      "sources": [
-        "财联社"
-      ],
-      "evidence": [
-        {
-          "source": "财联社",
-          "time": "12-08 08:00",
-          "text": "①亚马逊参与蓝色起源超100亿美元融资，分析师认为2026年商业航天产业加速但估值出清，2027年有望迎来估值修复与多重催化，这家公司在超过10家核心火箭公司完成供应链卡位；\n②苹果公开招聘！相关技术预计将在2027年后应用于苹果下一代自研AI服务器处理器，分析师强call服务器整机行业进入AI基础设施需求外溢阶段，这家公司的产品以鲲鹏处理器、昇腾处理器为技术底座；\n③Meta涨3.98%，公司于"
-        }
-      ]
-    },
-    {
-      "keyword": "苹果自研AI服务器",
-      "heat": 69,
-      "category": "ai-tech",
-      "summary": "苹果招聘自研AI服务器处理器人才，技术预计2027年后应用",
-      "sources": [
-        "财联社"
-      ],
-      "evidence": [
-        {
-          "source": "财联社",
-          "time": "12-08 08:00",
-          "text": "①亚马逊参与蓝色起源超100亿美元融资，分析师认为2026年商业航天产业加速但估值出清，2027年有望迎来估值修复与多重催化，这家公司在超过10家核心火箭公司完成供应链卡位；\n②苹果公开招聘！相关技术预计将在2027年后应用于苹果下一代自研AI服务器处理器，分析师强call服务器整机行业进入AI基础设施需求外溢阶段，这家公司的产品以鲲鹏处理器、昇腾处理器为技术底座；\n③Meta涨3.98%，公司于"
-        }
-      ]
-    },
-    {
-      "keyword": "美国政府停摆争议",
-      "heat": 68,
-      "category": "geo",
-      "summary": "特朗普与五角大楼就政府停摆及美军安排表态不一",
-      "sources": [
-        "Axios"
-      ],
-      "evidence": [
-        {
-          "source": "Google News / Axios",
-          "time": "12-08 04:30",
-          "text": "Trump says a shutdown would force U.S. troops home. Pentagon guidance says otherwise. - Axios"
+          "time": "12-09 08:07",
+          "text": "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China - Reuters"
         }
       ],
       "tool": {
-        "href": "america.html",
-        "label": "美国仪表盘"
+        "href": "ai-capex.html",
+        "label": "AI CapEx"
       }
     },
     {
-      "keyword": "阿里视频大模型",
-      "heat": 67,
-      "category": "ai-tech",
-      "summary": "阿里发布HappyWan视频模型，支持45秒生成及多模态编辑",
+      "keyword": "北约俄空袭警报",
+      "heat": 72,
+      "category": "geo",
+      "summary": "北约成员国被警告仅能承受俄空袭一周，欧洲安全与防务支出预期升温。",
       "sources": [
-        "财联社"
+        "Financial Times",
+        "The New York Times"
       ],
       "evidence": [
         {
-          "source": "财联社",
-          "time": "12-08 07:36",
-          "text": "【阿里巴巴新一代视频生成大模型HappyWan正式发布】财联社12月8日电，阿里巴巴新一代视频生成大模型HappyWan正式发布。HappyWan在生成时长、全能参考、画面质感、多语言适配以及精准编辑等维度全面升级，可单次直出45秒视频，支持70组全模态参考，覆盖数十种语言与方言，支持时间戳精准编辑。"
+          "source": "Google News / Financial Times",
+          "time": "12-08 22:54",
+          "text": "Nato countries can withstand Russian air strikes for just a week, Estonia warns - Financial Times"
+        },
+        {
+          "source": "Google News / The New York Times",
+          "time": "12-09 01:23",
+          "text": "Russia Poses a Threat to All of Europe, Polish Leader Tells Beijing - The New York Times"
         }
       ]
     },
     {
-      "keyword": "礼来减重药竞速",
-      "heat": 65,
-      "category": "industry",
-      "summary": "礼来称实验性GLP-1药物药效强于Zepbound，减重药竞争升温",
-      "sources": [
-        "The Washington Post"
-      ],
-      "evidence": [
-        {
-          "source": "Google News / The Washington Post",
-          "time": "12-08 08:00",
-          "text": "Experimental GLP-1 drug is more powerful than Zepbound, Eli Lilly says - The Washington Post"
-        }
-      ]
-    },
-    {
-      "keyword": "期货保证金息差承压",
-      "heat": 63,
+      "keyword": "亚洲股市低开",
+      "heat": 70,
       "category": "finance",
-      "summary": "同业活期存款利率下调15个基点，期货公司利息收入承压",
+      "summary": "日经跌幅扩大、韩国KOSPI低开，亚洲市场风险偏好明显走弱。",
       "sources": [
         "财联社"
       ],
       "evidence": [
         {
           "source": "财联社",
-          "time": "12-08 07:40",
-          "text": "【同业存款利率下调 期货公司保证金利息收入将进一步承压】财联社12月8日电，自12月1日同业活期利率下调15个基点，期货公司保证金利息收入将进一步承压。保证金利息通常是期货行业机构的第二大收入来源。多位业内人士表示，本次利率调整将直接影响期货公司利息收入，期货公司需要重新评估资金管理策略，对冲利率下行带来的冲击。对中小期货公司而言，息差进一步收窄会显著削弱利润弹性，行业转型压力随之加大。"
-        }
-      ]
-    },
-    {
-      "keyword": "A股限售股解禁",
-      "heat": 61,
-      "category": "finance",
-      "summary": "三家公司限售股今日解禁，合计市值约57.11亿元",
-      "sources": [
-        "财联社"
-      ],
-      "evidence": [
+          "time": "12-09 08:05",
+          "text": "财联社12月9日电，日经225指数跌幅扩大至1%。"
+        },
         {
           "source": "财联社",
-          "time": "12-08 07:35",
-          "text": "【A股限售股解禁一览：57.11亿元市值限售股今日解禁】财联社12月8日电，Wind数据显示，周二（12月8日），共有3家公司限售股解禁，合计解禁量为2.68亿股，按最新收盘价计算，合计解禁市值为57.11亿元。从解禁量来看，中远通、双元科技、群兴玩具解禁量居前，解禁股数分别为2.11亿股、4999.25万股、719.7万股。从解禁市值来看，中远通、双元科技、群兴玩具解禁市值居前，解禁市值分别为2"
+          "time": "12-09 08:00",
+          "text": "财联社12月9日电，韩国KOSPI指数开盘下跌1.63%；日经225指数低开0.76%。"
+        },
+        {
+          "source": "财联社",
+          "time": "12-09 07:58",
+          "text": "【花旗下调韩国股市Kospi指数目标 指盈利增长不确定性加剧】财联社12月9日电，花旗预计韩国股市Kospi指数2027年将达到7500点，低于此前设定的今年达到10000点的目标，理由是明年及以后盈利增长面临的“不确定性加剧”。花旗分析师在报告中表示，鉴于盈利前景具有吸引力以及供应短缺局面持续，仍较其他板块更看好存储芯片板块，认为近期存储芯片价格下跌并不意味着半导体行业上行周期结束；市场近期对超"
         }
       ]
     },
     {
-      "keyword": "中国11月进出口待公布",
-      "heat": 59,
+      "keyword": "美国停摆风险",
+      "heat": 68,
       "category": "macro",
-      "summary": "海关总署将于12月8日公布11月进出口数据",
+      "summary": "美国众议院推出短期拨款法案以避免政府停摆，财政谈判仍受关注。",
       "sources": [
-        "财联社"
+        "CBS News"
       ],
       "evidence": [
         {
-          "source": "财联社",
-          "time": "12-08 07:41",
-          "text": "【投资日历：周二资本市场大事提醒】\n①今日共有1只新股上市，为创业板的猎奇智能（301661）。\n②海关总署将于12月8日公布11月进出口数据。\n③2026金砖国家治国理政研讨会暨人文交流论坛将于12月8日至9日在福建厦门举办。\n④2026第五届中国核能高质量发展大会暨深圳国际核能产业创新博览会将于12月8日至10日在深圳举行。\n⑤第四届中国生物计算大会将于12月8日在北京中关村国际创新中心举办。"
+          "source": "Google News / CBS News",
+          "time": "12-09 02:10",
+          "text": "House unveils short-term funding bill to avoid shutdown as Senate eyes broader deal - CBS News"
         }
       ]
     },
     {
-      "keyword": "天顺风能海工订单",
-      "heat": 55,
+      "keyword": "韩国存储芯片周期",
+      "heat": 66,
       "category": "industry",
-      "summary": "天顺风能子公司签下4.7亿元海上风电基础桩及导管架订单",
+      "summary": "花旗仍看好存储芯片供需前景，认为近期价格回落不代表上行周期结束。",
       "sources": [
         "财联社"
       ],
       "evidence": [
         {
           "source": "财联社",
-          "time": "12-08 08:07",
-          "text": "【天顺风能：子公司签署4.7亿元海工订单】财联社12月8日电，天顺风能公告，近期，公司海工板块全资子公司广东长风新型能源装备制造有限公司签署中广核汕尾红海湾三海上风电场17套风机基础桩及导管架订单约4.7亿元。近日，公司控股子公司京山天京新能源开发有限公司所持有的位于湖北省荆门市京山市的天顺京山三期100MW风电项目已全容并网发电。另外，公司实际控制人、董事长兼总经理严俊旭近日被解除留置。目前，严"
+          "time": "12-09 07:58",
+          "text": "【花旗下调韩国股市Kospi指数目标 指盈利增长不确定性加剧】财联社12月9日电，花旗预计韩国股市Kospi指数2027年将达到7500点，低于此前设定的今年达到10000点的目标，理由是明年及以后盈利增长面临的“不确定性加剧”。花旗分析师在报告中表示，鉴于盈利前景具有吸引力以及供应短缺局面持续，仍较其他板块更看好存储芯片板块，认为近期存储芯片价格下跌并不意味着半导体行业上行周期结束；市场近期对超"
         }
       ]
     },
     {
-      "keyword": "天顺风能董事长留置",
-      "heat": 53,
+      "keyword": "华尔街加税提案",
+      "heat": 64,
+      "category": "macro",
+      "summary": "纽约政坛人士提出对华尔街及高收入群体加税，可能影响资本配置预期。",
+      "sources": [
+        "Bloomberg.com"
+      ],
+      "evidence": [
+        {
+          "source": "Google News / Bloomberg.com",
+          "time": "12-09 01:45",
+          "text": "Zohran Mamdani Seeks $8 Billion Tax Hike on Wall Street and NY’s Rich - Bloomberg.com"
+        }
+      ]
+    },
+    {
+      "keyword": "港股IPO活跃",
+      "heat": 62,
       "category": "finance",
-      "summary": "天顺风能实控人、董事长兼总经理严俊旭被解除留置",
+      "summary": "机构预计明年港股IPO储备充足，但全年募资额或难超今年高位。",
       "sources": [
         "财联社"
       ],
       "evidence": [
         {
           "source": "财联社",
-          "time": "12-08 08:07",
-          "text": "【天顺风能：子公司签署4.7亿元海工订单】财联社12月8日电，天顺风能公告，近期，公司海工板块全资子公司广东长风新型能源装备制造有限公司签署中广核汕尾红海湾三海上风电场17套风机基础桩及导管架订单约4.7亿元。近日，公司控股子公司京山天京新能源开发有限公司所持有的位于湖北省荆门市京山市的天顺京山三期100MW风电项目已全容并网发电。另外，公司实际控制人、董事长兼总经理严俊旭近日被解除留置。目前，严"
+          "time": "12-09 07:46",
+          "text": "【港股市场明年IPO活跃度或延续】财联社12月9日电，临近年末，多家机构相继发布2027年港股展望。综合来看，机构预计明年港股IPO（首次公开募股）项目储备仍较充足，市场活跃度有望延续，但全年募资额或难以超过2026年高位。从市场走势看，二级市场方面，机构预计“先守后攻”成为较具代表性的配置思路：上半年关注高股息、红利资产和业绩兑现，二季度后若流动性改善，可逐步关注生物科技、AI（人工智能）应用与"
+        }
+      ]
+    },
+    {
+      "keyword": "汽车出口增长",
+      "heat": 60,
+      "category": "industry",
+      "summary": "华泰预计乘用车内需恢复、出口仍是主要增量，并提示本地化利润影响。",
+      "sources": [
+        "财联社"
+      ],
+      "evidence": [
+        {
+          "source": "财联社",
+          "time": "12-09 08:02",
+          "text": "【华泰证券：2027年乘用车内需处于恢复期 出口仍然是主要增量来源】财联社12月9日电，华泰证券发布2027年度汽车行业展望，2027年乘用车内需处于恢复期，出口仍然是主要增量来源，但需要更重点关注本地化产能带来的边际利润影响；商用车板块建议关注新兴市场尤其是中南美市场的出口，出口链龙头有望持续受益。智驾看点由渗透率转向利润改善与新增量：L2++关注合资与出海车型配套，L3改变驾驶责任与收费模式，"
+        }
+      ]
+    },
+    {
+      "keyword": "医保基金预付",
+      "heat": 58,
+      "category": "macro",
+      "summary": "全国医保部门预付定点机构基金，缓解医疗机构资金周转与采购压力。",
+      "sources": [
+        "财联社"
+      ],
+      "evidence": [
+        {
+          "source": "财联社",
+          "time": "12-09 08:02",
+          "text": "【2026年1至11月医保基金预付927亿元】财联社12月9日电，2026年1至11月，全国339个统筹地区医保部门累计向各定点医药机构预付医保基金927亿元。国家医保局会同财政部建立医保基金预付制度以来，累计向各定点医药机构预付近2000亿元，支持医院更灵活地调配资金，确保患者得到及时有效的治疗，确保定点医药机构能够及时支付药品耗材采购款，对定点医药机构的良性运营予以坚实的保障，有力提升定点医药"
+        }
+      ]
+    },
+    {
+      "keyword": "加企数据中心投资",
+      "heat": 56,
+      "category": "ai-tech",
+      "summary": "印度与加拿大企业拟合资建设数据中心，算力基础设施投资继续扩张。",
+      "sources": [
+        "财联社"
+      ],
+      "evidence": [
+        {
+          "source": "财联社",
+          "time": "12-09 07:49",
+          "text": "财联社12月9日电，印度公司将与加拿大公司共同投资，在渥太华附近建设一座价值50亿加元的数据中心。"
+        }
+      ],
+      "tool": {
+        "href": "ai-capex.html",
+        "label": "AI CapEx"
+      }
+    },
+    {
+      "keyword": "日本货币供应降速",
+      "heat": 54,
+      "category": "macro",
+      "summary": "日本11月M2与M3同比增速均较前值回落，货币政策空间受到关注。",
+      "sources": [
+        "财联社"
+      ],
+      "evidence": [
+        {
+          "source": "财联社",
+          "time": "12-09 07:53",
+          "text": "财联社12月9日电，日本11月货币供应M2同比增长1.5%，前值1.70%；货币供应M3同比增长0.7%，前值0.90%。"
+        }
+      ]
+    },
+    {
+      "keyword": "中国物价数据",
+      "heat": 52,
+      "category": "macro",
+      "summary": "国家统计局将公布11月CPI和PPI，数据将影响通胀与政策预期。",
+      "sources": [
+        "财联社"
+      ],
+      "evidence": [
+        {
+          "source": "财联社",
+          "time": "12-09 07:51",
+          "text": "【投资日历：周三资本市场大事提醒】\n①今日共有1只新股申购，为北交所的泓毅股份（920097）。\n②国家统计局将于12月9日公布11月居民消费价格指数与工业生产者出厂价格指数。\n③2026AIDC液冷发展大会将于12月9日在北京举行。\n④SuperPod 2026上海国际超节点产业链展览会将于12月9日至11日在上海举行。\n⑤2026光伏行业年度大会将于12月9日-10日在四川宜宾举行。\n⑥202"
+        }
+      ]
+    },
+    {
+      "keyword": "Claude加密限制",
+      "heat": 50,
+      "category": "ai-tech",
+      "summary": "Anthropic限制Claude模型用于破解密码，AI安全与模型使用边界收紧。",
+      "sources": [
+        "CNBC"
+      ],
+      "evidence": [
+        {
+          "source": "Google News / CNBC",
+          "time": "12-09 02:19",
+          "text": "Anthropic restricts Claude AI models from being used to break cryptography - CNBC"
+        }
+      ],
+      "tool": {
+        "href": "mythos-tracker.html",
+        "label": "Mythos 追踪"
+      }
+    },
+    {
+      "keyword": "苹果智能家居机器人",
+      "heat": 48,
+      "category": "ai-tech",
+      "summary": "苹果据报推进2027年机器人版智能家居音箱，软硬件融合预期升温。",
+      "sources": [
+        "Bloomberg.com"
+      ],
+      "evidence": [
+        {
+          "source": "Google News / Bloomberg.com",
+          "time": "12-09 04:12",
+          "text": "Apple Pushes to Launch Robotic Version of HomeView Speaker in 2027 - Bloomberg.com"
         }
       ]
     }

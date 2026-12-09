@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-09T07:32:39",
-  "data_as_of": "2026-12-08",
-  "data_lag_days": 1,
+  "timestamp": "2026-12-09T21:03:53",
+  "data_as_of": "2026-12-09",
+  "data_lag_days": 0,
   "system_state": {
     "state": "STRESSED_MILD",
     "label": "轻度承压",
@@ -23,7 +23,7 @@
   "dimensions": {
     "R": {
       "name": "R｜韧性",
-      "score": 0.48,
+      "score": 0.47,
       "state": "▲",
       "light": "green",
       "note": "信用市场平稳，系统有足够缓冲",
@@ -33,7 +33,7 @@
     },
     "I": {
       "name": "I｜制度",
-      "score": 0.31,
+      "score": 0.3,
       "state": "▲",
       "light": "green",
       "note": "政策路径清晰，制度运行稳定",
@@ -43,7 +43,7 @@
     },
     "F": {
       "name": "F｜反馈",
-      "score": -0.15,
+      "score": -0.16,
       "state": "►",
       "light": "yellow",
       "note": "情绪混合，反馈方向尚未确认",
@@ -53,7 +53,7 @@
     },
     "C": {
       "name": "C｜协调",
-      "score": 0.08,
+      "score": 0.03,
       "state": "►",
       "light": "yellow",
       "note": "部分信号出现分化，协调性下降",
@@ -63,7 +63,7 @@
     },
     "N": {
       "name": "N｜叙事",
-      "score": -0.11,
+      "score": -0.13,
       "state": "►",
       "light": "yellow",
       "note": "叙事出现分化或转向迹象",
@@ -73,7 +73,7 @@
     },
     "T": {
       "name": "T｜技术失配",
-      "score": 0.16,
+      "score": 0.19,
       "state": "►",
       "light": "yellow",
       "note": "技术-制度出现摩擦，部分行业承压",
@@ -131,7 +131,7 @@
   "extremes": {
     "count": 1,
     "categories": [
-      "Nasdaq波动率(VXN)=32.4 (历史96%分位)"
+      "Nasdaq波动率(VXN)=30.5 (历史95%分位)"
     ]
   },
   "opportunities": [],
@@ -149,7 +149,7 @@
   "key_metrics": {
     "extreme_count": 1,
     "vix": {
-      "value": 21.8,
+      "value": 22.2,
       "percentile": 88,
       "desc": "市场恐惧情绪偏高"
     },

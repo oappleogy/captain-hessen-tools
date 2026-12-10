@@ -1,29 +1,29 @@
 {
-  "timestamp": "2026-12-10T21:02:17",
+  "timestamp": "2026-12-11T07:31:36",
   "data_as_of": "2026-12-10",
-  "data_lag_days": 0,
+  "data_lag_days": 1,
   "system_state": {
-    "state": "STRESSED_SEVERE",
-    "label": "严重承压",
-    "color": "#f97316",
-    "level": 3,
-    "score": 0.167,
-    "action": "系统显著承压。建议仓位≤55%（趋势↓），增加对冲，缩短持仓周期。"
+    "state": "STRESSED_MILD",
+    "label": "轻度承压",
+    "color": "#eab308",
+    "level": 2,
+    "score": 0.333,
+    "action": "系统轻度承压。建议仓位≤55%（趋势↑），增加对冲，缩短持仓周期。"
   },
-  "regime_label": "WATCH",
-  "red_count": 1,
+  "regime_label": "STABLE",
+  "red_count": 0,
   "dim_lights": {
     "R": "green",
     "I": "green",
     "F": "yellow",
-    "C": "red",
+    "C": "yellow",
     "N": "yellow",
     "T": "yellow"
   },
   "dimensions": {
     "R": {
       "name": "R｜韧性",
-      "score": 0.47,
+      "score": 0.48,
       "state": "▲",
       "light": "green",
       "note": "信用市场平稳，系统有足够缓冲",
@@ -33,7 +33,7 @@
     },
     "I": {
       "name": "I｜制度",
-      "score": 0.38,
+      "score": 0.34,
       "state": "▲",
       "light": "green",
       "note": "政策路径清晰，制度运行稳定",
@@ -43,23 +43,23 @@
     },
     "F": {
       "name": "F｜反馈",
-      "score": -0.15,
+      "score": -0.25,
       "state": "►",
       "light": "yellow",
       "note": "情绪混合，反馈方向尚未确认",
       "confidence": "★★★",
       "name_cn": "情绪反馈",
-      "status": "neutral"
+      "status": "stressed"
     },
     "C": {
       "name": "C｜协调",
-      "score": -0.46,
-      "state": "▼",
-      "light": "red",
-      "note": "跨市场严重背离，系统内部矛盾激化",
+      "score": -0.16,
+      "state": "►",
+      "light": "yellow",
+      "note": "部分信号出现分化，协调性下降",
       "confidence": "★★★",
       "name_cn": "市场协调",
-      "status": "stressed"
+      "status": "neutral"
     },
     "N": {
       "name": "N｜叙事",
@@ -73,7 +73,7 @@
     },
     "T": {
       "name": "T｜技术失配",
-      "score": 0.15,
+      "score": 0.14,
       "state": "►",
       "light": "yellow",
       "note": "技术-制度出现摩擦，部分行业承压",
@@ -125,36 +125,37 @@
       }
     ],
     "moving_toward": "崩塌",
-    "safety_margin": 0.267,
+    "safety_margin": 0.433,
     "early_warning": "无"
   },
   "extremes": {
-    "count": 1,
+    "count": 2,
     "categories": [
-      "Nasdaq波动率(VXN)=28.9 (历史92%分位)"
+      "VIX恐慌指数=26.2 (历史95%分位)",
+      "Nasdaq波动率(VXN)=34.1 (历史98%分位)"
     ]
   },
   "opportunities": [],
   "contradiction": {
-    "type": "dimension_shift",
-    "title": "「市场协调」本周剧烈恶化",
-    "thesis": "市场协调维度从+0.03变为-0.45，单周变化0.47，超过异动阈值。需要判断这是噪音还是趋势的开始。",
-    "metaphor": "合唱出现裂缝"
+    "type": "state_change",
+    "title": "系统状态改善：从STRESSED_SEVERE进入轻度承压",
+    "thesis": "系统从STRESSED_SEVERE变为轻度承压。主要拖累来自情绪反馈（-0.25），支撑来自信用韧性（+0.48）。",
+    "metaphor": "雨过天晴"
   },
   "allocation": {
-    "short_term": "可以小幅试探性加仓，但不要一次性打满。情绪还在波动，留足应对空间。",
+    "short_term": "不是加仓的时候。参照历史，「最恐慌的点」可能还没到。已有仓位持有就好，手里现金想进场的再等等。",
     "mid_term": "偏乐观。地基没问题，恐慌最终会耗尽。上一次类似组合（2022年Q3（加息周期）），约6个月后市场适应新利率环境，逐步收复。耐心比行动更重要。",
-    "china": "外部压力减轻，国内市场可以回归自身逻辑。关注政策方向和行业催化剂。"
+    "china": "外部恐慌会传导过来，短期继续压制情绪。但国内政策空间仍在。如果美股再跌一波带动A股联动下跌，反而可能是国产替代和内需方向的买入机会。"
   },
   "key_metrics": {
-    "extreme_count": 1,
+    "extreme_count": 2,
     "vix": {
-      "value": 21.3,
-      "percentile": 86,
-      "desc": "市场恐惧情绪偏高"
+      "value": 26.2,
+      "percentile": 95,
+      "desc": "市场恐惧情绪极端，过去三年罕见"
     },
     "credit_spread": {
-      "value": 3.6,
+      "value": 3.65,
       "percentile": 50,
       "desc": "企业借钱的额外成本几乎没变，处于完全正常水平"
     },

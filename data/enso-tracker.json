@@ -1,14 +1,14 @@
 {
-  "last_updated": "2026-12-08",
-  "next_update": "2026-12-10",
+  "last_updated": "2026-12-11",
+  "next_update": "2027-01-14",
   "data_window": "ONI: SON 26; N34_SST: 02DEC2026; SOI: 30-day to 2026-11-22; MEI_V2: ON 2026 双月",
   "current_state": {
     "label": "El Niño Advisory",
     "alert": "El Niño Advisory",
     "phase": "el_nino",
-    "intensity": "强至超强为预测，不是由单个海温值认定",
-    "alert_note": "11月12日正式诊断；强度概率与三分类概率、实测指标分别阅读。",
-    "summary": "CPC 11月12日诊断认为厄尔尼诺仍在增强，强至超强状态延续至2027年1—3月的概率高于79%；10—12月及11—1月三个月RONI达到或超过2.5°C的概率约60%。这是强度预测，不是已实现历史最强，也不是原三分类概率表。中东太平洋降水增强、印尼受抑是本期诊断；各地区影响并非保证，不能据此直接给农业评分加分。"
+    "intensity": "以官方强度定义为准，不从海温单值外推",
+    "alert_note": "新一期官方摘要；概率与观测量须分口径阅读。",
+    "summary": "CPC 2026-12-10 官方原文摘要（未由模型扩写）：A strong-to-very strong El Niño is likely through January-March 2027 (remaining greater than an 81% chance), before weakening through the Northern Hemisphere spring."
   },
   "indicators": [
     {
@@ -224,8 +224,8 @@
       "label": "观察南美作物、东南亚降水、北美冬季需求；影响并非确定"
     }
   ],
-  "last_checked_at": "2026-12-10T08:20:59+08:00",
-  "discussion_as_of": "2026-11-12",
+  "last_checked_at": "2026-12-11T08:20:57+08:00",
+  "discussion_as_of": "2026-12-10",
   "discussion_source": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml",
   "forecast_as_of": null,
   "forecast_archive": {
@@ -284,6 +284,6 @@
     "11月28日：BoM 11月24日公告的相对Niño3.4为+2.67°C（截至11月22日），与NOAA周度绝对海温异常不是同一指标，不替换原N34_SST。NOAA原序列仍18NOV2026、CPC诊断仍11月12日；SOI新值不代表其他窗口同步变新。"
   ],
   "observation_summary": "ONI: 2.73（SON 26）；N34_SST: 3.5（02DEC2026）；SOI: -7.8（30-day to 2026-11-22）；MEI_V2: 2.63（ON 2026 双月）",
-  "narrative_origin": "manual_review",
+  "narrative_origin": "official_excerpt",
   "discussion_checked_on": "2026-11-13"
 }

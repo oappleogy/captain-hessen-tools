@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-08",
-  "last_checked_at": "2026-12-08T01:04:55.528885+00:00",
+  "as_of": "2026-12-12",
+  "last_checked_at": "2026-12-12T07:22:33.267608+00:00",
   "coverage_note": "首轮公开证据基线；持续扩展，不代表穷尽全市场。成熟度是研究归类，不是认证或投资评级。",
   "summary": "通信与接入已有可用组件；跨组织信任、任务交付和支付后的责任闭环，是判断基础设施成色的关键。",
   "layers": [
@@ -890,15 +890,15 @@
       "layer": "runtime",
       "stage": "SDK已发布",
       "scope": "核心",
-      "capability": "SDK v1.3.1修复租户默认值跨调用、取消失败覆盖终态等问题，补v0.3兼容；changelog标11月16日，GitHub发布11月17日。",
-      "source": "https://github.com/a2aproject/a2a-python/releases/tag/v1.3.0",
+      "capability": "SDK 1.4.1（12月8日）加强必需扩展检查、请求配置隔离和v0.3兼容；1.4.0（11月30日）增加OpenTelemetry插件。",
+      "source": "https://github.com/a2aproject/a2a-python/releases/tag/v1.4.1",
       "gap": "SDK版本不等于协议版本；未实测跨语言兼容和生产完成率。",
       "related": [
         "a2a"
       ],
-      "checked_at": "2026-11-28",
+      "checked_at": "2026-12-12",
       "adoption": "官方release证据，非实际生产规模证据。",
-      "release_source": "https://github.com/a2aproject/a2a-python/releases/tag/v1.3.1"
+      "release_source": "https://github.com/a2aproject/a2a-python/releases/tag/v1.4.1"
     },
     {
       "id": "alchemy-agentpay",
@@ -1051,6 +1051,29 @@
     }
   ],
   "events": [
+    {
+      "id": "a2a-python-141-20261208",
+      "date": "2026-12-08",
+      "announced_at": "2026-12-08",
+      "observed_at": "2026-12-11",
+      "title": "A2A Python SDK 1.4.1",
+      "type": "SDK发布",
+      "layer": "runtime",
+      "summary": "加强每个方法的必需扩展检查，修复跨请求默认配置、Agent Card副本及旧版兼容等问题。",
+      "impact": "减少请求之间配置混用和交接兼容问题；不代表协议版本或实测业务成功率改变。",
+      "source": "https://github.com/a2aproject/a2a-python/releases/tag/v1.4.1",
+      "projects": [
+        "a2a-python"
+      ],
+      "notify": false,
+      "reader_title": "助手交接任务时，减少串用另一单配置的风险",
+      "reader_summary": "新工具包把每次请求的配置和服务名片分开处理，并补齐旧版接口兼容。",
+      "reader_impact": "开发者仍需升级并验证；有追踪日志也不等于任务或付款正确完成。",
+      "previous_state": "本图核验至SDK1.3.1",
+      "new_state": "SDK1.4.1已发布；补核1.4.0追踪插件",
+      "evidence_type": "官方release",
+      "next_step": "实测扩展检查配置、跨语言兼容、追踪上下文与实际部署"
+    },
     {
       "id": "antom-agentpay-pilot-20261119",
       "date": "2026-11-19",
@@ -1706,9 +1729,26 @@
       "layer": "identity",
       "source": "https://arxiv.org/abs/2612.03456",
       "question": "12月2日预印本，12月7日核验摘要；全文、固定版本代码与独立复现待查，不视为已证实生产漏洞。"
+    },
+    {
+      "name": "Python SDK追踪与扩展检查",
+      "layer": "operations",
+      "source": "https://github.com/a2aproject/a2a-python/releases/tag/v1.4.1",
+      "question": "核验1.4.0 OpenTelemetry插件覆盖、1.4.1扩展检查配置和跨服务上下文；不把发布等同生产部署。"
+    },
+    {
+      "name": "Oracle Select AI for Python",
+      "layer": "runtime",
+      "source": "https://oracle.github.io/python-select-ai/release_notes.html",
+      "question": "检索发现1.5.0 A2A接入线索；正文、版本兼容、准入和真实采用待核验，暂不计项目。"
     }
   ],
   "checks": [
+    {
+      "date": "2026-12-12",
+      "status": "部分核验与续检",
+      "note": "接续12月11日未完成发布检查；上次成功12月8日，9—10日无完成记录。检索近7天并核验Python SDK1.4.1及补漏1.4.0，Oracle接入进入队列。支付检索未形成新的已核实事件；其他协议、SDK、中国生态及支付队列未全量覆盖。"
+    },
     {
       "date": "2026-12-08",
       "status": "部分核验与续检",

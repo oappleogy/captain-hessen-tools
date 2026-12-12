@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "inventory_checked_at": "2026-12-08",
+  "inventory_checked_at": "2026-12-12",
   "timezone": "Asia/Shanghai",
   "rules": [
     "巡检日期不等于研究更新日期；数据观察期不等于公告日期。",
@@ -354,7 +354,7 @@
       ],
       "cadence": "weekly",
       "baseline_as_of": "2026-09-30",
-      "last_checked": "2026-12-02",
+      "last_checked": "2026-12-12",
       "last_research_update": "2026-12-02",
       "next_due": "2026-10-14",
       "review_state": "partial",
@@ -690,6 +690,10 @@
         {
           "date": "2026-12-02",
           "result": "周三按原24项检查：两家公司补实，其他四家指定来源无新增可回填数据。公开短视频11月27日演讲只读描述；临床登记仍10月13日/预计320人，FDA仍草案。采购正文受限，未补足同规格多买方样本，原到期不后移。"
+        },
+        {
+          "date": "2026-12-12",
+          "result": "本轮仅尝试研报检索并读取公开索引/摘要，未完成登录端检索或新报告全文。发现国金AI制药深度报告（二）线索，转载日期12月9—10日存在差异，报告原件日期及产业数据尚待核；不将预测、摘要或合同额写成收入，不改六家公司24项指标、阶段、研究日或截止。"
         }
       ]
     },
@@ -701,7 +705,7 @@
       ],
       "cadence": "weekly",
       "baseline_as_of": "2026-09-24",
-      "last_checked": "2026-12-08",
+      "last_checked": "2026-12-12",
       "last_research_update": "2026-11-03",
       "next_due": "2026-11-06",
       "review_state": "partial",
@@ -869,6 +873,10 @@
         {
           "date": "2026-12-08",
           "result": "线上原页及数据HTTP200，但周报仍W46、asOf11月13日23:59CST，未取得后续完整周产物；可达不等于恢复。仅检查独立任务成果，不重建或代跑任务，研究日与原超期不改。"
+        },
+        {
+          "date": "2026-12-12",
+          "result": "原页首轮请求超时，重试HTTP200；数据HTTP200但仍W46、asOf11月13日23:59CST，未取得12月11日或其后完整周产物。网页可达不等于研究恢复；不重复建任务，原研究日与超期保留。"
         }
       ]
     },
@@ -1346,8 +1354,8 @@
       ],
       "cadence": "monthly",
       "baseline_as_of": "2026-05",
-      "last_checked": "2026-12-08",
-      "last_research_update": "2026-12-01",
+      "last_checked": "2026-12-12",
+      "last_research_update": "2026-12-12",
       "next_due": "2026-11-11",
       "review_state": "partial",
       "owner": "专题维护",
@@ -1359,7 +1367,7 @@
       },
       "pending": [
         "Q3已补，旧CoWoS产能、客户配额、良率与估值仍未重算；量产陈述未获得客户独立验收证据。",
-        "十月营收已核验并回填；先进封装客户配额、量化良率及月产能仍未补齐，11月11日跟进保留，不将旧产能估计改成今日事实。"
+        "十一月营收已核验并回填；先进封装客户配额、量化良率及月产能仍未补齐，11月11日跟进保留，不将旧产能估计改成今日事实。"
       ],
       "updates": [
         {
@@ -1442,6 +1450,25 @@
               "date": "2026-12-01"
             }
           ]
+        },
+        {
+          "date": "2026-12-12",
+          "title": "原营收字段推进至十一月，未把收入当产能",
+          "body": "十一月营收561907百万新台币，同比+63.5%、环比−4.3%；1—11月累计5047524百万，同比+45.3%。原字段替换十月值，明确未经审计，十二月未填。同比增长增强整体需求兑现证据，但环比回落；不能推导CoWoS客户配额、良率或AI收入，原估值和补课截止不变。",
+          "source_period": "2026年11月及1—11月累计；未经审计",
+          "event_date": "2026-11-30",
+          "announced_on": "2026-12-10",
+          "sources": [
+            {
+              "title": "TSMC十一月营收公告及原月表；未经审计，非产能数据",
+              "url": "https://pr.tsmc.com/english/news/3361",
+              "date": "2026-12-10"
+            },
+            {
+              "title": "TSMC月营收原表，单位百万新台币",
+              "url": "https://investor.tsmc.com/english/monthly-revenue/2026"
+            }
+          ]
         }
       ],
       "checks": [
@@ -1478,6 +1505,21 @@
             {
               "title": "TSMC官方披露日历",
               "url": "https://investor.tsmc.com/english/financial-calendar"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-12",
+          "result": "十一月营收561907百万新台币，同比+63.5%、环比−4.3%；1—11月累计5047524百万，同比+45.3%。原字段替换十月值，明确未经审计，十二月未填。同比增长增强整体需求兑现证据，但环比回落；不能推导CoWoS客户配额、良率或AI收入，原估值和补课截止不变。",
+          "sources": [
+            {
+              "title": "TSMC十一月营收公告及原月表；未经审计，非产能数据",
+              "url": "https://pr.tsmc.com/english/news/3361",
+              "date": "2026-12-10"
+            },
+            {
+              "title": "TSMC月营收原表，单位百万新台币",
+              "url": "https://investor.tsmc.com/english/monthly-revenue/2026"
             }
           ]
         }
@@ -1691,7 +1733,7 @@
       ],
       "cadence": "daily",
       "baseline_as_of": "2026-10-08",
-      "last_checked": "2026-12-08",
+      "last_checked": "2026-12-12",
       "last_research_update": null,
       "next_due": "2026-10-09",
       "review_state": "pipeline",
@@ -1798,6 +1840,10 @@
         {
           "date": "2026-12-08",
           "result": "产物生成12月8日01:20UTC，累计来源截至12月7日05:03UTC；official_30d仍stale_fallback、cumulative为live，不能用新生成日称全部交易窗口新鲜。HTTP与主分支一致；本轮未审计交易清洗或真实购买，不改研究日/截止。"
+        },
+        {
+          "date": "2026-12-12",
+          "result": "产物生成12月12日01:20UTC，累计来源截至12月11日12:44UTC；official_30d仍stale_fallback、cumulative为live。HTTP与主分支一致；未重新审计交易清洗或真实购买，不改研究日和截止。"
         }
       ]
     },
@@ -1810,9 +1856,9 @@
       ],
       "cadence": "daily",
       "baseline_as_of": "2026-10-08",
-      "last_checked": "2026-12-08",
+      "last_checked": "2026-12-12",
       "last_research_update": null,
-      "next_due": "2026-12-09",
+      "next_due": "2026-12-13",
       "review_state": "pipeline",
       "owner": "既有A2A任务",
       "schedule": {
@@ -1949,6 +1995,10 @@
         {
           "date": "2026-12-08",
           "result": "独立产物as_of12月8日、last_checked_at01:04:55UTC，JSON与原页HTTP200并与当前公开主分支一致；产物注明接续12月7日未完成发布，本任务不补写7日成功。仅完成限定运行/发布验收，不代称协议/SDK/真实生产采用全覆盖，不重复创建任务。"
+        },
+        {
+          "date": "2026-12-12",
+          "result": "独立产物as_of12月12日、last_checked_at07:22:33UTC，原页及JSON HTTP200并与当前公开主分支一致。仅完成限定运行/发布验收，不代称协议、SDK和生产采用全覆盖；不重复创建任务。"
         }
       ]
     },
@@ -1960,8 +2010,8 @@
       ],
       "cadence": "weekly",
       "baseline_as_of": "2026-05",
-      "last_checked": "2026-12-08",
-      "last_research_update": "2026-12-08",
+      "last_checked": "2026-12-12",
+      "last_research_update": "2026-12-12",
       "next_due": "2026-10-12",
       "review_state": "partial",
       "owner": "专题维护",
@@ -1972,7 +2022,7 @@
         "quarterly": "财报后2日：收入、毛利和资本开支"
       },
       "pending": [
-        "两家公司九月财季已回填；800G/1.6T/CPO收入、客户验收、采购取消条款和良率仍缺，不推进10月12日积压截止。",
+        "两家公司九月财季保留，已补Ciena十月财季；800G/1.6T/CPO收入、客户验收、采购取消条款和良率仍缺，不推进10月12日积压截止。",
         "旧产业图、速率渗透率、公司订单与估值未全量复核；演示、初始订单、指引不视作收入。",
         "Lumentum 10-Q单季CFO及现金资本开支已核；Coherent官方PDF图像、产品拆分和拟议并购审批继续跟踪，不把整体现金流当CPO收入。"
       ],
@@ -2126,6 +2176,31 @@
               "date": "2026-12-01"
             }
           ]
+        },
+        {
+          "date": "2026-12-12",
+          "title": "原财报表补Ciena十月财季，分开积压和收入",
+          "body": "FY26 Q4收入1797.581百万美元、同比+33.0%，GAAP毛利40.5%、净利213.690百万；光网络收入1298.1百万但非纯AI/CPO。全年经营现金943.882与设备现金支出259.797百万单列，另有供应商预付款120百万；不当作Q4现金流。电话会109亿美元积压及FY27收入指引不是已履约收入。需求兑现证据增强，但集中客户、库存减值和现金占用不消失，旧等级及其他两行观察期不变。",
+          "source_period": "FY2026 Q4截至10月31日；全年现金流另列；FY2027指引为预测",
+          "event_date": "2026-10-31",
+          "announced_on": "2026-12-10",
+          "sources": [
+            {
+              "title": "Ciena FY26 Q4公告及财务表，第2—5、8—10页；第4/9/10页图像核验，非10-K全文",
+              "url": "https://s25.q4cdn.com/550667411/files/doc_news/Ciena-Reports-Fiscal-Fourth-Quarter-2026-and-Year-End-Financial-Results-2026.pdf",
+              "date": "2026-12-10"
+            },
+            {
+              "title": "SEC 8-K附件99.1同日公告财务表",
+              "url": "https://www.sec.gov/Archives/edgar/data/936395/000162828026078279/ex9912026q4earningspressre.htm",
+              "date": "2026-12-10"
+            },
+            {
+              "title": "Ciena公司托管电话会稿第7—8页管理层陈述；未通读问答",
+              "url": "https://s25.q4cdn.com/550667411/files/doc_financials/2026/q4/Ciena-Fiscal-Q4-2026-and-Year-End-Financial-Results-Call.pdf",
+              "date": "2026-12-10"
+            }
+          ]
         }
       ],
       "checks": [
@@ -2151,6 +2226,27 @@
               "title": "Marvell 12月1日官方公告：交易更新段；不是批准文件",
               "url": "https://investor.marvell.com/news-events/press-releases/detail/1045/marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction",
               "date": "2026-12-01"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-12",
+          "result": "FY26 Q4收入1797.581百万美元、同比+33.0%，GAAP毛利40.5%、净利213.690百万；光网络收入1298.1百万但非纯AI/CPO。全年经营现金943.882与设备现金支出259.797百万单列，另有供应商预付款120百万；不当作Q4现金流。电话会109亿美元积压及FY27收入指引不是已履约收入。需求兑现证据增强，但集中客户、库存减值和现金占用不消失，旧等级及其他两行观察期不变。",
+          "sources": [
+            {
+              "title": "Ciena FY26 Q4公告及财务表，第2—5、8—10页；第4/9/10页图像核验，非10-K全文",
+              "url": "https://s25.q4cdn.com/550667411/files/doc_news/Ciena-Reports-Fiscal-Fourth-Quarter-2026-and-Year-End-Financial-Results-2026.pdf",
+              "date": "2026-12-10"
+            },
+            {
+              "title": "SEC 8-K附件99.1同日公告财务表",
+              "url": "https://www.sec.gov/Archives/edgar/data/936395/000162828026078279/ex9912026q4earningspressre.htm",
+              "date": "2026-12-10"
+            },
+            {
+              "title": "Ciena公司托管电话会稿第7—8页管理层陈述；未通读问答",
+              "url": "https://s25.q4cdn.com/550667411/files/doc_financials/2026/q4/Ciena-Fiscal-Q4-2026-and-Year-End-Financial-Results-Call.pdf",
+              "date": "2026-12-10"
             }
           ]
         }
@@ -3025,8 +3121,8 @@
       ],
       "cadence": "monthly",
       "baseline_as_of": "2026-06-11",
-      "last_checked": "2026-12-08",
-      "last_research_update": "2026-12-05",
+      "last_checked": "2026-12-12",
+      "last_research_update": "2026-12-12",
       "next_due": "2026-11-13",
       "review_state": "partial",
       "owner": "专题维护",
@@ -3037,8 +3133,8 @@
         "quarterly": "季节切换：地区影响与反证复核"
       },
       "pending": [
-        "十一月诊断已核；SOI至11月22日30天窗。已补澳洲十二月作物/降雨时点分化，其他产区降水与关键期、三分类概率尚未完成；不改模型或推进11月13日未完成截止。",
-        "十一月诊断Niño3.4 +2.5°C与周表04NOV +3.3°C差异尚未释清，不自行认定换算关系。"
+        "十二月诊断已核；SOI至12月6日30天窗。已补澳洲十二月作物/降雨时点分化，其他产区降水与关键期、三分类概率尚未完成；不改模型或推进11月13日未完成截止。",
+        "十一月诊断Niño3.4 +2.5°C与周表04NOV +3.3°C差异尚未释清，不自行认定换算关系。 十二月讨论+2.3°C与周表02DEC +3.5°C也未释清；BoM相对指数不能替换周OISST。"
       ],
       "updates": [
         {
@@ -3192,6 +3288,26 @@
               "date": "2026-12-01"
             }
           ]
+        },
+        {
+          "date": "2026-12-12",
+          "title": "原SOI字段补十二月观察窗，核对正式讨论",
+          "body": "BoM 12月8日公布的SOI30天窗截至12月6日为−8.9，替换原−7.8/11月22日但保留趋势。CPC12月10日讨论此前已由独立管线落地，本次人工核正文并纠正旧待发布提示：强至极强持续到JFM2027概率>81%，下期2027年1月14日。ONI SON=2.73、周Niño3.4 02DEC=3.5、MEI ON=2.63重取一致，不改成今日值。不同指标差异、地区影响和三分类概率缺口保留，不调整旧评分。",
+          "source_period": "CPC 12月10日讨论；SOI30天至12月6日；ONI SON、周SST12月2日、MEI ON分别保留",
+          "event_date": "2026-12-06 / 2026-12-10",
+          "announced_on": "2026-12-08 / 2026-12-10",
+          "sources": [
+            {
+              "title": "CPC十二月正式讨论全文及下期日期",
+              "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml",
+              "date": "2026-12-10"
+            },
+            {
+              "title": "BoM 12月8日顶部当期摘要，SOI截至12月6日；网页读取，直接下载403",
+              "url": "https://www.bom.gov.au/climate/enso/",
+              "date": "2026-12-08"
+            }
+          ]
         }
       ],
       "checks": [
@@ -3336,6 +3452,22 @@
             {
               "title": "BoM顶部当期摘要",
               "url": "https://www.bom.gov.au/climate/enso/"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-12",
+          "result": "BoM 12月8日公布的SOI30天窗截至12月6日为−8.9，替换原−7.8/11月22日但保留趋势。CPC12月10日讨论此前已由独立管线落地，本次人工核正文并纠正旧待发布提示：强至极强持续到JFM2027概率>81%，下期2027年1月14日。ONI SON=2.73、周Niño3.4 02DEC=3.5、MEI ON=2.63重取一致，不改成今日值。不同指标差异、地区影响和三分类概率缺口保留，不调整旧评分。",
+          "sources": [
+            {
+              "title": "CPC十二月正式讨论全文及下期日期",
+              "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml",
+              "date": "2026-12-10"
+            },
+            {
+              "title": "BoM 12月8日顶部当期摘要，SOI截至12月6日；网页读取，直接下载403",
+              "url": "https://www.bom.gov.au/climate/enso/",
+              "date": "2026-12-08"
             }
           ]
         }
@@ -3831,7 +3963,7 @@
       ],
       "cadence": "daily",
       "baseline_as_of": "2026-10-08",
-      "last_checked": "2026-12-08",
+      "last_checked": "2026-12-12",
       "last_research_update": null,
       "next_due": "2026-10-09",
       "review_state": "pipeline",
@@ -3946,6 +4078,10 @@
         {
           "date": "2026-12-08",
           "result": "线上生成12月8日00:15UTC，抽样PX及WTI/Brent日期12月7日，HTTP与主分支一致。PX库存0未独立证实为真实零，月度统计和商品基本面未全核；不以生成日替代观察日，不改研究日/截止。"
+        },
+        {
+          "date": "2026-12-12",
+          "result": "线上生成12月12日00:15UTC，PX等价格/库存观察日仍12月11日；HTTP与主分支一致。PX库存0未独立验证为真实零，月度基本面未全核，不以生成日替代观察期。"
         }
       ]
     },
@@ -3957,8 +4093,8 @@
       ],
       "cadence": "weekly",
       "baseline_as_of": "2026-04",
-      "last_checked": "2026-12-05",
-      "last_research_update": "2026-12-05",
+      "last_checked": "2026-12-12",
+      "last_research_update": "2026-12-12",
       "next_due": "2026-10-10",
       "review_state": "partial",
       "owner": "专题维护",
@@ -3969,7 +4105,7 @@
         "quarterly": "季度：种植面积与作物年度切换"
       },
       "pending": [
-        "十一月WASDE四品种全球表已原位更新；棕榈油保留十月原期。出口国可动用库存、作物关键期/产区天气、运输价差和生物燃料实际需求仍未补齐。",
+        "十二月WASDE四品种全球表已原位更新；棕榈油保留十月原期。出口国可动用库存、作物关键期/产区天气、运输价差和生物燃料实际需求仍未补齐。",
         "期货20品种、双锁/三锁及股票评分均未重算；供需表已包含的天气损失不能重复加分，农业补课截止仍保留10月10日。"
       ],
       "updates": [
@@ -4040,6 +4176,21 @@
               "date": "2026-12-01"
             }
           ]
+        },
+        {
+          "date": "2026-12-12",
+          "title": "十二月WASDE回填原四品种供需表及筛选说明",
+          "body": "小麦/玉米/碾米/大豆库存预测282.94/281.36/196.92/124.06百万吨，较十一月修正+2.12/−0.58/−2.90/+0.56；库消比34.13/21.48/36.56/28.02%。大豆重新小幅产量盈余，削弱上月边际收紧判断；玉米库存下降但消费下修令库消比略升，不能统一上调瓶颈分。保留十一月历史、棕榈油十月字段和全部未重算评分，不推进积压日期。",
+          "source_period": "2026/27各地市场年度，2026年12月预测；非当月实测库存",
+          "event_date": "2026-12-10",
+          "announced_on": "2026-12-10",
+          "sources": [
+            {
+              "title": "WASDE-678第8/23/28页全球原表及脚注，另读第1—3页摘要；表页图像核验",
+              "url": "https://www.usda.gov/oce/commodity/wasde/wasde1226.pdf",
+              "date": "2026-12-10"
+            }
+          ]
         }
       ],
       "checks": [
@@ -4058,6 +4209,17 @@
         {
           "date": "2026-12-05",
           "result": "ABARES十二月报告预测2026/27冬作6890万吨，较九月上调13%；澳麦3195.9万吨同比-11.2%、面积-14.8%，菜籽857.2万吨同比+11.7%。昆士兰冬作同比-44%、新南威尔士-21%，南方部分产区改善；昆州十月强雨对冬作来得太晚并影响品质，却利夏作播种。回填原天气说明、澳洲地图与小麦原字段，削弱强ENSO等于全国同向减产的推论。不是最终收成或全球现货短缺；天气已进入供需预测的部分不再重复加分，原分数/方向/全球WASDE表不动，出口库存与其余产区仍缺。"
+        },
+        {
+          "date": "2026-12-12",
+          "result": "小麦/玉米/碾米/大豆库存预测282.94/281.36/196.92/124.06百万吨，较十一月修正+2.12/−0.58/−2.90/+0.56；库消比34.13/21.48/36.56/28.02%。大豆重新小幅产量盈余，削弱上月边际收紧判断；玉米库存下降但消费下修令库消比略升，不能统一上调瓶颈分。保留十一月历史、棕榈油十月字段和全部未重算评分，不推进积压日期。",
+          "sources": [
+            {
+              "title": "WASDE-678第8/23/28页全球原表及脚注，另读第1—3页摘要；表页图像核验",
+              "url": "https://www.usda.gov/oce/commodity/wasde/wasde1226.pdf",
+              "date": "2026-12-10"
+            }
+          ]
         }
       ]
     },
@@ -4735,7 +4897,7 @@
       ],
       "cadence": "weekly",
       "baseline_as_of": "2026-10-15已审计快照",
-      "last_checked": "2026-12-08",
+      "last_checked": "2026-12-12",
       "last_research_update": null,
       "next_due": "2026-10-19",
       "review_state": "pipeline",
@@ -4827,6 +4989,10 @@
         {
           "date": "2026-12-08",
           "result": "原产物HTTP与主分支一致，但生成/最后观察仍10月14日；同口径回溯40702/463417，8.783%，待回溯422715。没有新的实际部署数据，不能据可达性或目录量宣称恢复研究；保持原研究日及超期。"
+        },
+        {
+          "date": "2026-12-12",
+          "result": "HTTP与主分支一致，但生成与最后观察仍10月14日；同口径回溯40702/463417，8.783%，待回溯422715。无新的部署时间序列，目录可达不代表部署研究恢复，原研究日和超期不变。"
         }
       ]
     }

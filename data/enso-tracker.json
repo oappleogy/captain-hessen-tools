@@ -1,14 +1,14 @@
 {
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-12",
   "next_update": "2027-01-14",
-  "data_window": "ONI: SON 26; N34_SST: 02DEC2026; SOI: 30-day to 2026-11-22; MEI_V2: ON 2026 双月",
+  "data_window": "ONI: SON 26; N34_SST: 02DEC2026; SOI: 30-day to 2026-12-06; MEI_V2: ON 2026 双月",
   "current_state": {
     "label": "El Niño Advisory",
     "alert": "El Niño Advisory",
     "phase": "el_nino",
     "intensity": "以官方强度定义为准，不从海温单值外推",
-    "alert_note": "新一期官方摘要；概率与观测量须分口径阅读。",
-    "summary": "CPC 2026-12-10 官方原文摘要（未由模型扩写）：A strong-to-very strong El Niño is likely through January-March 2027 (remaining greater than an 81% chance), before weakening through the Northern Hemisphere spring."
+    "alert_note": "12月10日正式讨论已核；强度概率不是厄尔尼诺/中性/拉尼娜三分类概率。",
+    "summary": "CPC判断强至极强厄尔尼诺持续到2027年1—3月的概率高于81%，随后预计在北半球春季减弱。属于强度预测，不是最终实测峰值或作物损失；下期正式讨论计划2027年1月14日。"
   },
   "indicators": [
     {
@@ -75,30 +75,32 @@
       "code": "SOI",
       "name": "Southern Oscillation Index",
       "name_zh": "南方涛动指数",
-      "value": -7.8,
+      "value": -8.9,
       "unit": "",
-      "window": "30-day to 2026-11-22",
+      "window": "30-day to 2026-12-06",
       "trend": [
         -16.6,
         -14.4,
-        -7.8
+        -7.8,
+        -8.9
       ],
       "thresholds": {
         "el_nino": -7,
         "la_nina": 7
       },
-      "note": "BoM 11月24日当期摘要：截至11月22日30天SOI升至-7.8，较11月8日-14.4负值减小，机构解释含季节性波动；大气指标仍支持厄尔尼诺，不能凭SOI回升宣称结束或直接给作物评分加减分。11月28日读取顶部摘要；不混用后部旧年份。",
-      "source": "BoM Southern Hemisphere Monitoring · 2026-11-24发布",
+      "note": "BoM 12月8日当期摘要：截至12月6日30天SOI为−8.9，较11月22日−7.8更负；仍按30天窗解读，不能当作12月12日实测或直接给作物评分。12月12日读取顶部摘要；未用后部旧年份覆盖本期。",
+      "source": "BoM Southern Hemisphere Monitoring · 2026-12-08发布",
       "stale": false,
       "trend_labels": [
         "30-day to 2026-10-25",
         "30-day to 2026-11-08",
-        "30-day to 2026-11-22"
+        "30-day to 2026-11-22",
+        "30-day to 2026-12-06"
       ],
       "source_url": "https://www.bom.gov.au/climate/enso/",
-      "announced_on": "2026-11-24",
-      "observation_end": "2026-11-22",
-      "checked_on": "2026-11-28"
+      "announced_on": "2026-12-08",
+      "observation_end": "2026-12-06",
+      "checked_on": "2026-12-12"
     },
     {
       "code": "MEI_V2",
@@ -207,15 +209,15 @@
   ],
   "watch_windows": [
     {
-      "date": "2026-11-10",
+      "date": "2026-12-10",
       "tag": "供需",
-      "label": "USDA十一月WASDE已发布（美东11月10日）；11月12日核验全球四品种年度预测并回填农产品原表，棕榈油仍保留十月待核。",
-      "source_url": "https://esmis.nal.usda.gov/sites/default/release-files/796142/wasde1126.pdf"
+      "label": "十二月WASDE已于12月10日发布，12月12日原表核验：小麦、大豆库存预测上修，玉米、碾米下修；棕榈油仍保留十月原期，不能将气候概率直接转成价格评分。",
+      "source_url": "https://www.usda.gov/oce/commodity/wasde/wasde1226.pdf"
     },
     {
-      "date": "2026-12-10",
+      "date": "2027-01-14",
       "tag": "气候",
-      "label": "11月12日CPC正式诊断已核；下一期计划12月10日发布，不提前标成已发布。",
+      "label": "12月10日CPC正式诊断已核；下一期计划2027年1月14日，不提前标成已发布。",
       "source_url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml"
     },
     {
@@ -281,9 +283,10 @@
     "11月诊断正文Niño3.4为+2.5°C，周度原表截至11月4日为+3.3°C；观察期及指标差异尚未释清，分别保留，不擅自认定换算关系。",
     "SOI、MEI各按原观察窗解读，不当作今日实时值；旧模型未重算。",
     "原三分类概率未核验发布期；不拿79%或60%的强度预测填成三分类值。",
-    "11月28日：BoM 11月24日公告的相对Niño3.4为+2.67°C（截至11月22日），与NOAA周度绝对海温异常不是同一指标，不替换原N34_SST。NOAA原序列仍18NOV2026、CPC诊断仍11月12日；SOI新值不代表其他窗口同步变新。"
+    "11月28日：BoM 11月24日公告的相对Niño3.4为+2.67°C（截至11月22日），与NOAA周度绝对海温异常不是同一指标，不替换原N34_SST。NOAA原序列仍18NOV2026、CPC诊断仍11月12日；SOI新值不代表其他窗口同步变新。",
+    "12月12日：正式讨论已推进到12月10日，但CPC正文所列十一月Niño3.4为+2.3°C，与周表02DEC2026的+3.5°C差异未释清；BoM相对Niño3.4截至12月6日为+2.75°C，定义也不同，不能互换。ONI仍SON2026、MEI仍ON2026，三份原序列重取一致；ND的-999为缺测，不填零。"
   ],
-  "observation_summary": "ONI: 2.73（SON 26）；N34_SST: 3.5（02DEC2026）；SOI: -7.8（30-day to 2026-11-22）；MEI_V2: 2.63（ON 2026 双月）",
-  "narrative_origin": "official_excerpt",
-  "discussion_checked_on": "2026-11-13"
+  "observation_summary": "ONI: 2.73（SON 26）；N34_SST: 3.5（02DEC2026）；SOI: -8.9（30-day to 2026-12-06）；MEI_V2: 2.63（ON 2026 双月）",
+  "narrative_origin": "official_sources_human_checked",
+  "discussion_checked_on": "2026-12-12"
 }

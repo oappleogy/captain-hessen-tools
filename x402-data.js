@@ -1,5 +1,5 @@
 window.X402_DATA = {
-  "generated_utc": "2026-12-13T01:20:06.845838Z",
+  "generated_utc": "2026-12-14T01:20:06.442471Z",
   "source": "x402.org / AgentEconomy Dune aggregation / BaseAlpha Research",
   "market_30d": {
     "transactions": 75410000,
@@ -11,9 +11,9 @@ window.X402_DATA = {
     "window": "rolling_30_days"
   },
   "cumulative": {
-    "transactions": 213758541,
-    "volume_usd": 44409054.0,
-    "as_of": "2026-12-12T12:56:31.387117Z",
+    "transactions": 213962861,
+    "volume_usd": 44418510.0,
+    "as_of": "2026-12-13T10:43:46.858623Z",
     "facilitators_tracked": 18,
     "source": "agenteconomy.to / Dune queries"
   },
@@ -132,10 +132,10 @@ window.X402_DATA = {
     },
     {
       "date": "2026-12-01",
-      "transactions": 213758541,
-      "volume_usd": 44409054.0,
-      "period_transactions": 4372522,
-      "period_volume_usd": 501127.0,
+      "transactions": 213962861,
+      "volume_usd": 44418510.0,
+      "period_transactions": 4576842,
+      "period_volume_usd": 510583.0,
       "kind": "monthly_backfill"
     }
   ],
@@ -847,13 +847,15 @@ window.X402_DATA = {
       "transactions": 213758541,
       "volume_usd": 44409054.0,
       "kind": "daily_snapshot"
+    },
+    {
+      "date": "2026-12-14",
+      "transactions": 213962861,
+      "volume_usd": 44418510.0,
+      "kind": "daily_snapshot"
     }
   ],
   "daily_activity": [
-    {
-      "day": "2026-10-13",
-      "txs": 85584
-    },
     {
       "day": "2026-10-14",
       "txs": 60534
@@ -1064,31 +1066,35 @@ window.X402_DATA = {
     },
     {
       "day": "2026-12-05",
-      "txs": 518610
+      "txs": 528337
     },
     {
       "day": "2026-12-06",
-      "txs": 445980
+      "txs": 457282
     },
     {
       "day": "2026-12-07",
-      "txs": 330696
+      "txs": 333718
     },
     {
       "day": "2026-12-08",
-      "txs": 157245
+      "txs": 158221
     },
     {
       "day": "2026-12-09",
-      "txs": 236226
+      "txs": 238102
     },
     {
       "day": "2026-12-10",
-      "txs": 178127
+      "txs": 180162
     },
     {
       "day": "2026-12-11",
-      "txs": 268990
+      "txs": 269948
+    },
+    {
+      "day": "2026-12-12",
+      "txs": 295860
     }
   ],
   "market_24h": {
@@ -1096,10 +1102,10 @@ window.X402_DATA = {
     "volume_usd": 46025.86
   },
   "scan_30d": {
-    "transactions": 8954875,
-    "volume_usd": 2144204.81,
-    "buyers": 41384,
-    "sellers": 13191
+    "transactions": 8936870,
+    "volume_usd": 2091225.84,
+    "buyers": 41336,
+    "sellers": 12970
   },
   "leader": {
     "name": "BlockRun",

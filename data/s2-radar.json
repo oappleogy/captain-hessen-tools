@@ -1,14 +1,14 @@
 {
-  "timestamp": "2026-12-14T07:31:35",
-  "data_as_of": "2026-12-11",
-  "data_lag_days": 3,
+  "timestamp": "2026-12-14T21:05:29",
+  "data_as_of": "2026-12-14",
+  "data_lag_days": 0,
   "system_state": {
-    "state": "STRESSED_MILD",
-    "label": "轻度承压",
-    "color": "#eab308",
-    "level": 2,
+    "state": "STABLE",
+    "label": "系统稳定",
+    "color": "#22c55e",
+    "level": 1,
     "score": 0.167,
-    "action": "系统轻度承压。建议仓位≤50%（趋势→），增加对冲，缩短持仓周期。"
+    "action": "系统健康。建议仓位≤45%（趋势→），增加对冲，缩短持仓周期。"
   },
   "regime_label": "STABLE",
   "red_count": 0,
@@ -33,7 +33,7 @@
     },
     "I": {
       "name": "I｜制度",
-      "score": 0.25,
+      "score": 0.23,
       "state": "►",
       "light": "yellow",
       "note": "政策不确定性上升，规则可预测性下降",
@@ -43,43 +43,43 @@
     },
     "F": {
       "name": "F｜反馈",
-      "score": -0.2,
+      "score": -0.25,
       "state": "►",
       "light": "yellow",
       "note": "情绪混合，反馈方向尚未确认",
-      "confidence": "★★★",
+      "confidence": "★★",
       "name_cn": "情绪反馈",
-      "status": "neutral"
+      "status": "stressed"
     },
     "C": {
       "name": "C｜协调",
-      "score": 0.15,
+      "score": 0.3,
       "state": "►",
       "light": "yellow",
       "note": "部分信号出现分化，协调性下降",
-      "confidence": "★★★",
+      "confidence": "⚠",
       "name_cn": "市场协调",
       "status": "healthy"
     },
     "N": {
       "name": "N｜叙事",
-      "score": 0.01,
+      "score": 0.23,
       "state": "►",
       "light": "yellow",
       "note": "叙事出现分化或转向迹象",
       "confidence": "★★",
       "name_cn": "叙事共识",
-      "status": "neutral"
+      "status": "healthy"
     },
     "T": {
       "name": "T｜技术失配",
-      "score": 0.19,
+      "score": -0.19,
       "state": "►",
       "light": "yellow",
       "note": "技术-制度出现摩擦，部分行业承压",
-      "confidence": "★★",
+      "confidence": "★",
       "name_cn": "技术动能",
-      "status": "healthy"
+      "status": "neutral"
     }
   },
   "attractor": {
@@ -100,14 +100,14 @@
         "name": "稳态吸引子",
         "emoji": "🔵",
         "color": "#3b82f6",
-        "pct": 45.5
+        "pct": 40.0
       },
       {
         "key": "STAGNANT",
         "name": "停滞吸引子",
         "emoji": "🟡",
         "color": "#f59e0b",
-        "pct": 54.5
+        "pct": 60.0
       },
       {
         "key": "TECH_DOM",
@@ -129,11 +129,10 @@
     "early_warning": "无"
   },
   "extremes": {
-    "count": 3,
+    "count": 2,
     "categories": [
       "政策不确定性(EPU)=642 (历史96%分位)",
-      "VIX恐慌指数=23.2 (历史90%分位)",
-      "Nasdaq波动率(VXN)=31.0 (历史96%分位)"
+      "VIX恐慌指数=23.6 (历史91%分位)"
     ]
   },
   "opportunities": [],
@@ -149,10 +148,10 @@
     "china": "外部压力减轻，国内市场可以回归自身逻辑。关注政策方向和行业催化剂。"
   },
   "key_metrics": {
-    "extreme_count": 3,
+    "extreme_count": 2,
     "vix": {
-      "value": 23.2,
-      "percentile": 90,
+      "value": 23.6,
+      "percentile": 91,
       "desc": "市场恐惧情绪极端，过去三年罕见"
     },
     "credit_spread": {

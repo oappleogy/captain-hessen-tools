@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-07",
+  "scan_date": "2026-12-14",
   "market": "US",
   "market_label": "美股",
   "market_note": "当前模型仅覆盖美国市场（Fed利率/VIX/DXY/美债利差/美股ETF）",
@@ -12,13 +12,13 @@
     {
       "type": "supply_chain_scissors",
       "sector": "银行/金融↔地产/REITs",
-      "signal": "美股地产/REITs景气=52 vs 银行/金融景气=28（差=23） — 信贷供给→地产需求",
+      "signal": "美股地产/REITs景气=47 vs 银行/金融景气=27（差=20） — 信贷供给→地产需求",
       "direction": "看多美股银行/金融（地产/REITs需求尚未传导）",
       "confidence": {
-        "gear_model": 0.58,
+        "gear_model": 0.5,
         "consensus": "1/3模型（仅齿轮）"
       },
-      "gap_points": 23.2,
+      "gap_points": 20.0,
       "caveats": [
         "剪刀差需持续≥2周才有意义（当前为单次快照）",
         "传导逻辑'信贷供给→地产需求'为经验假设",
@@ -29,10 +29,10 @@
     {
       "type": "cross_model_consensus",
       "sector": "银行/金融",
-      "signal": "齿轮景气=28 + 体制=easing(conf=0.80)",
+      "signal": "齿轮景气=27 + 体制=easing(conf=0.80)",
       "direction": "看空美股银行/金融",
       "confidence": {
-        "gear_model": -0.43,
+        "gear_model": -0.46,
         "regime_hmm": 0.8,
         "consensus": "2/3模型一致"
       },

@@ -1,18 +1,18 @@
 {
-  "fetched_at": "2026-12-13T00:15:17Z",
-  "cleaned_at": "2026-12-13T00:15:17Z",
+  "fetched_at": "2026-12-14T00:15:31Z",
+  "cleaned_at": "2026-12-14T00:15:31Z",
   "sliders": {
     "us_rate": {
       "value": 4.14,
       "name": "Fed利率",
       "date": "2026-12-10",
-      "freshness": "fresh",
+      "freshness": "stale",
       "source": "FRED/DFF"
     },
     "us_dxy": {
-      "value": 105.51,
+      "value": 105.508,
       "name": "美元指数DXY",
-      "date": "2026-12-11",
+      "date": "2026-12-13",
       "freshness": "fresh",
       "source": "Yahoo/DX-Y.NYB"
     },
@@ -24,9 +24,9 @@
       "source": "Yahoo/^VIX"
     },
     "cn_yuan": {
-      "value": 6.6723,
+      "value": 6.6803,
       "name": "USD/CNY汇率",
-      "date": "2026-12-12",
+      "date": "2026-12-14",
       "freshness": "fresh",
       "source": "Yahoo/CNY=X"
     },
@@ -38,16 +38,16 @@
       "source": "Yahoo/TTF=F"
     },
     "jp_yen": {
-      "value": 161.56,
+      "value": 161.444,
       "name": "USD/JPY汇率",
-      "date": "2026-12-11",
+      "date": "2026-12-14",
       "freshness": "fresh",
       "source": "Yahoo/JPY=X"
     },
     "geo_oil": {
-      "value": 77.2,
+      "value": 77.39,
       "name": "WTI油价",
-      "date": "2026-12-11",
+      "date": "2026-12-13",
       "freshness": "fresh",
       "source": "Yahoo/CL=F"
     }

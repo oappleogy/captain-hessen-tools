@@ -1,7 +1,7 @@
 {
-  "week_label": "2026-W50",
-  "generated_at": "2026-12-13 08:15",
-  "data_time": "2026-12-13T00:15:17Z",
+  "week_label": "2026-W51",
+  "generated_at": "2026-12-14 08:15",
+  "data_time": "2026-12-14T00:15:31Z",
   "regime": {
     "name": "宽松放水",
     "emoji": "🔵",
@@ -25,7 +25,7 @@
       "unit": "%",
       "value": 4.14,
       "date": "2026-12-10",
-      "freshness": "fresh"
+      "freshness": "stale"
     },
     {
       "key": "credit_spread",
@@ -33,14 +33,14 @@
       "unit": "%",
       "value": 3.76,
       "date": "2026-12-10",
-      "freshness": "fresh"
+      "freshness": "stale"
     },
     {
       "key": "dxy",
       "name": "DXY",
       "unit": "",
-      "value": 105.51,
-      "date": "2026-12-11",
+      "value": 105.508,
+      "date": "2026-12-13",
       "freshness": "fresh"
     },
     {
@@ -55,24 +55,24 @@
       "key": "oil",
       "name": "WTI油价",
       "unit": "$/b",
-      "value": 77.2,
-      "date": "2026-12-11",
+      "value": 77.39,
+      "date": "2026-12-13",
       "freshness": "fresh"
     },
     {
       "key": "usd_cny",
       "name": "USD/CNY",
       "unit": "",
-      "value": 6.6723,
-      "date": "2026-12-12",
+      "value": 6.6803,
+      "date": "2026-12-14",
       "freshness": "fresh"
     },
     {
       "key": "usd_jpy",
       "name": "USD/JPY",
       "unit": "",
-      "value": 161.56,
-      "date": "2026-12-11",
+      "value": 161.444,
+      "date": "2026-12-14",
       "freshness": "fresh"
     },
     {
@@ -95,22 +95,12 @@
   "sectors": [
     {
       "name": "能源",
-      "prosperity": 59.0,
+      "prosperity": 57.2,
       "signal": "中性"
     },
     {
       "name": "出口制造",
-      "prosperity": 54.5,
-      "signal": "中性"
-    },
-    {
-      "name": "地产/REITs",
-      "prosperity": 53.1,
-      "signal": "中性"
-    },
-    {
-      "name": "黄金/大宗",
-      "prosperity": 52.1,
+      "prosperity": 56.7,
       "signal": "中性"
     },
     {
@@ -119,49 +109,59 @@
       "signal": "中性"
     },
     {
-      "name": "科技/AI",
-      "prosperity": 42.4,
+      "name": "黄金/大宗",
+      "prosperity": 50.2,
+      "signal": "中性"
+    },
+    {
+      "name": "地产/REITs",
+      "prosperity": 47.0,
       "signal": "中性"
     },
     {
       "name": "消费/零售",
-      "prosperity": 41.8,
+      "prosperity": 41.2,
+      "signal": "中性"
+    },
+    {
+      "name": "科技/AI",
+      "prosperity": 41.0,
       "signal": "中性"
     },
     {
       "name": "银行/金融",
-      "prosperity": 25.1,
+      "prosperity": 27.0,
       "signal": "看淡"
     }
   ],
   "macro": [
     {
       "name": "利率",
-      "value": 52.2,
+      "value": 49.6,
       "label": "中性",
       "delta": null
     },
     {
       "name": "美元",
-      "value": 50.9,
+      "value": 54.6,
       "label": "中性",
       "delta": null
     },
     {
       "name": "风险",
-      "value": 46.1,
+      "value": 46.0,
       "label": "中性",
       "delta": null
     },
     {
       "name": "能源",
-      "value": 57.2,
+      "value": 55.8,
       "label": "中性",
       "delta": null
     },
     {
       "name": "供应链",
-      "value": 57.0,
+      "value": 56.1,
       "label": "中性",
       "delta": null
     }
@@ -169,22 +169,12 @@
   "industries": [
     {
       "name": "能源",
-      "value": 59.0,
+      "value": 57.2,
       "label": "中性"
     },
     {
       "name": "出口制造",
-      "value": 54.5,
-      "label": "中性"
-    },
-    {
-      "name": "地产/REITs",
-      "value": 53.1,
-      "label": "中性"
-    },
-    {
-      "name": "黄金/大宗",
-      "value": 52.1,
+      "value": 56.7,
       "label": "中性"
     },
     {
@@ -193,23 +183,33 @@
       "label": "中性"
     },
     {
-      "name": "科技/AI",
-      "value": 42.4,
+      "name": "黄金/大宗",
+      "value": 50.2,
+      "label": "中性"
+    },
+    {
+      "name": "地产/REITs",
+      "value": 47.0,
       "label": "中性"
     },
     {
       "name": "消费/零售",
-      "value": 41.8,
+      "value": 41.2,
+      "label": "中性"
+    },
+    {
+      "name": "科技/AI",
+      "value": 41.0,
       "label": "中性"
     },
     {
       "name": "银行/金融",
-      "value": 25.1,
+      "value": 27.0,
       "label": "承压"
     }
   ],
   "stress_index": {
-    "score": 53.8,
+    "score": 53.9,
     "level": "yellow",
     "label": "组合风险",
     "desc": "多变量同时偏离基准，注意组合风险敞口",
@@ -227,12 +227,12 @@
       {
         "variable": "oil",
         "name": "WTI油价",
-        "current": 77.2,
+        "current": 77.39,
         "base": 75,
-        "deviation_pct": 2.9,
+        "deviation_pct": 3.2,
         "weight": 0.2,
         "weight_pct": 20,
-        "contribution": 1.7
+        "contribution": 2.0
       },
       {
         "variable": "credit_spread",
@@ -247,12 +247,12 @@
       {
         "variable": "usdjpy",
         "name": "USD/JPY",
-        "current": 161.56,
+        "current": 161.44,
         "base": 145,
-        "deviation_pct": 11.4,
+        "deviation_pct": 11.3,
         "weight": 0.1,
         "weight_pct": 10,
-        "contribution": 13.0
+        "contribution": 12.8
       },
       {
         "variable": "dxy",
@@ -292,7 +292,7 @@
         "level": "显著偏离"
       }
     ],
-    "timestamp": "2026-12-13 08:15"
+    "timestamp": "2026-12-14 08:15"
   },
   "significant_deviations": [
     {
@@ -394,14 +394,14 @@
     {
       "regime": "滞胀",
       "met": false,
-      "total_gap": 33.67,
+      "total_gap": 33.48,
       "triggers": [
         {
           "name": "油价",
           "need": ">",
           "threshold": 100,
-          "current": 77.2,
-          "gap": 22.8
+          "current": 77.39,
+          "gap": 22.61
         },
         {
           "name": "Fed利率",
@@ -422,38 +422,38 @@
   ],
   "has_comparison": false,
   "s2_state": "STRESSED_MILD",
-  "s2_score": 0.0,
+  "s2_score": 0.16666666666666666,
   "macro_prosperity": {
-    "rate_n": 52.2,
-    "usd_n": 50.9,
-    "risk_n": 46.1,
-    "energy_n": 57.2,
-    "supply_n": 57.0
+    "rate_n": 49.6,
+    "usd_n": 54.6,
+    "risk_n": 46.0,
+    "energy_n": 55.8,
+    "supply_n": 56.1
   },
   "forward_rates": {
     "futures": {
       "curve": {
-        "2026-12": 4.0675,
+        "2026-12": 4.065,
         "2027-01": 4.165,
-        "2027-02": 4.34,
-        "2027-03": 4.415,
-        "2027-04": 4.505,
-        "2027-05": 4.585,
+        "2027-02": 4.345,
+        "2027-03": 4.42,
+        "2027-04": 4.515,
+        "2027-05": 4.59,
         "2027-06": 4.645,
-        "2027-07": 4.67,
-        "2027-08": 4.685,
-        "2027-09": 4.68,
-        "2027-10": 4.675,
-        "2027-11": 4.645,
-        "2027-12": 4.6,
-        "2028-01": 4.585,
+        "2027-07": 4.675,
+        "2027-08": 4.69,
+        "2027-09": 4.685,
+        "2027-10": 4.685,
+        "2027-11": 4.65,
+        "2027-12": 4.605,
+        "2028-01": 4.595,
         "2028-02": 4.515
       },
-      "current_rate": 4.0675,
-      "terminal_rate_12m": 4.6,
-      "rate_gap": -0.5325,
-      "cuts_priced_12m": -2.13,
-      "date": "2026-12-13"
+      "current_rate": 4.065,
+      "terminal_rate_12m": 4.605,
+      "rate_gap": -0.54,
+      "cuts_priced_12m": -2.16,
+      "date": "2026-12-14"
     },
     "polymarket": {
       "event_title": "Fed decision in December?",
@@ -465,7 +465,7 @@
       },
       "cut_probability": 100.0,
       "hold_probability": 0.0,
-      "date": "2026-12-13"
+      "date": "2026-12-14"
     }
   },
   "watermark": "黑森船长"

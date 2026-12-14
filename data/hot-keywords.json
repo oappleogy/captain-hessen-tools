@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-13 08:15",
-  "date": "2026-12-13",
+  "last_updated": "2026-12-14 08:16",
+  "date": "2026-12-14",
   "generation_model": "MiniMax-M2.5",
   "source_counts": {
     "wallstreetcn": 0,
@@ -10,40 +10,198 @@
   },
   "keywords": [
     {
-      "keyword": "中央经济工作会议解读",
-      "heat": 92,
-      "category": "macro",
-      "summary": "微博热搜聚焦会议政策解读，宏观政策预期成为市场关注重点。",
+      "keyword": "G20迈阿密峰会",
+      "heat": 94,
+      "category": "geo",
+      "summary": "二十国集团在迈阿密举行峰会，中外领导人外交互动密集。",
       "sources": [
+        "财联社",
+        "The Washington Post",
+        "POLITICO.eu",
         "微博热搜"
       ],
       "evidence": [
         {
+          "source": "财联社",
+          "time": "12-14 08:07",
+          "text": "【习近平会见德国总理默茨】当地时间12月13日晚，国家主席习近平在美国迈阿密出席二十国集团峰会期间会见德国总理默茨。"
+        },
+        {
+          "source": "财联社",
+          "time": "12-14 08:06",
+          "text": "【投资日历：周一资本市场大事提醒】\n①今日暂无新股申购。\n②二十国集团（G20）领导人第二十一次峰会‌将于12月14日至15日‌召开。\n③中证指数修订上证红利指数等2条指数编制方案。\n④中证指数修订中证沪港深500指数等51条指数编制方案，12月14日起实施。\n⑤深圳证券交易所和深圳证券信息有限公司决定于12月14日对深证成指、创业板指、深证100、创业板50等指数实施样本股定期调整。\n⑥2026"
+        },
+        {
+          "source": "Google News / The Washington Post",
+          "time": "12-14 06:30",
+          "text": "Putin will join G-20 on Zoom, Trump says - The Washington Post"
+        },
+        {
+          "source": "Google News / POLITICO.eu",
+          "time": "12-14 04:01",
+          "text": "Burnham says he will try to confront Putin over video call at G20 - POLITICO.eu"
+        },
+        {
           "source": "微博热搜",
           "time": "",
-          "text": "专家解读中央经济工作会议"
+          "text": "一起秒懂G20"
+        },
+        {
+          "source": "微博热搜",
+          "time": "",
+          "text": "G20迈阿密峰会"
         }
       ]
     },
     {
-      "keyword": "英伟达AI业务调整",
+      "keyword": "美以对伊局势",
       "heat": 90,
-      "category": "ai-tech",
-      "summary": "英伟达拟调整部分云客户供货模式，转向提供集成计算系统。",
+      "category": "geo",
+      "summary": "特朗普会见以色列高层并权衡对伊打击，地区冲突风险升温。",
       "sources": [
-        "The Motley Fool",
-        "Data Center Dynamics"
+        "Axios",
+        "Reuters"
       ],
       "evidence": [
         {
-          "source": "Google News / The Motley Fool",
-          "time": "12-12 23:21",
-          "text": "Is Nvidia Stock a Buy After Jensen Huang's Testimony to Congress? - The Motley Fool"
+          "source": "Google News / Axios",
+          "time": "12-14 02:39",
+          "text": "Trump to meet Israel's Eisenkot at Mar-a-Lago as he weighs Iran strikes - Axios"
         },
         {
-          "source": "Google News / Data Center Dynamics",
-          "time": "12-12 00:36",
-          "text": "Nvidia to stop selling GPUs to some \"regional cloud providers,\" will instead supply \"integrated computer systems\" - Data Center Dynamics"
+          "source": "Google News / Reuters",
+          "time": "12-14 00:56",
+          "text": "Israel's new foreign minister says relations with the Palestinians not a 'zero-sum game' - Reuters"
+        }
+      ],
+      "tool": {
+        "href": "america.html",
+        "label": "美国仪表盘"
+      }
+    },
+    {
+      "keyword": "宽基基金吸金",
+      "heat": 88,
+      "category": "finance",
+      "summary": "宽基ETF近期吸金近九千亿元，科技ETF资金呈结构性集中。",
+      "sources": [
+        "财联社"
+      ],
+      "evidence": [
+        {
+          "source": "财联社",
+          "time": "12-14 07:32",
+          "text": "【宽基指数ETF吸金近9000亿元 科技类ETF资金呈现结构性集中加仓】财联社12月14日电，近期，宽基指数ETF资金源源不断注入，宽基指数ETF自9月28日以来合计吸金近9000亿元。科技类ETF资金亦呈现结构性集中加仓，科创50ETF吸金最为突出，获得1268.84亿元净流入，成交同步放大。不过，科技板块内部分化显著，资金并非“全赛道扫货”，部分海外科技主题ETF及通信设备等细分方向遭遇净流出"
+        }
+      ]
+    },
+    {
+      "keyword": "日韩股市上涨",
+      "heat": 86,
+      "category": "finance",
+      "summary": "日经225涨2.1%，韩国KOSPI高开2%，亚太股市风险偏好回升。",
+      "sources": [
+        "财联社"
+      ],
+      "evidence": [
+        {
+          "source": "财联社",
+          "time": "12-14 08:10",
+          "text": "财联社12月14日电，日经225指数上涨2.1%，至58,752.82点。"
+        },
+        {
+          "source": "财联社",
+          "time": "12-14 08:01",
+          "text": "财联社12月14日电，韩国综合股价指数（KOSPI）开盘上涨2%，至5163.16点。"
+        },
+        {
+          "source": "财联社",
+          "time": "12-14 07:47",
+          "text": "财联社12月14日电，日经225指数期货早盘上涨1.61%。"
+        }
+      ]
+    },
+    {
+      "keyword": "人工智能新模型",
+      "heat": 85,
+      "category": "ai-tech",
+      "summary": "新模型提升长程任务自主执行与纠错能力，机器人端侧落地受关注。",
+      "sources": [
+        "财联社"
+      ],
+      "evidence": [
+        {
+          "source": "财联社",
+          "time": "12-14 08:11",
+          "text": "①OpenAI发布新的AstraAI模型GPT-6.3Astra，模型在长程任务自主执行和纠错能力上明显增强，将加速机器人端侧落地，这家公司已服务超100台本体数据采集；\n②不止DeepSeek！Kimi、Minimax等多家大模型厂商和昇腾合作，机构称昇腾进入百万级发货阶段标志着国产AI算力规模化交付取得重要进展，这家公司深度适配重要客户384超节点等昇腾芯片；\n③美股博通、美光带头领涨，资金重"
+        }
+      ]
+    },
+    {
+      "keyword": "微软数据中心调整",
+      "heat": 84,
+      "category": "ai-tech",
+      "summary": "微软因电网与监管障碍评估暂停韩国扩建，并转向日本等邻国。",
+      "sources": [
+        "财联社"
+      ],
+      "evidence": [
+        {
+          "source": "财联社",
+          "time": "12-14 07:30",
+          "text": "【微软据悉考虑暂停韩国釜山AI数据中心扩建 转向日本等邻国投资】财联社12月14日电，据报道，微软正内部评估暂停在韩国釜山扩建AI数据中心，并将投资转向日本或其他周边国家。由于当地电网容量不足，项目未能通过电网影响评估，面临监管障碍。微软原计划在釜山建设一座容量为125兆瓦的AI数据中心，目前项目已陷入停滞。微软在当地运营着两座数据中心，总容量约85兆瓦，原计划将釜山业务扩建为规模最高达400兆瓦"
+        }
+      ]
+    },
+    {
+      "keyword": "美股回调担忧",
+      "heat": 81,
+      "category": "finance",
+      "summary": "华尔街担忧反弹前仍需更深度下跌，股票市场风险偏好承压。",
+      "sources": [
+        "Bloomberg"
+      ],
+      "evidence": [
+        {
+          "source": "Google News / Bloomberg.com",
+          "time": "12-14 00:00",
+          "text": "Wall Street Fears Deeper ‘Washout’ Is Needed for Stocks Rebound - Bloomberg.com"
+        }
+      ],
+      "tool": {
+        "href": "s2-battle.html",
+        "label": "S2 战场"
+      }
+    },
+    {
+      "keyword": "日本十年期国债",
+      "heat": 78,
+      "category": "macro",
+      "summary": "日本十年期国债收益率升4.5个基点至2.575%，利率预期变化。",
+      "sources": [
+        "财联社"
+      ],
+      "evidence": [
+        {
+          "source": "财联社",
+          "time": "12-14 08:14",
+          "text": "财联社12月14日电，10年期日本国债收益率上升4.5个基点至2.575%。"
+        }
+      ]
+    },
+    {
+      "keyword": "国产算力交付",
+      "heat": 76,
+      "category": "ai-tech",
+      "summary": "Kimi、MiniMax等与昇腾合作，国产AI算力进入规模化交付阶段。",
+      "sources": [
+        "财联社"
+      ],
+      "evidence": [
+        {
+          "source": "财联社",
+          "time": "12-14 08:11",
+          "text": "①OpenAI发布新的AstraAI模型GPT-6.3Astra，模型在长程任务自主执行和纠错能力上明显增强，将加速机器人端侧落地，这家公司已服务超100台本体数据采集；\n②不止DeepSeek！Kimi、Minimax等多家大模型厂商和昇腾合作，机构称昇腾进入百万级发货阶段标志着国产AI算力规模化交付取得重要进展，这家公司深度适配重要客户384超节点等昇腾芯片；\n③美股博通、美光带头领涨，资金重"
         }
       ],
       "tool": {
@@ -52,330 +210,187 @@
       }
     },
     {
-      "keyword": "美联储加息与股市承压",
-      "heat": 87,
-      "category": "macro",
-      "summary": "报道将股市回撤与加息及负财富效应相联系，波动预期升温。",
-      "sources": [
-        "Google News / Fortune"
-      ],
-      "evidence": [
-        {
-          "source": "Google News / Fortune",
-          "time": "12-13 05:35",
-          "text": "Stock selloff is 'a feature, not a bug' of rate hikes as the Fed needs negative wealth effects - Fortune"
-        }
-      ],
-      "tool": {
-        "href": "america.html",
-        "label": "美国仪表盘"
-      }
-    },
-    {
-      "keyword": "美国短期拨款法案",
-      "heat": 85,
-      "category": "macro",
-      "summary": "特朗普签署短期拨款法案，避免联邦政府停摆并延长拨款安排。",
-      "sources": [
-        "财联社",
-        "Google News / PBS News"
-      ],
-      "evidence": [
-        {
-          "source": "财联社",
-          "time": "12-13 02:52",
-          "text": "【特朗普签署短期拨款法案 避免美国政府停摆】财联社12月13日电，当地时间12月12日，美国总统特朗普签署短期拨款法案，避免联邦政府停摆，并为大部分联邦政府机构提供资金至2027年3月19日。\n\n美国国会参议院11日晚在午夜拨款截止期限前数小时通过该法案。随着民主党在11月中期选举中赢得国会两院多数席位，新一轮政府拨款谈判将在民主党掌控国会后展开。\n\n根据该法案，美国退伍军人事务部、军事建设项目及"
-        },
-        {
-          "source": "Google News / PBS",
-          "time": "12-13 02:53",
-          "text": "Trump signs bill that keeps the government open and averts shutdown - PBS"
-        }
-      ],
-      "tool": {
-        "href": "america.html",
-        "label": "美国仪表盘"
-      }
-    },
-    {
-      "keyword": "加拿大印度关税谈判",
-      "heat": 82,
-      "category": "geo",
-      "summary": "加印完成贸易谈判，拟取消或降低覆盖逾95%贸易的关税。",
-      "sources": [
-        "Google News / AP News"
-      ],
-      "evidence": [
-        {
-          "source": "Google News / AP News",
-          "time": "12-13 06:04",
-          "text": "Canada and India conclude trade talks to cut or eliminate tariffs on over 95% of trade, Carney says - AP News"
-        }
-      ]
-    },
-    {
-      "keyword": "塞尔维亚军工厂爆炸",
-      "heat": 80,
-      "category": "industry",
-      "summary": "军工厂爆炸造成至少11死、超1700人受伤，并波及两家中资企业。",
-      "sources": [
-        "财联社",
-        "Google News / DW.com",
-        "微博热搜"
-      ],
-      "evidence": [
-        {
-          "source": "财联社",
-          "time": "12-13 01:23",
-          "text": "【我驻塞尔维亚大使馆：20余名受伤中方人员均无生命危险】财联社12月13日电，当地时间12月12日，中国驻塞尔维亚大使馆发布安全提醒。当天凌晨，贝尔格莱德郊区奥布雷诺瓦茨区一家军工厂发生爆炸，附近两家中资企业受到波及，20余名中方员工不同程度受伤，均无生命危险。塞消防、警察、医务人员赴现场救援，火势已得到控制，善后工作正平稳有序进行。塞内务部发布紧急安全警报，封锁附近道路交通，提醒居民采取相应防范"
-        },
-        {
-          "source": "财联社",
-          "time": "12-12 23:54",
-          "text": "【军工厂爆炸事故已致上千人死伤 塞尔维亚宣布全国哀悼三天】财联社12月12日电，当地时间12月12日，塞尔维亚看守政府总理马楚特在政府紧急会议后的记者会上表示，当天发生在贝尔格莱德郊区巴里奇的军工厂爆炸事故已造成11人死亡，截至当天15时，已有1772名伤员寻求医疗救助。塞尔维亚政府决定将12月13日至15日定为全国哀悼日。\n\n马楚特表示，此次爆炸事故造成严重财产损失，大量房屋受损，政府将采取措施"
-        },
-        {
-          "source": "财联社",
-          "time": "12-12 22:41",
-          "text": "【塞军工厂爆炸波及邻近中企 20余名中方员工受伤】财联社12月12日电，中国驻塞尔维亚大使馆12日证实，受当天凌晨在首都贝尔格莱德郊区发生的军工厂爆炸事故波及，邻近的两家中资企业的20余名中方员工受伤，无人死亡。"
-        },
-        {
-          "source": "Google News / DW.com",
-          "time": "12-13 02:46",
-          "text": "Serbia declares three days of mourning after explosives factory blast kills 11 and injures over 1,770 - DW.com"
-        },
-        {
-          "source": "微博热搜",
-          "time": "",
-          "text": "塞尔维亚爆炸已超1000人受伤"
-        }
-      ]
-    },
-    {
-      "keyword": "胡塞武装袭击沙特",
-      "heat": 78,
-      "category": "geo",
-      "summary": "胡塞武装宣称打击沙特能源与港口设施，沙特称拦截部分导弹无人机。",
-      "sources": [
-        "财联社"
-      ],
-      "evidence": [
-        {
-          "source": "财联社",
-          "time": "12-13 06:12",
-          "text": "【也门胡塞武装称对沙特实施五次军事行动】财联社12月13日电，当地时间12日，也门胡塞武装发表声明称，对沙特阿拉伯多处目标发动了打击。\n\n同一天，沙特主导的多国联军发言人发表声明称，沙特防空系统当天拦截并摧毁了胡塞武装发射的导弹和无人机。\n\n也门胡塞武装发表的声明称，胡塞武装实施了五次军事行动，分别打击了沙特能源设施、港口以及部队驻地等，所有军事行动均实现预定目标。沙特方面暂无回应。胡塞武装当天还"
-        }
-      ]
-    },
-    {
-      "keyword": "伊朗击落美军无人机",
-      "heat": 76,
-      "category": "geo",
-      "summary": "伊朗革命卫队称击落侵入领空的美军MQ-9，地区军事风险升温。",
-      "sources": [
-        "财联社"
-      ],
-      "evidence": [
-        {
-          "source": "财联社",
-          "time": "12-13 01:16",
-          "text": "【伊朗称一架美军MQ-9无人机在布什尔以南被击落】财联社12月13日电，当地时间12日，伊朗伊斯兰革命卫队宣布，一架美军MQ-9无人机被识别、拦截并击落。事件发生时，该无人机侵入了伊朗位于布什尔以南的领空。\n\n伊朗伊斯兰革命卫队警告称，伊朗领空是该国武装力量的“红线”，任何敌方飞行器对该领空的侵犯或违规进入，都将遭到坚决的防空反击。（央视新闻）"
-        }
-      ]
-    },
-    {
-      "keyword": "俄乌打击能源设施",
+      "keyword": "港股结算延时",
       "heat": 74,
-      "category": "geo",
-      "summary": "俄方称袭击乌克兰交通、能源及军工设施，冲突外溢风险延续。",
+      "category": "finance",
+      "summary": "香港研究将港元、美元和欧元即时支付结算窗口延长半小时。",
       "sources": [
-        "财联社",
-        "Google News / Politico"
+        "财联社"
       ],
       "evidence": [
         {
           "source": "财联社",
-          "time": "12-12 22:41",
-          "text": "【俄军称打击乌军多处交通和能源设施】财联社12月12日电，俄罗斯国防部12日通报称，俄武装力量过去一夜使用无人机打击乌克兰军队使用的交通、能源设施和海上船只，命中多处目标。此外，过去一夜，俄防空部队还在多地拦截并摧毁了892架乌克兰固定翼无人机。通报说，俄武装力量在苏梅州打击了两座为乌军工企业和能源基础设施供应天然气的配气站，在哈尔科夫州和赫尔松州打击了三座为乌军工企业供电的变电站并在扎波罗热市打"
-        },
-        {
-          "source": "Google News / Politico",
-          "time": "12-12 20:00",
-          "text": "Putin or not, Ukraine overshadows G20 - Politico"
+          "time": "12-14 07:54",
+          "text": "【香港考虑延长即时支付结算系统的运作时间】财联社12月14日电，据报道，香港金融管理局在与银行界商讨延长提供银行同业支付结算以及连接股票、债券结算系统交收的即时支付结算系统的运作时间。香港金融管理局近几个月来与银行业举行会议，研究将港元、 美元和欧元的即时支付结算系统(RTGS)的操作窗口延长半小时。潜在调整将使每日总运作时间从10小时增加到10.5小时，每日关闭时间从下午6:30调整到7:00。"
         }
       ]
     },
     {
-      "keyword": "百事CEO继任安排",
-      "heat": 71,
-      "category": "industry",
-      "summary": "百事董事会考虑更换CEO，消费龙头管理层继任与战略调整受关注。",
+      "keyword": "加拿大印度贸易",
+      "heat": 72,
+      "category": "macro",
+      "summary": "加拿大与印度达成贸易协议，并涉及农品关税让步与投资承诺。",
       "sources": [
-        "Google News / WSJ"
+        "Reuters"
+      ],
+      "evidence": [
+        {
+          "source": "Google News / Reuters",
+          "time": "12-14 05:15",
+          "text": "Canada, India clinch trade deal with farm tariff concessions, investment pledges - Reuters"
+        }
+      ]
+    },
+    {
+      "keyword": "公募海外夜盘",
+      "heat": 70,
+      "category": "finance",
+      "summary": "美股延长交易未改变公募QDII规则，常规调仓仍锚定传统时段。",
+      "sources": [
+        "财联社"
+      ],
+      "evidence": [
+        {
+          "source": "财联社",
+          "time": "12-14 07:27",
+          "text": "【公募QDII谨慎对待美股夜盘：行情仅可作为参考 不能视作定价依据】财联社12月14日电，美股23小时交易落地一周，超长时段并未改写国内公募QDII的交易与值守节奏。记者采访多家公募QDII基金经理了解到，各机构整体延续原有夜间值守下单策略，常规及大额调仓仍锚定流动性充足的美股传统核心交易时段，基金净值核算、申赎确认等合同规则均未调整。新增交易窗口与A股交易时段重合，打破了过去美股行情集中于国内夜"
+        }
+      ],
+      "tool": {
+        "href": "s2-battle.html",
+        "label": "S2 战场"
+      }
+    },
+    {
+      "keyword": "指数样本调整",
+      "heat": 68,
+      "category": "finance",
+      "summary": "上证红利等指数修订编制方案，多项沪深港及深市指数调整样本。",
+      "sources": [
+        "财联社"
+      ],
+      "evidence": [
+        {
+          "source": "财联社",
+          "time": "12-14 08:06",
+          "text": "【投资日历：周一资本市场大事提醒】\n①今日暂无新股申购。\n②二十国集团（G20）领导人第二十一次峰会‌将于12月14日至15日‌召开。\n③中证指数修订上证红利指数等2条指数编制方案。\n④中证指数修订中证沪港深500指数等51条指数编制方案，12月14日起实施。\n⑤深圳证券交易所和深圳证券信息有限公司决定于12月14日对深证成指、创业板指、深证100、创业板50等指数实施样本股定期调整。\n⑥2026"
+        }
+      ]
+    },
+    {
+      "keyword": "纽约白银上涨",
+      "heat": 66,
+      "category": "industry",
+      "summary": "纽约期银日内上涨1%，贵金属价格波动重新受到投资者关注。",
+      "sources": [
+        "财联社"
+      ],
+      "evidence": [
+        {
+          "source": "财联社",
+          "time": "12-14 08:08",
+          "text": "财联社12月14日电，纽约期银日内涨1%，现报44.12美元/盎司。"
+        }
+      ]
+    },
+    {
+      "keyword": "存储芯片景气",
+      "heat": 64,
+      "category": "ai-tech",
+      "summary": "博通、美光领涨，SSD出货增长且新品推进，存储产业景气升温。",
+      "sources": [
+        "财联社"
+      ],
+      "evidence": [
+        {
+          "source": "财联社",
+          "time": "12-14 08:11",
+          "text": "①OpenAI发布新的AstraAI模型GPT-6.3Astra，模型在长程任务自主执行和纠错能力上明显增强，将加速机器人端侧落地，这家公司已服务超100台本体数据采集；\n②不止DeepSeek！Kimi、Minimax等多家大模型厂商和昇腾合作，机构称昇腾进入百万级发货阶段标志着国产AI算力规模化交付取得重要进展，这家公司深度适配重要客户384超节点等昇腾芯片；\n③美股博通、美光带头领涨，资金重"
+        },
+        {
+          "source": "财联社",
+          "time": "12-14 07:40",
+          "text": "①存储芯片+PCIe，SSD覆盖超低延迟、超高性能、超大容量等多条产品线，国内外出货量大幅增长、份额提升，这家公司超大容量新品已送测、新一代主控按计划推进；\n②消费+美妆电商，这家公司为多家国际美妆集团运营天猫、抖音等平台旗舰店，自有品牌已铺开线上与海外渠道，投入产出比连续改善。"
+        }
+      ]
+    },
+    {
+      "keyword": "阿斯利康并购",
+      "heat": 62,
+      "category": "industry",
+      "summary": "阿斯利康接近收购Rhythm，交易金额可能超过105亿美元。",
+      "sources": [
+        "WSJ"
       ],
       "evidence": [
         {
           "source": "Google News / WSJ",
-          "time": "12-13 03:55",
-          "text": "Exclusive | PepsiCo’s Board Considers Replacements for CEO Ramon Laguarta - WSJ"
+          "time": "12-14 04:29",
+          "text": "AstraZeneca Nears Rhythm Deal That Could Top $10.5 Billion - WSJ"
         }
       ]
     },
     {
-      "keyword": "西部陆海新通道外贸",
-      "heat": 70,
-      "category": "macro",
-      "summary": "前11个月沿线进出口9675.3亿元，同比增长11.5%并创同期新高。",
-      "sources": [
-        "财联社"
-      ],
-      "evidence": [
-        {
-          "source": "财联社",
-          "time": "12-13 07:55",
-          "text": "【今年前11个月 经西部陆海新通道进出口超9600亿元】财联社12月13日电，今年前11个月，西部陆海新通道沿线“13+2”省区市经通道进出口9675.3亿元，同比增长11.5%，创历史同期新高。其中，机电产品、大宗商品、高新技术产品成为带动我国西部地区外贸高质量发展的主要力量；全国依托新通道开展进出口的企业数量已达5.6万家"
-        }
-      ]
-    },
-    {
-      "keyword": "新疆页岩油规模产出",
-      "heat": 69,
-      "category": "industry",
-      "summary": "新疆国家级示范区累计产油突破700万吨，进入稳定规模产出阶段。",
-      "sources": [
-        "财联社"
-      ],
-      "evidence": [
-        {
-          "source": "财联社",
-          "time": "12-13 07:14",
-          "text": "【我国首个国家级陆相页岩油示范区累计产油突破700万吨】财联社12月13日电，据中国石油，我国首个国家级陆相页岩油示范区——新疆吉木萨尔页岩油累计产油突破700万吨，标志着我国陆相页岩油开发迈入稳定规模产出新阶段，为保障国家能源安全再添重要底气。"
-        }
-      ]
-    },
-    {
-      "keyword": "加沙袭击造成伤亡",
-      "heat": 68,
-      "category": "geo",
-      "summary": "加沙遭以色列袭击造成至少9人死亡，地缘与人道风险延续。",
-      "sources": [
-        "Google News / Al Jazeera"
-      ],
-      "evidence": [
-        {
-          "source": "Google News / Al Jazeera",
-          "time": "12-13 03:33",
-          "text": "Pregnant woman and husband among nine killed in Israeli attacks on Gaza - Al Jazeera"
-        }
-      ]
-    },
-    {
-      "keyword": "以色列新政府上台",
-      "heat": 66,
-      "category": "geo",
-      "summary": "新政府宣誓就任，以色列政治格局变化及后续政策走向受关注。",
-      "sources": [
-        "Google News / CNN"
-      ],
-      "evidence": [
-        {
-          "source": "Google News / CNN",
-          "time": "12-13 06:17",
-          "text": "In Israel’s Hostages Square, a place of mourning becomes a site of celebration after new government sworn in - CNN"
-        }
-      ]
-    },
-    {
-      "keyword": "英国原子能机构网络事件",
-      "heat": 65,
-      "category": "ai-tech",
-      "summary": "英国原子能管理局遭网络安全事件，部分微软服务暂停但设施安全。",
-      "sources": [
-        "财联社"
-      ],
-      "evidence": [
-        {
-          "source": "财联社",
-          "time": "12-12 22:20",
-          "text": "【英国原子能管理局遭遇网络安全事件】财联社12月12日电，总台记者当地时间12日获悉，英国原子能管理局近日发生一起网络安全事件，导致部分信息技术服务中断。英国原子能管理局发表声明称，作为预防性措施，该机构已暂停部分微软系统服务。目前，所有运营设施及相关业务均处于安全状态。该机构正与英国国家网络安全中心及相关合作伙伴密切协作，处理这一事件并全面评估其影响。据了解，该起网络安全事件发生在12月9日。目"
-        }
-      ],
-      "tool": {
-        "href": "mythos-tracker.html",
-        "label": "Mythos 追踪"
-      }
-    },
-    {
-      "keyword": "粤澳深化十五五合作",
-      "heat": 63,
-      "category": "macro",
-      "summary": "粤澳双方规划十五五重点合作，大湾区协同发展议题持续推进。",
-      "sources": [
-        "财联社"
-      ],
-      "evidence": [
-        {
-          "source": "财联社",
-          "time": "12-12 22:59",
-          "text": "【粤澳召开合作联席会议共商“十五五”时期重点领域合作】财联社12月12日电，2026年粤澳合作联席会议12日在横琴粤澳深度合作区召开，会议以“携手推进‘十五五’时期规划实施，强化粤澳重点领域合作”为主题，粤澳双方在回顾此前工作成效基础上，谋划下一阶段重点任务。双方指出，在粤澳两地政府共同努力下，粤澳协同发展取得阶段性成果，粤港澳大湾区建设稳步迈向高质量发展，一批标志性合作事项正从共识加快转化为实效"
-        }
-      ]
-    },
-    {
-      "keyword": "南水北调累计调水",
-      "heat": 62,
-      "category": "industry",
-      "summary": "东中线通水12年累计调水929亿立方米，北方水资源保障成效显现。",
-      "sources": [
-        "财联社"
-      ],
-      "evidence": [
-        {
-          "source": "财联社",
-          "time": "12-13 05:28",
-          "text": "【南水北调东中线一期工程累计调水929亿立方米】财联社12月13日电，据央视从中国南水北调集团了解到，截至12月12日，南水北调东中线一期工程已通水十二年，累计向北方调水929亿立方米，为7省市近1.99亿人提供稳定可靠的水资源保障。此外，中线供水水质长期稳定在地表水Ⅱ类及以上，东线稳定在地表水Ⅲ类标准。"
-        },
-        {
-          "source": "财联社",
-          "time": "12-12 22:37",
-          "text": "【南水北调工程已累计向北方调水929亿立方米】财联社12月12日电，南水北调东中线一期工程已通水12周年。记者12日从中国南水北调集团获悉，南水北调东中线一期工程已累计向北方调水929亿立方米，为7个省市49座大中城市1.99亿人提供稳定可靠的水资源保障。通水12周年，南水北调工程效益显著。以水生态保护为例，南水北调工程精细精准向北方50余条河流和湖泊实施生态补水133亿立方米，工程沿线一个个干涸"
-        }
-      ]
-    },
-    {
-      "keyword": "小米智驾事故质疑",
+      "keyword": "影像编辑智能化",
       "heat": 60,
       "category": "ai-tech",
-      "summary": "网传小米SU7智驾变道撞货车，智能驾驶安全与责任问题受关注。",
+      "summary": "谷歌Nano Banana 3展示编辑能力升级，AI影像编辑进入新阶段。",
       "sources": [
-        "微博热搜"
+        "WIRED"
       ],
       "evidence": [
         {
-          "source": "微博热搜",
-          "time": "",
-          "text": "小米SU7被指智驾实线变道撞货车"
+          "source": "Google News / WIRED",
+          "time": "12-13 19:30",
+          "text": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here - WIRED"
         }
       ]
     },
     {
-      "keyword": "充电宝新国标升级",
-      "heat": 57,
-      "category": "industry",
-      "summary": "充电宝携带要求升级并推行新国标，产品合规与消费安全监管趋严。",
+      "keyword": "日本制造业景气",
+      "heat": 58,
+      "category": "macro",
+      "summary": "日本大型制造商短观指数升至27，高于市场预估的26。",
       "sources": [
-        "微博热搜"
+        "财联社"
       ],
       "evidence": [
         {
-          "source": "微博热搜",
-          "time": "",
-          "text": "坐飞机带充电宝要求再升级"
-        },
+          "source": "财联社",
+          "time": "12-14 07:59",
+          "text": "财联社12月14日电，日本12月大型制造商短观调查指数在27，预估为26。"
+        }
+      ]
+    },
+    {
+      "keyword": "限售股解禁",
+      "heat": 55,
+      "category": "finance",
+      "summary": "11家公司限售股今日解禁，合计市值37.73亿元。",
+      "sources": [
+        "财联社"
+      ],
+      "evidence": [
         {
-          "source": "微博热搜",
-          "time": "",
-          "text": "充电宝 新国标"
+          "source": "财联社",
+          "time": "12-14 07:35",
+          "text": "【A股限售股解禁一览：37.73亿元市值限售股今日解禁】财联社12月14日电，Wind数据显示，周一（12月14日），共有11家公司限售股解禁，合计解禁量为1.23亿股，按最新收盘价计算，合计解禁市值为37.73亿元。从解禁量来看，丰茂股份、依米康、益生股份解禁量居前，解禁股数分别为6825.0万股、1793.77万股、1401.76万股。从解禁市值来看，丰茂股份、华丰科技、依米康解禁市值居前，解"
+        }
+      ]
+    },
+    {
+      "keyword": "北交所股权激励",
+      "heat": 52,
+      "category": "finance",
+      "summary": "年内31家北交所公司发布股权激励，考核期集中于2027至2029年。",
+      "sources": [
+        "财联社"
+      ],
+      "evidence": [
+        {
+          "source": "财联社",
+          "time": "12-14 07:19",
+          "text": "【北交所股权激励持续升温 上市公司着眼长期发展】财联社12月14日电，近日，并行科技披露2026年第二期股权激励计划草案，拟向182名激励对象授予股票期权。此前，新威凌披露2026年限制性股票激励计划草案，拟向53名激励对象授予限制性股票。两份方案的业绩考核期均为2027年至2029年。据开源证券统计，截至12月4日，年内已有31家北交所上市公司发布股权激励方案，超过2022年至2025年的20家"
         }
       ]
     }

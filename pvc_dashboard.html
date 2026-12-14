@@ -379,7 +379,7 @@
       分开核验净值、市场价格、资产结构与赎回约束；不同观察日的溢价不能直接比较，更不代表无风险套利。
     </div>
     <div class="meta-row">
-      <div>字段复核 <b>2026-12-05（RONB/AGIX日值；ARKVX名称；其余保留各自日期）</b></div>
+      <div>字段复核 <b>2026-12-14（USVC回购净值及XOVR季末字段；其余保留各自日期）</b></div>
       <div>覆盖状态 <b>9只已列明；2只NAV缺失</b></div>
       <div>结构 <b>CEF · BDC · Interval · Non-traded · ETF</b></div>
       <div>报价状态 <b>不同观察日；非实时全量</b></div>
@@ -421,7 +421,7 @@
   <!-- 3. Big-3 Exposure -->
   <section class="card">
     <div class="card-title">3. 三巨头权重敞口</div>
-    <div class="card-sub">OpenAI · Anthropic · SpaceX · xAI 原敞口图。RONB的SPCX与Anthropic权重核至2026-12-03，分别为35.97%与5.07%；其余未复核字段仍保留原观察期。旧xAI与SPCX持股关系未重审，不同日期及可能重叠敞口不能相加成今日总敞口；悬停看各项日期。</div>
+    <div class="card-sub">OpenAI · Anthropic · SpaceX · xAI 原敞口图。XOVR的SpaceX SPV权重回填2026-09-30的20.32%；RONB的SPCX与Anthropic仍为2026-12-03的35.97%与5.07%。其余未复核字段保留原观察期。旧xAI与SPCX持股关系未重审，不同日期及可能重叠敞口不能相加成今日总敞口；悬停看各项日期。</div>
     <div class="chart-box"><canvas id="chart-exposure"></canvas></div>
   </section>
 
@@ -559,7 +559,7 @@
 
 <script>
 const DATA = {
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-14",
   "funds": [
     {
       "ticker": "VCX",
@@ -793,34 +793,89 @@ const DATA = {
       "weight_anthropic_pct": 0,
       "weight_spacex_pct": 0,
       "weight_xai_pct": null,
-      "notes": "7月28日SEC文件列3月31日财务报告NAV 20.39。基金按下一计算NAV接受申购；顾问拟在正常条件下建议每季回购不超过净资产5%，董事会可不发起回购，投资者无自主赎回权。 12月5日官方NAV仍为$--.--占位符；保留3月财报20.39，不写成十二月交易NAV。完整回购执行未核。 撤销“季度赎回≤5%”容易造成的保证赎回印象；20.39是3月财报数，绝不能标成10月日净值，也不能计算市场溢价。",
+      "notes": "半年报列9月底NAV 22.47、净资产56,197,853美元、2,500,600份。六个月净投资亏损42,596美元、未实现增值5,028,462美元，不能当退出现金。7月29日按22.04回购19,379份/427,116美元；期后10月29日回购按NAV 22.96、总额374,560美元，11月6日已支付。12月9日补充允许邀请链接奖励份额，仍有三年追回及转让限制，不能当基金收益。 12月14日官方日净值仍为$--.--；未取得更晚交易NAV或完整穿透估值。基金不上市，不能计算市场溢价。已完成两次回购不保证今后可随时退出，后续要约仍由董事会决定。 原3月20.39推进为可核的10月29日回购估值22.96，9月财报与期后付款分列。增强真实回购存在的证据，但账面增值不等于已退出获利；奖励份额也不改善底层盈利证据。",
       "historical_notes": "Naval Ravikant主席; xAI最大权重; Anthropic/OpenAI/Sierra/Vercel/Crusoe/Legora; 0% carry; 季度赎回≤5%; min $500",
       "review": {
-        "checked_on": "2026-12-05",
-        "announced": "2026-07-28",
+        "checked_on": "2026-12-14",
+        "announced": "2026-12-04（半年报申报）；2026-12-09（奖励份额补充）",
         "sources": [
           {
-            "title": "SEC 2026-07-28招股文件及财务摘要",
-            "url": "https://www.sec.gov/Archives/edgar/data/1858660/000199937126016261/usvc-486bpos_072826.htm"
+            "title": "USVC半年报：第5—9页财务及21—22页回购/期后事项；第5/21/22页图像复核，非23页全文",
+            "url": "https://usvc.com/documents/USVC%20Venture%20Capital%20Access%20Fund%20Semi-Annual%20Report%20(9.30.2026).pdf",
+            "date": "2026-12-04"
           },
           {
-            "title": "USVC官方日净值入口（本次未读到数值）",
+            "title": "SEC N-CSRS：12月4日提交，财务表及回购附注交叉核对",
+            "url": "https://www.sec.gov/Archives/edgar/data/1858660/000110465926134793/tm2628770d1_ncsrs.htm",
+            "date": "2026-12-04"
+          },
+          {
+            "title": "12月9日424B3补充说明一页全文：奖励份额邀请及追回条件，不是投资收益",
+            "url": "https://www.sec.gov/Archives/edgar/data/1858660/000199937126027319/usvc-424b3_120926.htm",
+            "date": "2026-12-09"
+          },
+          {
+            "title": "官方当日日净值入口：12月14日仍读到占位符，非有效报价",
             "url": "https://usvc.com/nav"
           }
         ],
-        "known": "7月28日SEC文件列3月31日财务报告NAV 20.39。基金按下一计算NAV接受申购；顾问拟在正常条件下建议每季回购不超过净资产5%，董事会可不发起回购，投资者无自主赎回权。",
-        "unknown": "12月5日官方NAV仍为$--.--占位符；保留3月财报20.39，不写成十二月交易NAV。完整回购执行未核。",
-        "impact": "撤销“季度赎回≤5%”容易造成的保证赎回印象；20.39是3月财报数，绝不能标成10月日净值，也不能计算市场溢价。"
+        "known": "半年报列9月底NAV 22.47、净资产56,197,853美元、2,500,600份。六个月净投资亏损42,596美元、未实现增值5,028,462美元，不能当退出现金。7月29日按22.04回购19,379份/427,116美元；期后10月29日回购按NAV 22.96、总额374,560美元，11月6日已支付。12月9日补充允许邀请链接奖励份额，仍有三年追回及转让限制，不能当基金收益。",
+        "unknown": "12月14日官方日净值仍为$--.--；未取得更晚交易NAV或完整穿透估值。基金不上市，不能计算市场溢价。已完成两次回购不保证今后可随时退出，后续要约仍由董事会决定。",
+        "impact": "原3月20.39推进为可核的10月29日回购估值22.96，9月财报与期后付款分列。增强真实回购存在的证据，但账面增值不等于已退出获利；奖励份额也不改善底层盈利证据。"
       },
       "price_date": "2026-05-05底稿；行情日未核",
-      "aum_date": "2026-05-05底稿；原规模口径未复核",
+      "aum_date": "2026-09-30（净资产；未经审计半年报）",
       "forward_date": "2026-05-05历史假设；未重估",
       "exposure_date": "2026-05-05底稿；未复核",
       "premium_snapshot_date": "2026-05-05历史值；未核同日性",
       "comparable_pair": false,
-      "nav_last_reported": 20.39,
-      "nav_date": "2026-03-31",
-      "nav_tag": "官方披露"
+      "nav_last_reported": 22.96,
+      "nav_date": "2026-10-29",
+      "nav_tag": "官方披露",
+      "history": [
+        {
+          "ticker": "USVC",
+          "name": "AngelList USVC",
+          "structure": "Non-traded CEF",
+          "exchange": "Off-exchange",
+          "price_current": null,
+          "price_note": "NAV pricing only",
+          "premium_current_pct": 0,
+          "weight_openai_pct": 0,
+          "weight_anthropic_pct": 0,
+          "weight_spacex_pct": 0,
+          "weight_xai_pct": null,
+          "notes": "7月28日SEC文件列3月31日财务报告NAV 20.39。基金按下一计算NAV接受申购；顾问拟在正常条件下建议每季回购不超过净资产5%，董事会可不发起回购，投资者无自主赎回权。 12月5日官方NAV仍为$--.--占位符；保留3月财报20.39，不写成十二月交易NAV。完整回购执行未核。 撤销“季度赎回≤5%”容易造成的保证赎回印象；20.39是3月财报数，绝不能标成10月日净值，也不能计算市场溢价。",
+          "historical_notes": "Naval Ravikant主席; xAI最大权重; Anthropic/OpenAI/Sierra/Vercel/Crusoe/Legora; 0% carry; 季度赎回≤5%; min $500",
+          "review": {
+            "checked_on": "2026-12-05",
+            "announced": "2026-07-28",
+            "sources": [
+              {
+                "title": "SEC 2026-07-28招股文件及财务摘要",
+                "url": "https://www.sec.gov/Archives/edgar/data/1858660/000199937126016261/usvc-486bpos_072826.htm"
+              },
+              {
+                "title": "USVC官方日净值入口（本次未读到数值）",
+                "url": "https://usvc.com/nav"
+              }
+            ],
+            "known": "7月28日SEC文件列3月31日财务报告NAV 20.39。基金按下一计算NAV接受申购；顾问拟在正常条件下建议每季回购不超过净资产5%，董事会可不发起回购，投资者无自主赎回权。",
+            "unknown": "12月5日官方NAV仍为$--.--占位符；保留3月财报20.39，不写成十二月交易NAV。完整回购执行未核。",
+            "impact": "撤销“季度赎回≤5%”容易造成的保证赎回印象；20.39是3月财报数，绝不能标成10月日净值，也不能计算市场溢价。"
+          },
+          "price_date": "2026-05-05底稿；行情日未核",
+          "aum_date": "2026-05-05底稿；原规模口径未复核",
+          "forward_date": "2026-05-05历史假设；未重估",
+          "exposure_date": "2026-05-05底稿；未复核",
+          "premium_snapshot_date": "2026-05-05历史值；未核同日性",
+          "comparable_pair": false,
+          "nav_last_reported": 20.39,
+          "nav_date": "2026-03-31",
+          "nav_tag": "官方披露"
+        }
+      ],
+      "aum_or_mcap_musd": 56.197853
     },
     {
       "ticker": "XOVR",
@@ -830,36 +885,82 @@ const DATA = {
       "price_current": 18.74,
       "price_tag": "🟢",
       "premium_current_pct": 0,
-      "aum_or_mcap_musd": 1060,
+      "aum_or_mcap_musd": 1506.46,
       "weight_openai_pct": 0,
       "weight_anthropic_pct": 0,
-      "weight_spacex_pct": 22.3,
+      "weight_spacex_pct": 20.32,
       "weight_xai_pct": 0,
-      "notes": "官方说明SpaceX敞口经SPV持有；底层公司上市后，SPV可继续持有直到满足分配公开股票的条件。ETF份额每日交易不等于SPV资产立即可变现。 12月5日官方嵌入数据入口访问失败，未取得正文，不能声称今日仍为0.00。11月23日观察为无日期占位值；旧18.74报价及权重保留原期，不计算当前溢价。 旧SpaceX 22.3%权重与18.74报价保持历史；未取得有效同日数据不计算溢价，不采信“ETF不会有溢价”的营销概括。",
+      "notes": "官网Q3事实表明确截至9月30日：Strategy AUM 1506.46百万美元、33项持仓，SpaceX经SPV持有的权重20.32%；不是直接可交易SpaceX股票或十二月敞口。事实表管理费0.75%不等于官网所列总费率0.83%，不混用。 事实表未给每份NAV或同日价格，首发日期未确认；12月14日嵌入日值入口读取失败。旧18.74报价保留原期，其他未复核敞口不填新值；SPV穿透与退出限制仍待完整核验。 原规模与SpaceX权重回填九月底披露，22.3%旧权重保留历史。两期权重差不能单独证明主动减持；NAV/现价缺口未补齐，不计算当前溢价，不接受“ETF不会有溢价”的营销概括。",
       "historical_notes": "SpaceX通过SPV; Nvidia 9.79%/Alphabet 6.30%/Meta 5.23%; 赎回潮被动放大私募权重; 已有2x杠杆版XOVL",
       "review": {
-        "checked_on": "2026-12-05",
+        "checked_on": "2026-12-14",
         "announced": null,
         "sources": [
           {
-            "title": "XOVR官方结构与SPV说明",
+            "title": "XOVR官网Q3事实表两页及脚注，均图像复核；观察期9月30日、首发日未确认",
+            "url": "https://entrepreneurshares.com/factsheet/xovr"
+          },
+          {
+            "title": "XOVR官网SPV结构说明及事实表入口",
             "url": "https://entrepreneurshares.com/xovr-etf/"
           },
           {
-            "title": "官网嵌入的基金数据（本次占位值）",
+            "title": "官方嵌入净值数据入口：12月14日读取失败，未取得有效同日数值",
             "url": "https://ershares.ssnc.cloud/fund-data/xovr"
           }
         ],
-        "known": "官方说明SpaceX敞口经SPV持有；底层公司上市后，SPV可继续持有直到满足分配公开股票的条件。ETF份额每日交易不等于SPV资产立即可变现。",
-        "unknown": "12月5日官方嵌入数据入口访问失败，未取得正文，不能声称今日仍为0.00。11月23日观察为无日期占位值；旧18.74报价及权重保留原期，不计算当前溢价。",
-        "impact": "旧SpaceX 22.3%权重与18.74报价保持历史；未取得有效同日数据不计算溢价，不采信“ETF不会有溢价”的营销概括。"
+        "known": "官网Q3事实表明确截至9月30日：Strategy AUM 1506.46百万美元、33项持仓，SpaceX经SPV持有的权重20.32%；不是直接可交易SpaceX股票或十二月敞口。事实表管理费0.75%不等于官网所列总费率0.83%，不混用。",
+        "unknown": "事实表未给每份NAV或同日价格，首发日期未确认；12月14日嵌入日值入口读取失败。旧18.74报价保留原期，其他未复核敞口不填新值；SPV穿透与退出限制仍待完整核验。",
+        "impact": "原规模与SpaceX权重回填九月底披露，22.3%旧权重保留历史。两期权重差不能单独证明主动减持；NAV/现价缺口未补齐，不计算当前溢价，不接受“ETF不会有溢价”的营销概括。"
       },
       "price_date": "2026-05-05底稿；行情日未核",
-      "aum_date": "2026-05-05底稿；原规模口径未复核",
+      "aum_date": "2026-09-30（事实表Strategy AUM）",
       "forward_date": "2026-05-05历史假设；未重估",
       "exposure_date": "2026-05-05底稿；未复核",
       "premium_snapshot_date": "2026-05-05历史值；未核同日性",
-      "comparable_pair": false
+      "comparable_pair": false,
+      "history": [
+        {
+          "ticker": "XOVR",
+          "name": "ERShares Private-Public Crossover ETF",
+          "structure": "ETF",
+          "exchange": "NASDAQ",
+          "price_current": 18.74,
+          "price_tag": "🟢",
+          "premium_current_pct": 0,
+          "aum_or_mcap_musd": 1060,
+          "weight_openai_pct": 0,
+          "weight_anthropic_pct": 0,
+          "weight_spacex_pct": 22.3,
+          "weight_xai_pct": 0,
+          "notes": "官方说明SpaceX敞口经SPV持有；底层公司上市后，SPV可继续持有直到满足分配公开股票的条件。ETF份额每日交易不等于SPV资产立即可变现。 12月5日官方嵌入数据入口访问失败，未取得正文，不能声称今日仍为0.00。11月23日观察为无日期占位值；旧18.74报价及权重保留原期，不计算当前溢价。 旧SpaceX 22.3%权重与18.74报价保持历史；未取得有效同日数据不计算溢价，不采信“ETF不会有溢价”的营销概括。",
+          "historical_notes": "SpaceX通过SPV; Nvidia 9.79%/Alphabet 6.30%/Meta 5.23%; 赎回潮被动放大私募权重; 已有2x杠杆版XOVL",
+          "review": {
+            "checked_on": "2026-12-05",
+            "announced": null,
+            "sources": [
+              {
+                "title": "XOVR官方结构与SPV说明",
+                "url": "https://entrepreneurshares.com/xovr-etf/"
+              },
+              {
+                "title": "官网嵌入的基金数据（本次占位值）",
+                "url": "https://ershares.ssnc.cloud/fund-data/xovr"
+              }
+            ],
+            "known": "官方说明SpaceX敞口经SPV持有；底层公司上市后，SPV可继续持有直到满足分配公开股票的条件。ETF份额每日交易不等于SPV资产立即可变现。",
+            "unknown": "12月5日官方嵌入数据入口访问失败，未取得正文，不能声称今日仍为0.00。11月23日观察为无日期占位值；旧18.74报价及权重保留原期，不计算当前溢价。",
+            "impact": "旧SpaceX 22.3%权重与18.74报价保持历史；未取得有效同日数据不计算溢价，不采信“ETF不会有溢价”的营销概括。"
+          },
+          "price_date": "2026-05-05底稿；行情日未核",
+          "aum_date": "2026-05-05底稿；原规模口径未复核",
+          "forward_date": "2026-05-05历史假设；未重估",
+          "exposure_date": "2026-05-05底稿；未复核",
+          "premium_snapshot_date": "2026-05-05历史值；未核同日性",
+          "comparable_pair": false
+        }
+      ],
+      "spacex_date": "2026-09-30（SPV权重；非直接持股）"
     },
     {
       "ticker": "RONB",

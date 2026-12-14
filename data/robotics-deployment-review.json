@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_on": "2026-12-05",
+  "checked_on": "2026-12-14",
   "title": "客户部署：合同、工时与准确率不是一回事",
-  "scope": "原十条证据及各自日期保留；在原客户部署表补Asylon/Digit新项目。承包方获授金额不等于Agility收入，效率目标不等于实测，原117家公司评分不变。",
+  "scope": "原十一条证据及各自日期保留；在原客户部署表补Stretch的客户累计使用、厂商运行与维护披露。Stretch是专用卸箱机器人，不是人形Atlas；累计数、周吞吐、工时与财务收入分开，不改变117家公司旧评分。",
   "columns": [
     {
       "key": "label",
@@ -311,6 +311,43 @@
           "title": "Asylon官网链接的同一联合稿；非独立客户验收",
           "url": "https://www.prnewswire.com/news-releases/asylon-robotics-wins-multi-million-dollar-us-air-force-contract-to-bring-agilitys-humanoid-to-aircraft-inspections-302957365.html",
           "date": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "stretch-customer-operation-20261202",
+      "label": "Stretch / DHL客户使用与厂商运维",
+      "event_date": null,
+      "period": "DHL累计至11月9日公告前；厂商累计至12月2日公告前；工时样本在11月3日前。均未披露精确起止；周吞吐未给具体统计周",
+      "announced": "2026-11-09（DHL）；2026-12-02 / 2026-11-03（厂商）",
+      "checked_on": "2026-12-14",
+      "stage": "客户使用原文 + 厂商自报运行及维护；非收入确认",
+      "known": "DHL称Stretch累计卸箱1000万；厂商12月2日称全客户累计超过5000万、约80万箱/周，两口径重叠且截止不同，不能相加。11月3日厂商称Gen 2改进依据超过10万运行小时；针对接线故障与非预期停机改造连接器、急停和面板，称转向驱动更换由整天缩至约1小时。",
+      "unknown": "没有同队列开机率、每班有效工时、人工干预率、事故率、维修费用、验收付款、单机利润或供应商良率/收入。10万小时不是单台连续工时，维修时间为厂商说法，尚无客户实测对照。",
+      "impact": "客户原文增强专用卸箱机器人的实际使用证据；硬件改造也说明停机与维护是现实约束，而非演示已解决。不能外推Atlas人形量产、规模盈利或中国供应链收入，原117家等级不变。",
+      "metrics": {
+        "dhl_boxes_cumulative": 10000000,
+        "vendor_all_customers_boxes_lower_bound": 50000000,
+        "vendor_boxes_per_week_approx": 800000,
+        "vendor_operating_hours_lower_bound": 100000,
+        "verified_uptime_pct": null,
+        "recognized_revenue": null
+      },
+      "sources": [
+        {
+          "title": "DHL客户11月9日公告正文：Stretch累计卸箱；不是独立审计",
+          "url": "https://www.dhl.com/us-en/home/press/press-archive/2026/dhl-supply-chain-doubles-down-on-digitalization-strategy-pilots-adaptive-robotics-and-ai-orchestration.html",
+          "date": "2026-11-09"
+        },
+        {
+          "title": "Boston Dynamics 12月2日公告正文：全客户累计量及周吞吐量，厂商口径",
+          "url": "https://bostondynamics.com/news/boston-dynamics-stretch-robots-have-autonomously-unloaded-50-million-boxes",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "Boston Dynamics 11月3日Gen 2公告全文：历史运行与维修设计，非客户验收",
+          "url": "https://bostondynamics.com/news/boston-dynamics-launches-next-generation-stretch-robot/",
+          "date": "2026-11-03"
         }
       ]
     }

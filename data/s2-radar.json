@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-15T07:31:43",
-  "data_as_of": "2026-12-14",
-  "data_lag_days": 1,
+  "timestamp": "2026-12-15T21:02:34",
+  "data_as_of": "2026-12-15",
+  "data_lag_days": 0,
   "system_state": {
     "state": "STRESSED_MILD",
     "label": "轻度承压",
@@ -43,17 +43,17 @@
     },
     "F": {
       "name": "F｜反馈",
-      "score": -0.22,
+      "score": -0.2,
       "state": "►",
       "light": "yellow",
       "note": "情绪混合，反馈方向尚未确认",
       "confidence": "★★★",
       "name_cn": "情绪反馈",
-      "status": "stressed"
+      "status": "neutral"
     },
     "C": {
       "name": "C｜协调",
-      "score": 0.08,
+      "score": 0.04,
       "state": "►",
       "light": "yellow",
       "note": "部分信号出现分化，协调性下降",
@@ -63,7 +63,7 @@
     },
     "N": {
       "name": "N｜叙事",
-      "score": -0.12,
+      "score": -0.04,
       "state": "►",
       "light": "yellow",
       "note": "叙事出现分化或转向迹象",
@@ -73,7 +73,7 @@
     },
     "T": {
       "name": "T｜技术失配",
-      "score": 0.27,
+      "score": 0.21,
       "state": "►",
       "light": "yellow",
       "note": "技术-制度出现摩擦，部分行业承压",
@@ -132,7 +132,7 @@
     "count": 3,
     "categories": [
       "政策不确定性(EPU)=714 (历史98%分位)",
-      "VIX恐慌指数=24.6 (历史93%分位)",
+      "VIX恐慌指数=23.4 (历史90%分位)",
       "Nasdaq波动率(VXN)=31.7 (历史96%分位)"
     ]
   },
@@ -151,8 +151,8 @@
   "key_metrics": {
     "extreme_count": 3,
     "vix": {
-      "value": 24.6,
-      "percentile": 93,
+      "value": 23.4,
+      "percentile": 90,
       "desc": "市场恐惧情绪极端，过去三年罕见"
     },
     "credit_spread": {

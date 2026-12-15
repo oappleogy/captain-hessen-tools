@@ -23,7 +23,7 @@ const NODES = [
   { id: "nvidia", label: "Nvidia", sub: "芯片垄断者", x: 50, y: 8, color: "#76b900", revenue: "$194B DC收入", metric: "占AI芯片86%份额" },
   { id: "msft", label: "Microsoft", sub: "云+投资者", x: 15, y: 32, color: "#0078D4", revenue: "$282B总收入", metric: "Azure增长33-40%" },
   { id: "openai", label: "OpenAI", sub: "需求发动机", x: 50, y: 35, color: "#10a37f", revenue: "$20B ARR(2025)", metric: "亏损$5B/年，2029年才盈利" },
-  { id: "oracle", label: "Oracle", sub: "基建承包商", x: 85, y: 32, color: "#C74634", revenue: "$57B总收入", metric: "BBB评级，FCF为负" },
+  { id: "oracle", label: "Oracle", sub: "基建承包商", x: 85, y: 32, color: "#C74634", revenue: "FY26收入$67.357B", metric: "FY27Q2 FCF -$24.418B" },
   { id: "coreweave", label: "CoreWeave", sub: "GPU租赁中间商", x: 50, y: 58, color: "#7c3aed", revenue: "$3.9B(Q1-Q3 2025)", metric: "9.25%高息债，$30B积压订单" },
   { id: "meta", label: "Meta", sub: "自建算力+SPV", x: 15, y: 58, color: "#0668E1", revenue: "$201B总收入", metric: "$57B表外SPV" },
   { id: "google", label: "Alphabet", sub: "全球发债", x: 85, y: 58, color: "#4285F4", revenue: "$405B总收入", metric: "100年期债券首发" },
@@ -215,7 +215,7 @@ function App() {
               {[
                 { name: "OpenAI", why: "整条链的「终端需求验证者」，但自己还在亏损。$20B收入 vs $1.15万亿合同承诺。", color: "#10a37f" },
                 { name: "CoreWeave", why: "纯中间商，收入70%+依赖OpenAI单一客户。9.25%高息债，负现金流。", color: "#7c3aed" },
-                { name: "Oracle", why: "整条链的「基建承包商」，自己不产生AI收入却承担了最大建设合同($300B)。一旦OpenAI缩减订单，Oracle无替代客户。", color: "#C74634" },
+                { name: "Oracle", why: "FY27Q2已确认IaaS收入$10.037B，但非全为AI。12月14日披露与Google、Meta等签新云合同$42B，削弱原“无替代客户”的绝对判断；合同总额与RPO $638B均不是本季收入或现金。单季FCF -$24.418B仍显示建设融资压力。客户集中度、取消条款和持续回款尚缺，原风险分组未重评。", color: "#C74634" },
               ].map((n, i) => (
                 <div key={i} style={{ padding: "10px 12px", borderRadius: 8, marginBottom: 8, background: "#fff", borderLeft: `3px solid ${n.color}` }}>
                   <div style={{ color: n.color, fontSize: 12, fontWeight: 800, marginBottom: 4 }}>{n.name}</div>
@@ -269,14 +269,14 @@ function App() {
           <div style={{ color: "#475569", fontSize: 11, lineHeight: 1.8 }}>
             <b style={{color:"#d97706"}}>传导速度排序：</b><br/>
             1. <b style={{color:"#dc2626"}}>NVIDIA - OpenAI 轴</b> — 闭环最紧密，一旦逆转传导最快（投资+采购双向锁定）<br/>
-            2. <b style={{color:"#C74634"}}>Oracle/CoreWeave 中间层</b> — 最先断裂的环节，因为缓冲最薄（无自有终端需求）<br/>
+            2. <b style={{color:"#C74634"}}>Oracle/CoreWeave 中间层</b> — 原压力情景中的薄弱环节；Oracle新客户证据已补，不能据旧图断言必然最先断裂<br/>
             3. <b style={{color:"#7c3aed"}}>SPV → 表内回表</b> — 最滞后但冲击最大，类2008年SIV回表的延迟炸弹<br/><br/>
             <b style={{color:"#16a34a"}}>四个领先指标：</b>OpenAI月度ARR增速拐点、CoreWeave股价破发深度、NVIDIA订单backlog环比变化、超算巨头季度capex指引下修。当这些同步恶化时=反身性逆转启动。各家信用评级与融资能力详见<a href="ai-capex-stress-test.html" style={{color:"#2563eb"}}>融资压力测试</a>。
           </div>
         </div>
 
         <div style={{ textAlign: "center", color: "#94a3b8", fontSize: 9, padding: "16px 0" }}>
-          黑森船长 · AI资金循环反身性分析 · 非投资建议
+          黑森船长 · AI资金循环反身性分析 · 非投资建议<br/>Oracle节点：<a href="https://s23.q4cdn.com/440135859/files/content_files/Q227_Form8K_Exhibit99-1_Earnings_Release_Tables.pdf#page=8">FY26收入及FY27Q2财务原表</a>、<a href="https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/">12月14日客户/融资公告</a>，12月15日核验。原$57B收入为历史快照；其他节点、合同边及情景参数未重算，不是当前全链事实。
         </div>
       </div>
     </>

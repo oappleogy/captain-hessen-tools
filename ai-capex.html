@@ -85,21 +85,21 @@ body{font-family:'Noto Sans SC',-apple-system,sans-serif;background:var(--bg);co
 
 <!-- Panel 0: Capex -->
 <div class="panel active" id="panel-0">
-  <div class="sh"><div class="sh-row"><div class="sh-bar"></div><h2>五大云厂商年度资本支出 (2022-2026E)</h2></div><div class="sh-sub">单位：$Billion | 2026E含新公司指引与保留的旧财年估计，不能直接相加</div></div>
+  <div class="sh"><div class="sh-row"><div class="sh-bar"></div><h2>五大云厂商年度资本支出 (2022-2026*)</h2></div><div class="sh-sub">单位：$Billion | 2026*：Oracle为截至5月的FY26实际；其余含指引/估计，不可直接相加</div></div>
   <div class="card"><div id="capex-chart" style="overflow-x:auto"></div></div>
-  <div class="src">2026自然年指引原位更新（11月24日核验，非今日公告）：<a href="https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/">Amazon 10月29日</a>现金资本开支约$220B；<a href="https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/default.aspx">Alphabet 10月28日</a>$195–205B，图取中点$200B；<a href="https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx">Meta 10月21日</a>$135–145B（含融资租赁本金），图取中点$140B。均非全年实际、非纯AI投入，也非已投运产能。2022–2025原值保留，未逐项复核；原来源包括SEC 10-K、FinBox及公司指引，不能一概视为已确认实际。Microsoft原FY2026 $145B（S&amp;P估计，财年截至6月）和Oracle原$50B指引仍未同口径更新；不以微软新自然年指引覆盖旧财年字段。下面$650B合计及+333%仍为原情景，未重算。</div>
+  <div class="src">2026自然年指引原位更新（11月24日核验，非今日公告）：<a href="https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/">Amazon 10月29日</a>现金资本开支约$220B；<a href="https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/default.aspx">Alphabet 10月28日</a>$195–205B，图取中点$200B；<a href="https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx">Meta 10月21日</a>$135–145B（含融资租赁本金），图取中点$140B。均非全年实际、非纯AI投入，也非已投运产能。2022–2025原值保留，未逐项复核；原来源包括SEC 10-K、FinBox及公司指引，不能一概视为已确认实际。Microsoft原FY2026 $145B（S&amp;P估计，财年截至6月）仍未同口径更新。Oracle原FY26 $50B指引已由<a href="https://s23.q4cdn.com/440135859/files/content_files/Q227_Form8K_Exhibit99-1_Earnings_Release_Tables.pdf#page=7">12月14日官方历史调节表</a>回填为FY26实际$55.663B（截至2026-05-31）；旧指引仅作历史参照，不与FY27或自然年混用。12月15日核验；Oracle FY27 $90–95B及净现金投入约$70B仍是<a href="https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/">未来全年指引</a>。下面$650B合计及+333%仍为原情景，未重算。</div>
 
   <div class="card" style="background:rgba(220,38,38,0.04);border-color:rgba(220,38,38,0.1)">
     <div style="display:flex;gap:16px;flex-wrap:wrap;justify-content:center" id="capex-stats"></div>
   </div>
 
-  <div class="sh" style="margin-top:16px"><div class="sh-row"><div class="sh-bar"></div><h2>FCF断崖 + 发债融资</h2></div><div class="sh-sub">2025 / 2026E原预测保留；卡内另注明已披露Q3实际，不能混作全年</div></div>
+  <div class="sh" style="margin-top:16px"><div class="sh-row"><div class="sh-bar"></div><h2>FCF断崖 + 发债融资</h2></div><div class="sh-sub">Oracle FY26实际原位回填；其余旧预测保留。各卡单季另注明财季，不混作全年</div></div>
   <div class="card"><div class="grid-2" id="fcf-grid"></div></div>
-  <div class="src">Amazon 2026E FCF: -$17B (Morgan Stanley) / -$28B (BofA)。Alphabet 2026E FCF: $8.2B (Pivotal Research, 从2025 $73.3B骤降)。Meta 2025 FCF: $43.6B (SEC 10-K实际值); 2026E ~$20B (基于$125B capex guidance推算)。Microsoft 2026E FCF: ~$66B (基于FY2026 guidance)。Oracle 2026E FCF: ~-$12B (基于$50B capex vs ~$38B OCF)。新增发债: Amazon $37-42B (Bloomberg 2026.3); Alphabet $20B+ (Reuters 2026.2); Meta $30B (SEC FWP 2025.10，为2025年发行); Oracle $25B (SEC 2026.2)。五大2025合计发债$121B: Fortune 2026.3。全部为fixed-rate senior unsecured notes: SEC 424B5确认。</div>
+  <div class="src">Amazon 2026E FCF: -$17B (Morgan Stanley) / -$28B (BofA)。Alphabet 2026E FCF: $8.2B (Pivotal Research, 从2025 $73.3B骤降)。Meta 2025 FCF: $43.6B (SEC 10-K实际值); 2026E ~$20B (基于$125B capex guidance推算)。Microsoft 2026E FCF: ~$66B (基于FY2026 guidance)。Oracle原FY26 FCF约-$12B（$50B Capex vs ~$38B OCF）为历史估计，现以官方FY26经营现金$31.977B减Capex $55.663B回填FCF -$23.686B。新增发债: Amazon $37-42B (Bloomberg 2026.3); Alphabet $20B+ (Reuters 2026.2); Meta $30B (SEC FWP 2025.10，为2025年发行); Oracle $25B (SEC 2026.2)。五大2025合计发债$121B: Fortune 2026.3。全部为fixed-rate senior unsecured notes: SEC 424B5确认。</div>
 
   <div class="card" style="background:rgba(217,119,6,0.04);border-color:rgba(217,119,6,0.1)">
     <div style="font-size:11px;line-height:1.7">
-      <span style="color:var(--am);font-weight:700">现金压力已有单季证据，但不能全部归因AI：</span>Alphabet Q3经营现金$42.3B、资本开支$51.4B、FCF -$9.1B；经营现金还受到TPU存货增加和$5.2B欧盟罚款支付影响。TTM FCF为+$19.7B，不能拿单季负值覆盖全年。此证据增强“投入压低现金余量”的判断，尚不能证明AI项目自身亏损。原五家公司全年FCF与发债预测仍未重估，不再据它们断言当前缺口全靠发债。<a href="https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/default.aspx">10月28日官方财务说明</a>。
+      <span style="color:var(--am);font-weight:700">现金压力已有单季证据，但不能全部归因AI：</span>Alphabet Q3经营现金$42.3B、资本开支$51.4B、FCF -$9.1B；经营现金还受到TPU存货增加和$5.2B欧盟罚款支付影响。TTM FCF为+$19.7B，不能拿单季负值覆盖全年。此证据增强“投入压低现金余量”的判断，尚不能证明AI项目自身亏损。Oracle最新FY27Q2经营现金$6.407B、Capex $30.825B、FCF -$24.418B进一步增强现金压力证据；公司同时披露新客户合同，不能等同AI业务亏损或必然失去融资能力。除Oracle FY26实际回填外，其他全年FCF及原发债快照未重估，不据旧预测断言当前缺口全靠发债。<a href="https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/default.aspx">10月28日官方财务说明</a>。
     </div>
   </div>
 </div>
@@ -211,7 +211,7 @@ body{font-family:'Noto Sans SC',-apple-system,sans-serif;background:var(--bg);co
 <div class="footer">
   <strong>黑森船长 | Captain Hessen</strong><br>
   数据来源: SEC文件 / Bloomberg / CNBC / The Information / Epoch AI / 公司披露<br>
-  原底稿截至 2026.04；回填2026Q3实际及10月指引（11月24日核验） | 不构成投资建议
+  原底稿截至 2026.04；回填2026Q3实际/指引；Oracle FY26及FY27Q2于12月15日核验 | 不构成投资建议
 </div>
 </div>
 
@@ -222,9 +222,9 @@ var capexData = [
   {name:"Alphabet",color:"#2563eb",y:[31.5,32.3,52.5,91,200],fcf25:73,fcf26:8,debt26:30},
   {name:"Microsoft",color:"#0d9488",y:[24,32,56,80,145],fcf25:70,fcf26:66,debt26:10},
   {name:"Meta",color:"#7c3aed",y:[31.4,28.1,39.2,72.2,140],fcf25:43.6,fcf26:20,debt26:30},
-  {name:"Oracle",color:"#dc2626",y:[7,9,12,20,50],fcf25:11,fcf26:-12,debt26:45}
+  {name:"Oracle",color:"#dc2626",y:[7,9,12,20,55.663],fcf25:11,fcf26:-23.686,debt26:45}
 ];
-var capexYears = ["2022","2023","2024","2025","2026E"];
+var capexYears = ["2022","2023","2024","2025","2026*"];
 
 var depData = [
   {name:"Amazon",color:"#d97706",timeline:[{y:"2020",from:3,to:4},{y:"2022",from:4,to:5},{y:"2024",from:5,to:6},{y:"2025",from:6,to:5,note:"反向缩短，citing AI pace"}]},
@@ -268,9 +268,10 @@ function renderCapexChart() {
       var v = co.y[yi];
       var h = v/maxVal*150;
       var x = gx + ci*(barW+3);
-      var op = yi===4 ? 0.6 : 0.85;
+      var isEstimate = yi===4 && co.name!=="Oracle";
+      var op = isEstimate ? 0.6 : 0.85;
       svg += '<rect x="'+x+'" y="'+(180-h)+'" width="'+barW+'" height="'+h+'" rx="2" fill="'+co.color+'" opacity="'+op+'"/>';
-      if (yi===4) svg += '<rect x="'+x+'" y="'+(180-h)+'" width="'+barW+'" height="'+h+'" rx="2" fill="none" stroke="'+co.color+'" stroke-width="0.8" stroke-dasharray="2,2"/>';
+      if (isEstimate) svg += '<rect x="'+x+'" y="'+(180-h)+'" width="'+barW+'" height="'+h+'" rx="2" fill="none" stroke="'+co.color+'" stroke-width="0.8" stroke-dasharray="2,2"/>';
       if (v>=30) svg += '<text x="'+(x+barW/2)+'" y="'+(176-h)+'" text-anchor="middle" fill="'+co.color+'" font-size="6.5" font-family="JetBrains Mono,monospace">'+v+'</text>';
     });
   });
@@ -307,9 +308,10 @@ function renderFCFGrid() {
     html += '<div style="padding:10px 12px;border-radius:8px;background:'+co.color+'08;border:1px solid '+co.color+'18">';
     html += '<div style="font-size:11px;font-weight:700;color:'+co.color+';margin-bottom:6px">'+co.name+'</div>';
     html += '<div style="display:flex;justify-content:space-between;font-size:10px;margin-bottom:3px"><span style="color:#7a8ea0">2025 FCF</span><span style="font-family:JetBrains Mono,monospace;font-weight:700;color:#059669">$'+co.fcf25+'B</span></div>';
-    html += '<div style="display:flex;justify-content:space-between;font-size:10px;margin-bottom:3px"><span style="color:#7a8ea0">原2026E FCF预测</span><span style="font-family:JetBrains Mono,monospace;font-weight:700;color:'+(isBad?'#dc2626':'#059669')+'">'+fcf26Str+'</span></div>';
+    html += '<div style="display:flex;justify-content:space-between;font-size:10px;margin-bottom:3px"><span style="color:#7a8ea0">'+(co.name==='Oracle'?'FY26实际 FCF（截至5月）':'原2026E FCF预测')+'</span><span style="font-family:JetBrains Mono,monospace;font-weight:700;color:'+(isBad?'#dc2626':'#059669')+'">'+fcf26Str+'</span></div>';
     html += '<div style="display:flex;justify-content:space-between;font-size:10px"><span style="color:#7a8ea0">原发债快照（期见来源）</span><span style="font-family:JetBrains Mono,monospace;font-weight:700;color:#d97706">$'+co.debt26+'B</span></div>';
     var quarterNotes = {
+      Oracle: '最新FY27Q2（2026年9—11月）实际：经营现金$6.407B，Capex $30.825B，FCF -$24.418B。H1累计分别为29.510 / 59.324 / -29.814，不混作单季。融资与客户预付款调整后的单季净投入$25.493B不是FCF；客户预付款已在经营现金流中，不能重复扣除。12月14日披露、15日核验。<a href="https://s23.q4cdn.com/440135859/files/content_files/Q227_Form8K_Exhibit99-1_Earnings_Release_Tables.pdf#page=7">官方第6—7页现金表</a>',
       Alphabet: '2026Q3实际：FCF -$9.1B（经营现金42.3减Capex51.4）；TTM +$19.7B。10月28日披露，11月24日核验。<a href="https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/default.aspx">官方原文</a>',
       Amazon: '2026Q3实际：FCF -$33.456B（经营现金42.422减PP&E77.259加处置/补贴1.381）；非全年预测。10月29日披露。<a href="https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/">官方原表</a>',
       Meta: '2026Q3实际：FCF -$2.120B（经营现金32.786减PP&E33.942减融资租赁本金0.964）；非全年预测。10月21日披露。<a href="https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx">官方调节表</a>'

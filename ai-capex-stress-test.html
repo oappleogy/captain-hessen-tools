@@ -96,7 +96,7 @@ const COMPANIES = [
     ],
     spvAmount: 38, equityIssuance: 20, buybackCut: "已转为净增发股票，ATM $20B",
     fundingSources: { cashFlow: 10, cash: 5, debt: 45, spv: 25, equity: 15, buybackRedirect: 0 },
-    keyRisk: "FCF恶化至-$24.7B(TTM)！Barclays警告现金可能11月耗尽，评级展望已转负面，股价自高点跌57%",
+    keyRisk: "旧TTM FCF/评级/股价及11月耗尽推断未重估，不能当现状。12月14日披露FY27Q2 FCF -$24.418B；11月底现金及等价物$33.884B（不含受限现金）。建设仍耗现金，但不能继续断言11月现金耗尽；此处数值模型保留历史参数。",
     debtToOCF: 5.32, capexToOCF2026: 2.13, fcfAfterCapex2026: -26.5,
   },
 ];
@@ -333,7 +333,7 @@ function App() {
           <div style={{ color: "#475569", fontSize: 11, lineHeight: 1.7 }}>
             1. Q1单季五家合计capex <b style={{color:"#dc2626"}}>$112B</b>，全年指引上调至$760B(含涨价因素$25B+)<br/>
             2. Amazon TTM FCF暴跌<b style={{color:"#dc2626"}}>95%</b>至仅$1.2B，Alphabet Q1 FCF下降47%<br/>
-            3. Oracle FCF恶化至<b style={{color:"#dc2626"}}>-$24.7B</b>(TTM)，Barclays警告现金可能11月耗尽<br/>
+            3. Oracle FY27Q2实际FCF <b style={{color:"#dc2626"}}>-$24.418B</b>，11月底现金及等价物$33.884B；含受限现金合计$36.456B，不可全算可用资金。<a href="https://s23.q4cdn.com/440135859/files/content_files/Q227_Form8K_Exhibit99-1_Earnings_Release_Tables.pdf#page=5">官方第5—7页</a>。12月14日披露季度已完成$20B股权/票据融资为毛额，非经营收入；“资金覆盖至FY30”是公司判断且排除旧债再融资，非保证。<a href="https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/">公告</a>。12月15日核验；原11月耗尽推断不再作当前事实，下面压力模型未重算。<br/>
             4. MSFT总债务从$72B翻倍至<b style={{color:"#dc2626"}}>$125B</b>，capex指引从$148B暴涨至$190B
           </div>
         </div>

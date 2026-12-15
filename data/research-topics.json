@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "inventory_checked_at": "2026-12-14",
+  "inventory_checked_at": "2026-12-15",
   "timezone": "Asia/Shanghai",
   "rules": [
     "巡检日期不等于研究更新日期；数据观察期不等于公告日期。",
@@ -400,7 +400,7 @@
       ],
       "cadence": "weekly",
       "baseline_as_of": "2026-09-30",
-      "last_checked": "2026-12-14",
+      "last_checked": "2026-12-15",
       "last_research_update": "2026-12-02",
       "next_due": "2026-10-14",
       "review_state": "partial",
@@ -755,6 +755,11 @@
               "url": "https://san.hibor.com.cn/hytop.html"
             }
           ]
+        },
+        {
+          "date": "2026-12-15",
+          "result": "研报增量检索未取得可核验的新结果，不能登记成功覆盖或“没有新报告”。11月29日至12月15日增量覆盖仍未完成；公开AI制药定向检索不能代替完整关键词、公司、分页及全文核验。未新增已读全文，不改变六家24项、原观察期、估值或正文布局。",
+          "sources": []
         }
       ]
     },
@@ -766,7 +771,7 @@
       ],
       "cadence": "weekly",
       "baseline_as_of": "2026-09-24",
-      "last_checked": "2026-12-14",
+      "last_checked": "2026-12-15",
       "last_research_update": "2026-11-03",
       "next_due": "2026-11-06",
       "review_state": "partial",
@@ -942,6 +947,11 @@
         {
           "date": "2026-12-14",
           "result": "原页及JSON HTTP200，但仍W46、asOf11月13日23:59CST；未取得后续完整周产物，原研究日及11月6日积压不动。不代跑或重复创建任务。"
+        },
+        {
+          "date": "2026-12-15",
+          "result": "线上仍W46/asOf 2026-11-13 23:59CST，未取得新完整周产物；不把HTTP200或本次巡检当恢复，不改旧评分和截止，不重复任务。",
+          "sources": []
         }
       ]
     },
@@ -1083,8 +1093,8 @@
       ],
       "cadence": "quarterly",
       "baseline_as_of": "2026-06-24",
-      "last_checked": "2026-12-08",
-      "last_research_update": "2026-12-08",
+      "last_checked": "2026-12-15",
+      "last_research_update": "2026-12-15",
       "next_due": "2026-10-09",
       "review_state": "partial",
       "owner": "专题维护",
@@ -1322,6 +1332,26 @@
               "date": "2026-10-28"
             }
           ]
+        },
+        {
+          "date": "2026-12-15",
+          "title": "GEV原档案补具名订单的入账与交付边界",
+          "body": "12月7日NLH三台LM6000VELOX公告脚注为Q1入账，计划2029交付、投运后约150MW；12月9日Shin Oita三台7F.04脚注为Q2入账，计划2030—2032交付、总出力最高735MW非净增。增强设备需求证据，但不能计为12月新订单或当季收入，也非已确认AI订单。价格、现金、取消条款、验收和利润仍缺；Q3原值及其他九行不变。",
+          "source_period": "2026Q1/Q2订单入账；12月公告；2029及2030—2032计划",
+          "event_date": "2026Q1/Q2；签约具体日未披露",
+          "announced_on": "2026-12-07/09",
+          "sources": [
+            {
+              "title": "NLH项目公告正文及财务脚注：Q1入账、2029计划交付",
+              "url": "https://www.gevernova.com/news/press-releases/ge-vernova-contract-support-reliable-electricity-supply-newfoundland",
+              "date": "2026-12-07"
+            },
+            {
+              "title": "Shin Oita公告正文及财务脚注：Q2入账、2030—2032计划交付",
+              "url": "https://www.gevernova.com/news/press-releases/ge-vernova-modernize-shin-oita-power-station-advanced-gas-turbine-technology-japan",
+              "date": "2026-12-09"
+            }
+          ]
         }
       ],
       "checks": [
@@ -1408,6 +1438,22 @@
               "date": "2026-10-28"
             }
           ]
+        },
+        {
+          "date": "2026-12-15",
+          "result": "12月7日NLH三台LM6000VELOX公告脚注为Q1入账，计划2029交付、投运后约150MW；12月9日Shin Oita三台7F.04脚注为Q2入账，计划2030—2032交付、总出力最高735MW非净增。增强设备需求证据，但不能计为12月新订单或当季收入，也非已确认AI订单。价格、现金、取消条款、验收和利润仍缺；Q3原值及其他九行不变。",
+          "sources": [
+            {
+              "title": "NLH项目公告正文及财务脚注：Q1入账、2029计划交付",
+              "url": "https://www.gevernova.com/news/press-releases/ge-vernova-contract-support-reliable-electricity-supply-newfoundland",
+              "date": "2026-12-07"
+            },
+            {
+              "title": "Shin Oita公告正文及财务脚注：Q2入账、2030—2032计划交付",
+              "url": "https://www.gevernova.com/news/press-releases/ge-vernova-modernize-shin-oita-power-station-advanced-gas-turbine-technology-japan",
+              "date": "2026-12-09"
+            }
+          ]
         }
       ]
     },
@@ -1419,7 +1465,7 @@
       ],
       "cadence": "monthly",
       "baseline_as_of": "2026-05",
-      "last_checked": "2026-12-12",
+      "last_checked": "2026-12-15",
       "last_research_update": "2026-12-12",
       "next_due": "2026-11-11",
       "review_state": "partial",
@@ -1587,6 +1633,17 @@
               "url": "https://investor.tsmc.com/english/monthly-revenue/2026"
             }
           ]
+        },
+        {
+          "date": "2026-12-15",
+          "result": "官方十一月公告复核：营收约5619.1亿新台币、同比+63.5%/环比-4.3%，1—11月累计约50475.2亿、+45.3%，与12月12日原字段一致。月表直连403，新闻中心原文可读；非十二月实值，不推导CoWoS月产能/配额/良率，本轮未完成全部工厂核验。",
+          "sources": [
+            {
+              "title": "TSMC十一月正式营收公告",
+              "url": "https://pr.tsmc.com/english/news/3361",
+              "date": "2026-12-10"
+            }
+          ]
         }
       ]
     },
@@ -1599,7 +1656,7 @@
       ],
       "cadence": "quarterly",
       "baseline_as_of": "2026-05",
-      "last_checked": "2026-12-08",
+      "last_checked": "2026-12-15",
       "last_research_update": "2026-11-23",
       "next_due": "2026-10-13",
       "review_state": "partial",
@@ -1787,6 +1844,16 @@
               "url": "https://data.sec.gov/submissions/CIK0002045724.json"
             }
           ]
+        },
+        {
+          "date": "2026-12-15",
+          "result": "SEC submissions本次成功读取，recent中最新13F仍11月16日申报、观察期9月30日，未列更新的13F-HR/A。保留已核Q3的23行及非期权/Call分口径；本轮未重读全部历史明细，Q1/Q2完整比对缺口不清零。",
+          "sources": [
+            {
+              "title": "SEC SA Capital申报清单，读取recent表",
+              "url": "https://data.sec.gov/submissions/CIK0002045724.json"
+            }
+          ]
         }
       ]
     },
@@ -1798,7 +1865,7 @@
       ],
       "cadence": "daily",
       "baseline_as_of": "2026-10-08",
-      "last_checked": "2026-12-14",
+      "last_checked": "2026-12-15",
       "last_research_update": null,
       "next_due": "2026-10-09",
       "review_state": "pipeline",
@@ -1913,6 +1980,11 @@
         {
           "date": "2026-12-14",
           "result": "生成12月14日01:20UTC、累计观察12月13日10:43UTC，official_30d仍stale_fallback；仅核独立产物及来源状态，未重审真实购买和交易清洗，不改变研究日。"
+        },
+        {
+          "date": "2026-12-15",
+          "result": "独立产物生成12月15日01:20:08UTC，累计观察12月14日14:05:41UTC；official_30d仍stale_fallback，不将生成日视作所有交易窗口同日，不补造收入/采用样本。",
+          "sources": []
         }
       ]
     },
@@ -1925,7 +1997,7 @@
       ],
       "cadence": "daily",
       "baseline_as_of": "2026-10-08",
-      "last_checked": "2026-12-14",
+      "last_checked": "2026-12-15",
       "last_research_update": null,
       "next_due": "2026-12-13",
       "review_state": "pipeline",
@@ -2072,6 +2144,11 @@
         {
           "date": "2026-12-14",
           "result": "原页与独立JSON HTTP200并匹配当前主分支，但as_of及last_checked_at仍12月12日07:22:33UTC；尚未取得13—14日完成产物，不将可达当新一期成功，原12月13日next_due不推进。不重复任务或代发消息。"
+        },
+        {
+          "date": "2026-12-15",
+          "result": "线上产物as_of及last_checked_at仍12月12日（07:22:33UTC），本轮未取得13—15日新完成产物；HTTP可达不是研究更新成功。保留12月13日截止与可见逾期，不重复创建任务或跨聊天发消息。",
+          "sources": []
         }
       ]
     },
@@ -2353,8 +2430,8 @@
       ],
       "cadence": "quarterly",
       "baseline_as_of": "2026-04",
-      "last_checked": "2026-12-08",
-      "last_research_update": "2026-11-24",
+      "last_checked": "2026-12-15",
+      "last_research_update": "2026-12-15",
       "next_due": "2026-10-13",
       "review_state": "partial",
       "owner": "专题维护",
@@ -2464,6 +2541,26 @@
               "date": "2026-10-21"
             }
           ]
+        },
+        {
+          "date": "2026-12-15",
+          "title": "纠正Oracle无替代客户与现金耗尽的绝对推断",
+          "body": "原Oracle节点回填FY26收入67.357B、FY27Q2 FCF -24.418B。Q2 IaaS已确认10.037B，非纯AI；新云合同42B涉及Google/Meta等，削弱“无替代客户”，RPO638B不是收入。11月底现金及等价物33.884B、不含受限现金；季度股权/票据融资毛额20B。现金压力仍在，但旧11月耗尽推断不再作现状。资金覆盖至FY30为公司判断且排除旧债再融资；原情景、评级及模型未重算。",
+          "source_period": "FY26收入；FY27Q2截至11月30日及季度融资；未来资金判断另列",
+          "event_date": "2026-11-30",
+          "announced_on": "2026-12-14",
+          "sources": [
+            {
+              "title": "Oracle公告正文：合同、融资及未来指引",
+              "url": "https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/",
+              "date": "2026-12-14"
+            },
+            {
+              "title": "Oracle财务原表第1、5—8页；第7页图像复核",
+              "url": "https://s23.q4cdn.com/440135859/files/content_files/Q227_Form8K_Exhibit99-1_Earnings_Release_Tables.pdf",
+              "date": "2026-12-14"
+            }
+          ]
         }
       ],
       "checks": [
@@ -2530,6 +2627,22 @@
               "date": "2026-10-28"
             }
           ]
+        },
+        {
+          "date": "2026-12-15",
+          "result": "原Oracle节点回填FY26收入67.357B、FY27Q2 FCF -24.418B。Q2 IaaS已确认10.037B，非纯AI；新云合同42B涉及Google/Meta等，削弱“无替代客户”，RPO638B不是收入。11月底现金及等价物33.884B、不含受限现金；季度股权/票据融资毛额20B。现金压力仍在，但旧11月耗尽推断不再作现状。资金覆盖至FY30为公司判断且排除旧债再融资；原情景、评级及模型未重算。",
+          "sources": [
+            {
+              "title": "Oracle公告正文：合同、融资及未来指引",
+              "url": "https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/",
+              "date": "2026-12-14"
+            },
+            {
+              "title": "Oracle财务原表第1、5—8页；第7页图像复核",
+              "url": "https://s23.q4cdn.com/440135859/files/content_files/Q227_Form8K_Exhibit99-1_Earnings_Release_Tables.pdf",
+              "date": "2026-12-14"
+            }
+          ]
         }
       ]
     },
@@ -2541,8 +2654,8 @@
       ],
       "cadence": "quarterly",
       "baseline_as_of": "2026-03",
-      "last_checked": "2026-12-08",
-      "last_research_update": "2026-11-24",
+      "last_checked": "2026-12-15",
+      "last_research_update": "2026-12-15",
       "next_due": "2026-10-13",
       "review_state": "partial",
       "owner": "专题维护",
@@ -2671,6 +2784,26 @@
               "date": "2026-10-21"
             }
           ]
+        },
+        {
+          "date": "2026-12-15",
+          "title": "Oracle原年度图及现金卡回填实际，财年与单季分开",
+          "body": "原Oracle FY26资本支出50B/FCF -12B估计回填官方实际55.663B/-23.686B（截至5月31日）；旧估计保留说明。最新FY27Q2（9—11月）经营现金6.407B、Capex30.825B、FCF -24.418B；融资/预付款调整后净投入25.493B不是FCF。增强建设现金压力证据，不证明AI单独亏损；FY27 90—95B Capex仍为指引，不能覆盖FY26。其余旧模型、合计及发债快照未重估。",
+          "source_period": "FY26全年；FY27Q2截至2026-11-30；FY27指引为未来",
+          "event_date": "2026-11-30",
+          "announced_on": "2026-12-14",
+          "sources": [
+            {
+              "title": "Oracle公告正文：合同、融资及未来指引",
+              "url": "https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/",
+              "date": "2026-12-14"
+            },
+            {
+              "title": "Oracle财务原表第1、5—8页；第7页图像复核",
+              "url": "https://s23.q4cdn.com/440135859/files/content_files/Q227_Form8K_Exhibit99-1_Earnings_Release_Tables.pdf",
+              "date": "2026-12-14"
+            }
+          ]
         }
       ],
       "checks": [
@@ -2735,6 +2868,22 @@
               "title": "Alphabet Q3官方法说财务段",
               "url": "https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/default.aspx",
               "date": "2026-10-28"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-15",
+          "result": "原Oracle FY26资本支出50B/FCF -12B估计回填官方实际55.663B/-23.686B（截至5月31日）；旧估计保留说明。最新FY27Q2（9—11月）经营现金6.407B、Capex30.825B、FCF -24.418B；融资/预付款调整后净投入25.493B不是FCF。增强建设现金压力证据，不证明AI单独亏损；FY27 90—95B Capex仍为指引，不能覆盖FY26。其余旧模型、合计及发债快照未重估。",
+          "sources": [
+            {
+              "title": "Oracle公告正文：合同、融资及未来指引",
+              "url": "https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/",
+              "date": "2026-12-14"
+            },
+            {
+              "title": "Oracle财务原表第1、5—8页；第7页图像复核",
+              "url": "https://s23.q4cdn.com/440135859/files/content_files/Q227_Form8K_Exhibit99-1_Earnings_Release_Tables.pdf",
+              "date": "2026-12-14"
             }
           ]
         }
@@ -3062,8 +3211,8 @@
       ],
       "cadence": "weekly",
       "baseline_as_of": "2026-04",
-      "last_checked": "2026-12-08",
-      "last_research_update": "2026-12-08",
+      "last_checked": "2026-12-15",
+      "last_research_update": "2026-12-15",
       "next_due": "2026-10-13",
       "review_state": "partial",
       "owner": "专题维护",
@@ -3139,6 +3288,31 @@
               "date": "2026-12-07"
             }
           ]
+        },
+        {
+          "date": "2026-12-15",
+          "title": "原库存与燃料预测行更新，不改停产模型",
+          "body": "发电用LNG库存219万吨、截至12月6日，较前周+10万吨；METI 12月9日公布，由JOGMEC 14日转述，原METI PDF本轮403，未称已读原图。OCCTO 11日预计12—18日/19—25日各区块余力率至少11%/19%；12月26日至2月11日严寒最低4737百万kWh。库存回升与预测削弱马上缺电推断，但采购/天气/停机可改变结果；不同窗口不硬算环比，未推导企业库存天数或停工概率。",
+          "source_period": "库存2026-12-06；预测2026-12-12至2027-02-11，非今日实测",
+          "event_date": "2026-12-06",
+          "announced_on": "2026-12-09；12-11预测/12-14转述",
+          "sources": [
+            {
+              "title": "JOGMEC周报：转述METI 12月9日库存，非原库存图",
+              "url": "https://journal.jogmec.go.jp/oilgas/nglng/index.html",
+              "date": "2026-12-14"
+            },
+            {
+              "title": "OCCTO两周燃料余力率原图",
+              "url": "https://www.occto.or.jp/assets/institution/shiji/261113_jukyukakunin.html/261211_kWh_kanri.pdf",
+              "date": "2026-12-11"
+            },
+            {
+              "title": "OCCTO四页燃料预测和定义，原图第1页",
+              "url": "https://www.occto.or.jp/assets/institution/shiji/261113_jukyukakunin.html/261211_kWh.pdf",
+              "date": "2026-12-11"
+            }
+          ]
         }
       ],
       "checks": [
@@ -3198,6 +3372,27 @@
               "date": "2026-12-07"
             }
           ]
+        },
+        {
+          "date": "2026-12-15",
+          "result": "发电用LNG库存219万吨、截至12月6日，较前周+10万吨；METI 12月9日公布，由JOGMEC 14日转述，原METI PDF本轮403，未称已读原图。OCCTO 11日预计12—18日/19—25日各区块余力率至少11%/19%；12月26日至2月11日严寒最低4737百万kWh。库存回升与预测削弱马上缺电推断，但采购/天气/停机可改变结果；不同窗口不硬算环比，未推导企业库存天数或停工概率。",
+          "sources": [
+            {
+              "title": "JOGMEC周报：转述METI 12月9日库存，非原库存图",
+              "url": "https://journal.jogmec.go.jp/oilgas/nglng/index.html",
+              "date": "2026-12-14"
+            },
+            {
+              "title": "OCCTO两周燃料余力率原图",
+              "url": "https://www.occto.or.jp/assets/institution/shiji/261113_jukyukakunin.html/261211_kWh_kanri.pdf",
+              "date": "2026-12-11"
+            },
+            {
+              "title": "OCCTO四页燃料预测和定义，原图第1页",
+              "url": "https://www.occto.or.jp/assets/institution/shiji/261113_jukyukakunin.html/261211_kWh.pdf",
+              "date": "2026-12-11"
+            }
+          ]
         }
       ]
     },
@@ -3209,7 +3404,7 @@
       ],
       "cadence": "monthly",
       "baseline_as_of": "2026-06-11",
-      "last_checked": "2026-12-14",
+      "last_checked": "2026-12-15",
       "last_research_update": "2026-12-12",
       "next_due": "2026-11-13",
       "review_state": "partial",
@@ -3565,6 +3760,16 @@
           "sources": [
             {
               "title": "NOAA周海温原表，最新可见02DEC2026",
+              "url": "https://www.cpc.ncep.noaa.gov/data/indices/wksst9120.for"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-15",
+          "result": "线上外层12月15日、discussion_as_of仍12月10日。NOAA周表本轮读取最新09DEC2026 N34=3.6，与独立管线已回填值一致；ONI SON2.73、SOI30天至12月6日-8.9、MEI ON2.63保留各自窗口。本轮未重取全部序列，不把外层日期当全指标当日观测，研究日不变。",
+          "sources": [
+            {
+              "title": "NOAA周度SST原序列",
               "url": "https://www.cpc.ncep.noaa.gov/data/indices/wksst9120.for"
             }
           ]
@@ -4061,7 +4266,7 @@
       ],
       "cadence": "daily",
       "baseline_as_of": "2026-10-08",
-      "last_checked": "2026-12-14",
+      "last_checked": "2026-12-15",
       "last_research_update": null,
       "next_due": "2026-10-09",
       "review_state": "pipeline",
@@ -4184,6 +4389,11 @@
         {
           "date": "2026-12-14",
           "result": "生成12月14日00:15UTC，PX等行情/库存仍12月11日；PX库存0未独立核实为真零。石油子字段另标12月13日，不能代表今日实盘或完整月报。"
+        },
+        {
+          "date": "2026-12-15",
+          "result": "独立产物生成12月15日00:15:45UTC，主要价格和库存观察期12月14日；PX库存0未独立证实是真零。健康日志成功不等于专题周期研究已完成，研究日/原截止不变。",
+          "sources": []
         }
       ]
     },

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-12",
-  "last_checked_at": "2026-12-12T07:22:33.267608+00:00",
+  "as_of": "2026-12-15",
+  "last_checked_at": "2026-12-15T02:51:44.908316+00:00",
   "coverage_note": "首轮公开证据基线；持续扩展，不代表穷尽全市场。成熟度是研究归类，不是认证或投资评级。",
   "summary": "通信与接入已有可用组件；跨组织信任、任务交付和支付后的责任闭环，是判断基础设施成色的关键。",
   "layers": [
@@ -31,7 +31,7 @@
       "title": "开发与执行",
       "question": "如何构建、委派和运行任务",
       "assessment": "已有多框架接入",
-      "gap": "接入文档不等于跨厂商生产任务可靠完成。"
+      "gap": "Oracle等已有接入资料，但身份校验配置、跨厂商互操作及生产可靠性仍需验证。"
     },
     {
       "id": "network",
@@ -52,7 +52,7 @@
       "title": "支付与授权",
       "question": "如何在预算内付款和收款",
       "assessment": "协议与产品并行",
-      "gap": "撤销授权、失败补偿、网络费和真实需求是重点。"
+      "gap": "分账与结算恢复工具在补齐；收款方限制、撤销、网络费及真实需求仍需实测。"
     },
     {
       "id": "commerce",
@@ -436,19 +436,20 @@
       "stage": "规范已发布",
       "capability": "通过 HTTP 402 请求付费访问数字服务。",
       "source": "https://x402.org/",
-      "gap": "官方CHANGELOG列明批量结算签名修复版本：TS EVM/Go 2.32.0、Python 2.29.0；公告字段仍为空，实际部署、真实损失及跨SDK实测待查。 Go退款重试修复依赖PendingStore；空配置保留旧行为，TTL与并发边界待实测。",
+      "gap": "官方CHANGELOG列明批量结算签名修复版本：TS EVM/Go 2.32.0、Python 2.29.0；公告字段仍为空，实际部署、真实损失及跨SDK实测待查。 Go退款重试修复依赖PendingStore；空配置保留旧行为，TTL与并发边界待实测。 SVM日志2.33列多方分账与丢响应后结算恢复，2.34加强委托调用者绑定并支持优先费配置；日志未标日期，包发布、部署和实测待查。有效分账默认接受，收款方限制需应用配置。",
       "scope": "核心",
       "related": [
         "coinbase",
         "nevermined"
       ],
-      "checked_at": "2026-12-01",
+      "checked_at": "2026-12-15",
       "adoption": "历史官网统计不等于真实Agent需求；11月6日官网读取未见旧交易面板，当前规模仍待独立核验。基金会成员不等于付费客户。",
       "participant": "x402 Foundation / Linux Foundation；Coinbase贡献协议",
       "extension_source": "https://github.com/google-agentic-commerce/a2a-x402/blob/main/spec/v0.2/spec.md",
       "governance_source": "https://x402.org/linux-foundation-announces-operational-launch-of-x402-foundation-to-standardize-internet-native-payments-for-ai-agents-and-applications/",
       "security_source": "https://github.com/x402-foundation/x402/security/advisories/GHSA-5cgh-j82v-jvrj",
-      "refund_source": "https://github.com/x402-foundation/x402/pull/4357"
+      "refund_source": "https://github.com/x402-foundation/x402/pull/4357",
+      "svm_source": "https://raw.githubusercontent.com/x402-foundation/x402/main/typescript/packages/mechanisms/svm/CHANGELOG.md"
     },
     {
       "id": "coinbase",
@@ -1048,6 +1049,20 @@
       "related": [],
       "adoption": "11月19日厂商披露消费者真实交易与新加坡企业试点；非独立审计。",
       "gap": "交易实际发生日、商户、金额、开放范围、费率和退款争议未披露；不等同国内支付宝或AMP全面互通。"
+    },
+    {
+      "id": "oracle-select-ai",
+      "name": "Oracle Select AI for Python",
+      "participant": "Oracle",
+      "layer": "runtime",
+      "stage": "官方接入文档",
+      "scope": "扩展",
+      "capability": "1.5.0提供可选A2A服务，将数据库Agent团队暴露给其他助手；支持1.0/v0.3 JSON-RPC。",
+      "source": "https://oracle.github.io/python-select-ai/release_notes.html",
+      "checked_at": "2026-12-15",
+      "related": [],
+      "adoption": "已核验官方文档，未取得客户生产采用证据。",
+      "gap": "发布日期未知；需Python3.11及以上与数据库权限。require-oauth仅要求令牌并划分所有者范围，签名和声明须由可信上游校验；费用、跨厂商实测与采用待查。"
     }
   ],
   "events": [
@@ -1740,10 +1755,27 @@
       "name": "Oracle Select AI for Python",
       "layer": "runtime",
       "source": "https://oracle.github.io/python-select-ai/release_notes.html",
-      "question": "检索发现1.5.0 A2A接入线索；正文、版本兼容、准入和真实采用待核验，暂不计项目。"
+      "question": "1.5.0官方接入文档已核验并计入项目；继续查发布日期、上游鉴权部署、互操作、费用和客户采用。"
+    },
+    {
+      "name": "x402 SVM分账与结算恢复",
+      "layer": "payment",
+      "source": "https://raw.githubusercontent.com/x402-foundation/x402/main/typescript/packages/mechanisms/svm/CHANGELOG.md",
+      "question": "逐项验证2.33/2.34包内容、调用者绑定、收款方过滤、结算状态读取配置和网络费；未确认发布日期及实际部署，不当作今日发布或已证实损失。"
+    },
+    {
+      "name": "AgentPay402 MCP",
+      "layer": "payment",
+      "source": "https://theagenteconomy.si/tools/payment-rail-picker?control=limit&status=live",
+      "question": "第三方目录新线索；查厂商原文、逐笔审批与限额、准入费用和真实采用。未经核验，不计项目。"
     }
   ],
   "checks": [
+    {
+      "date": "2026-12-15",
+      "status": "部分核验与续检",
+      "note": "接续12月13—14日未完成发布的证据检查；上次成功12月12日。回看近7天检索，核验Oracle1.5.0接入及x402 SVM2.33/2.34日志，发布日期和生产采用未确认，不新增当日发布事件。新增AgentPay402待核验线索。其他协议、SDK、中国生态和支付队列未全量覆盖，不等于没有变化。"
+    },
     {
       "date": "2026-12-12",
       "status": "部分核验与续检",
@@ -2017,7 +2049,7 @@
       "now": "已有开发平台接入，以及让普通程序联系助手的官方命令行工具；国内 Java 生态也提供接入文档。",
       "status": "已有搭建工具",
       "gap": "能接上不等于每件事都办成；一个环节失败，其他安排可能也要跟着改。",
-      "next": "需要真实案例证明：跨公司办事稳定，失败也能妥善收尾。",
+      "next": "需要真实案例证明：跨公司办事稳定，失败也能妥善收尾。 数据库助手已有接入资料，但验身份仍需部署方正确配置。",
       "projects": [
         "adk",
         "microsoft",
@@ -2027,7 +2059,8 @@
         "a2a-cli",
         "agentscope",
         "spring-alibaba",
-        "a2a-go"
+        "a2a-go",
+        "oracle-select-ai"
       ]
     },
     {
@@ -2052,7 +2085,7 @@
       "now": "已有机票付款出票及预先授权购买咖啡的真实交易披露；企业限额采购数字服务已有试点。普遍开放与售后仍待验证。",
       "status": "已有授权和付款方案",
       "gap": "预算怎么算、授权怎么撤回、失败会不会重复扣款，仍需逐项验证。",
-      "next": "像给代付卡设规则：需要实测单笔与累计预算、收款方限制、撤销延迟，以及管理员能否改掉限制。 退款超时要先查原交易再重试；Go工具已有修复，但配置、过期与并发边界还需实测。",
+      "next": "像给代付卡设规则：需要实测单笔与累计预算、收款方限制、撤销延迟，以及管理员能否改掉限制。 退款超时要先查原交易再重试；Go工具已有修复，但配置、过期与并发边界还需实测。 一笔钱分给多个收款方时，还要核对每个收款人是否在授权范围内；有分账功能不代表已替用户设好限制。",
       "projects": [
         "ap2",
         "x402",
@@ -2227,7 +2260,7 @@
       "model": "按成功处理笔数或交易额；另有网络等费用",
       "judgment": "可量化单价，规模待证明",
       "moat": "可靠结算、合规接入、风控与分发",
-      "evidence": "Coinbase 2026-03-11 公告：每月前 1,000 笔免费，之后 $0.001 / 笔（该 facilitator 服务口径）；Circle 2026-04-29 的免逐笔 gas 描述不等于零总费用，最低付款金额不作收费单价，完整费用待核验。 2026-11-03核验Coinbase Q3财报第14页：CDP TPV排除x402，不能代表Agent支付量，更不是Agent收入或利润。 P2Flux文档（2026-11-04核验）：逐笔结算收max(1%, $0.003)，预付批量模式3%；模式口径不同，不能当作行业统一费率。 Alchemy AgentPay价目（2026-11-08核验）：Growth每月$20含2万请求，超量$1.50/千请求；Free仅测试资金100请求/月。请求不等于成功交易，此处不是支付网络等全部费用或净收入。 2026-11-13核验PayAI：按网络每笔消耗积分，1美元=1000积分，首次1000积分免费；网络gas加价每日更新，不按金额抽成。动态单价表未加载，不能套用单一费率估收入。 2026-11-23核验Stripe机器支付：卡最低0.50美元，稳定币最低0.01 USDC；MPP会话可按更小增量计费但最低结算0.01 USDC。这是金额门槛，不是服务费率。 11月24日补核MPP会话：不足一分结算尾数会被舍弃，应区分计量收入与实际入账；示例单价不是平台统一费率。 批量结算凭证验证通过不等于已入账；本轮安全公告未披露实际损失金额。 AWS文档另列Marketplace报价通过AWS账单支付的路径；账单金额不等于平台收入，费率与退款待查。 2026-12-03核验AWS：支付编排API无额外收费，处理费由PSP收取；微支付按CDP/Privy钱包操作收费，其他云能力另计。未把示例价格当统一费率。 12月6日补核Krungthai银行账户概念验证，公告未披露费率或分成，不能据此推算收入。 Antom11月19日交易与试点公告未披露费率、分成或规模，不能据此推算收入。",
+      "evidence": "Coinbase 2026-03-11 公告：每月前 1,000 笔免费，之后 $0.001 / 笔（该 facilitator 服务口径）；Circle 2026-04-29 的免逐笔 gas 描述不等于零总费用，最低付款金额不作收费单价，完整费用待核验。 2026-11-03核验Coinbase Q3财报第14页：CDP TPV排除x402，不能代表Agent支付量，更不是Agent收入或利润。 P2Flux文档（2026-11-04核验）：逐笔结算收max(1%, $0.003)，预付批量模式3%；模式口径不同，不能当作行业统一费率。 Alchemy AgentPay价目（2026-11-08核验）：Growth每月$20含2万请求，超量$1.50/千请求；Free仅测试资金100请求/月。请求不等于成功交易，此处不是支付网络等全部费用或净收入。 2026-11-13核验PayAI：按网络每笔消耗积分，1美元=1000积分，首次1000积分免费；网络gas加价每日更新，不按金额抽成。动态单价表未加载，不能套用单一费率估收入。 2026-11-23核验Stripe机器支付：卡最低0.50美元，稳定币最低0.01 USDC；MPP会话可按更小增量计费但最低结算0.01 USDC。这是金额门槛，不是服务费率。 11月24日补核MPP会话：不足一分结算尾数会被舍弃，应区分计量收入与实际入账；示例单价不是平台统一费率。 批量结算凭证验证通过不等于已入账；本轮安全公告未披露实际损失金额。 AWS文档另列Marketplace报价通过AWS账单支付的路径；账单金额不等于平台收入，费率与退款待查。 2026-12-03核验AWS：支付编排API无额外收费，处理费由PSP收取；微支付按CDP/Privy钱包操作收费，其他云能力另计。未把示例价格当统一费率。 12月6日补核Krungthai银行账户概念验证，公告未披露费率或分成，不能据此推算收入。 Antom11月19日交易与试点公告未披露费率、分成或规模，不能据此推算收入。 2026-12-15核验x402 SVM日志：分账能力不证明抽成比例或收入；优先费可配置不是完整服务报价。",
       "source": "https://www.coinbase.com/developer-platform/discover/launches/x402facilitator-polygon",
       "checked_at": "2026-10-08",
       "evidence_source": "https://investor.coinbase.com/files/content_files/Q3_26-Earnings-Deck.pdf",

@@ -400,8 +400,8 @@
       ],
       "cadence": "weekly",
       "baseline_as_of": "2026-09-30",
-      "last_checked": "2026-12-15",
-      "last_research_update": "2026-12-02",
+      "last_checked": "2026-12-16",
+      "last_research_update": "2026-12-16",
       "next_due": "2026-10-14",
       "review_state": "partial",
       "owner": "专题维护",
@@ -655,6 +655,36 @@
           ],
           "event_date": null,
           "announced_on": null
+        },
+        {
+          "date": "2026-12-16",
+          "title": "AI实际收入、复购频次与现金调节回填原档案",
+          "body": "Twist FY26 AI收入5,910万美元强化需求证据；金斯瑞比较频次不等于复购率；Ginkgo现金消耗附录补齐但不等于CFO减资本开支；CRL模型采购成本下降限制全球统一猴价上涨外推。公开研报的审批年份仍是预测；原六家分组、估值及未核字段不变。",
+          "source_period": "H1/FY26/Q3/9M分别保留；公告11月4/5/12日；12月11日研报、14日上架",
+          "event_date": null,
+          "announced_on": null,
+          "sources": [
+            {
+              "title": "Twist官方演示",
+              "url": "https://investors.twistbioscience.com/static-files/ddcededd-ea1f-4def-bde7-c5241d316506",
+              "date": "2026-11-12"
+            },
+            {
+              "title": "Ginkgo现金附录",
+              "url": "https://s28.q4cdn.com/823357996/files/doc_events/2026/Nov/05/Q3-2026-Earnings-Slides.pdf",
+              "date": "2026-11-05"
+            },
+            {
+              "title": "金斯瑞频次表述",
+              "url": "https://www.genscript.com.cn/genscript-biotech-and-tencent-health-enter-into-a-strategic-partnership-for-aidd.html",
+              "date": "2026-11-12"
+            },
+            {
+              "title": "CRL季度原文",
+              "url": "https://ir.criver.com/news-releases/news-release-details/charles-river-laboratories-announces-third-quarter-2026-results",
+              "date": "2026-11-04"
+            }
+          ]
         }
       ],
       "checks": [
@@ -760,6 +790,10 @@
           "date": "2026-12-15",
           "result": "研报增量检索未取得可核验的新结果，不能登记成功覆盖或“没有新报告”。11月29日至12月15日增量覆盖仍未完成；公开AI制药定向检索不能代替完整关键词、公司、分页及全文核验。未新增已读全文，不改变六家24项、原观察期、估值或正文布局。",
           "sources": []
+        },
+        {
+          "date": "2026-12-16",
+          "result": "四家原档案补指定证据，六家24项维持，Evotec/Eurofins只指定检查且原研究日不变。金元公开研报37页全文读并追溯Twist/Roche/Revvity，公开短视频只读描述。会员终端本轮两次未取得可见窗口，11月29日至12月16日增量及11月9日起全关键词/公司/分页覆盖未完成，不记会员成功游标。FDA仍草案，临床登记更新仍10月13日、无结果。没有全面填平订单/复购/利润/现金缺口，next_due保持。"
         }
       ]
     },
@@ -771,7 +805,7 @@
       ],
       "cadence": "weekly",
       "baseline_as_of": "2026-09-24",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-16",
       "last_research_update": "2026-11-03",
       "next_due": "2026-11-06",
       "review_state": "partial",
@@ -952,6 +986,10 @@
           "date": "2026-12-15",
           "result": "线上仍W46/asOf 2026-11-13 23:59CST，未取得新完整周产物；不把HTTP200或本次巡检当恢复，不改旧评分和截止，不重复任务。",
           "sources": []
+        },
+        {
+          "date": "2026-12-16",
+          "result": "独立周报可访问，内部仍W46/asOf 11月13日23:59 CST，未取得新周完整产物；不据可达判定已恢复，原研究日与逾期保留。"
         }
       ]
     },
@@ -1865,7 +1903,7 @@
       ],
       "cadence": "daily",
       "baseline_as_of": "2026-10-08",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-16",
       "last_research_update": null,
       "next_due": "2026-10-09",
       "review_state": "pipeline",
@@ -1985,6 +2023,10 @@
           "date": "2026-12-15",
           "result": "独立产物生成12月15日01:20:08UTC，累计观察12月14日14:05:41UTC；official_30d仍stale_fallback，不将生成日视作所有交易窗口同日，不补造收入/采用样本。",
           "sources": []
+        },
+        {
+          "date": "2026-12-16",
+          "result": "线上文件生成12月16日01:20:09UTC，累计观察12月15日15:55:03UTC；生成时间不是链上交易发生日，official_30d仍需按自身stale_fallback状态阅读，不改模型。"
         }
       ]
     },
@@ -1997,7 +2039,7 @@
       ],
       "cadence": "daily",
       "baseline_as_of": "2026-10-08",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-16",
       "last_research_update": null,
       "next_due": "2026-12-13",
       "review_state": "pipeline",
@@ -2155,6 +2197,10 @@
               "date": "2026-12-15"
             }
           ]
+        },
+        {
+          "date": "2026-12-16",
+          "result": "线上独立产物as_of 12月15日、last_checked_at 2026-12-15T02:51:44.908316+00:00，仍为部分核验与续检；已发布不等于全部采用/事件验证完成。不重复建立任务或改其数据/研究日。"
         }
       ]
     },
@@ -2924,8 +2970,8 @@
       ],
       "cadence": "daily",
       "baseline_as_of": "2026-10-08",
-      "last_checked": "2026-12-02",
-      "last_research_update": "2026-11-04",
+      "last_checked": "2026-12-16",
+      "last_research_update": "2026-12-16",
       "next_due": "2026-10-09",
       "review_state": "partial",
       "owner": "既有日报管线 + 专题核验",
@@ -3000,6 +3046,26 @@
               "title": "UK AISI：受控网安评估中的对齐失效调查",
               "url": "https://www.aisi.gov.uk/blog/investigating-alignment-failures-in-aisis-incident",
               "date": "网页未标发布日期；与10月23日分析互引"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-16",
+          "title": "开放模型窗口获新评估，原长期差距判断弱化",
+          "body": "12月8日AISI原文：公开API版Kimi K3.1 Pro在DL完成3/10，关闭系统防护的Mythos 5为2/10；DL Advanced的Kimi为1/10、Mythos最佳完成21/23步，ZE两者均0/12。发布间隔约4.5个月，削弱旧12—18个月估计，但防护设置不同、小样本且无主动防守，不能称全面追平或现实攻击成功率。 12月1日AISI：关闭系统防护的GPT-6.2 Astra在ZE完成12/12，GPT-6 Astra完成的11次均成功，另一次基础设施中断。初始内部权限因配置错误高于原设计；没有主动防守/云环境，不能当生产入侵率或付费收入。",
+          "source_period": "AISI 12月1日及8日公布；具体测试发生日未单列",
+          "event_date": null,
+          "announced_on": null,
+          "sources": [
+            {
+              "title": "AISI Kimi/Mythos对照",
+              "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+              "date": "2026-12-08"
+            },
+            {
+              "title": "AISI Astra/ZE评估",
+              "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+              "date": "2026-12-01"
             }
           ]
         }
@@ -3096,6 +3162,10 @@
         {
           "date": "2026-12-02",
           "result": "周三复读AISI事件调查原文，未新增生产成功率、独立修复闭环或付费收入证据；原研究日和评分不动。日频时间线文件生成成功不等于内层事件已逐条核验。"
+        },
+        {
+          "date": "2026-12-16",
+          "result": "已读AISI两篇12月主文，未读完整技术附件；原开放模型追踪线回填对比条件和反证。日频时间线生成12月16日，内层最新事件仍10月26日，不能代表全量恢复；旧评分/默认入口不变。"
         }
       ]
     },
@@ -3410,7 +3480,7 @@
       ],
       "cadence": "monthly",
       "baseline_as_of": "2026-06-11",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-16",
       "last_research_update": "2026-12-12",
       "next_due": "2026-11-13",
       "review_state": "partial",
@@ -3779,6 +3849,10 @@
               "url": "https://www.cpc.ncep.noaa.gov/data/indices/wksst9120.for"
             }
           ]
+        },
+        {
+          "date": "2026-12-16",
+          "result": "只核线上内层日期：生成12月15日，discussion 12月10日；ONI SON2.73、周N34 09DEC3.6、SOI30天至12月6日-8.9、MEI ON2.63分开。未重取全部原序列，不将外层时间当新气候证据。"
         }
       ]
     },
@@ -4005,8 +4079,8 @@
       ],
       "cadence": "daily",
       "baseline_as_of": "2026-10-08",
-      "last_checked": "2026-12-02",
-      "last_research_update": "2026-12-02",
+      "last_checked": "2026-12-16",
+      "last_research_update": "2026-12-16",
       "next_due": "2026-10-09",
       "review_state": "partial",
       "owner": "既有日报管线 + 专题核验",
@@ -4065,6 +4139,26 @@
           ],
           "event_date": "2026-09-30",
           "announced_on": "2026-11-04"
+        },
+        {
+          "date": "2026-12-16",
+          "title": "ARCC季度资产质量回填原违约追踪线",
+          "body": "ARCC九月底NAV每股$19.31（六月$19.35）；非应计成本2.4%/$711m、公允值1.4%/$426m，六月为2.4%/$708m及1.4%/$405m。比例持平不代表金额下降。Q3 GAAP NII每股$0.46，低于当季宣告及应付分红$0.48；净债务/权益1.06倍（六月1.12倍）。NII不是现金流，非应计存量不是季度违约率；净值小降和杠杆下降并存，不能外推整个私贷市场。",
+          "source_period": "Q3 2026、余额9月30日；10月27日公告",
+          "event_date": "2026-09-30",
+          "announced_on": "2026-10-27",
+          "sources": [
+            {
+              "title": "ARCC官方Q3演示",
+              "url": "https://arcc.ares.com/media/document/cc2486d7-1623-4d8f-a3f7-5c6d7044fae7/assets/ARCC_Q3-2026_Earnings_Presentation_FINAL.pdf?disposition=inline",
+              "date": "2026-10-27"
+            },
+            {
+              "title": "ARCC SEC附件",
+              "url": "https://www.sec.gov/Archives/edgar/data/1287750/000162828026067382/arccq3-2026exhibit991.htm",
+              "date": "2026-10-27"
+            }
+          ]
         }
       ],
       "checks": [
@@ -4159,6 +4253,10 @@
         {
           "date": "2026-12-02",
           "result": "已读OBDC摘要、财务表、非应计及流动性说明，未称10-Q/电话会全文已读。自动新闻文件12月2日，内部最新事件仍10月23日；不是新闻全量恢复。原五条追踪线、默认tab与评分不改，其他BDC未补齐。"
+        },
+        {
+          "date": "2026-12-16",
+          "result": "ARCC官方演示相关财务/非应计页及SEC附件已读，非完整10-Q/电话会。原违约线保留OBDC并回填ARCC，不更改旧评分或其余历史行业值；其他BDC/非上市基金仍待。"
         }
       ]
     },
@@ -4272,7 +4370,7 @@
       ],
       "cadence": "daily",
       "baseline_as_of": "2026-10-08",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-16",
       "last_research_update": null,
       "next_due": "2026-10-09",
       "review_state": "pipeline",
@@ -4400,6 +4498,10 @@
           "date": "2026-12-15",
           "result": "独立产物生成12月15日00:15:45UTC，主要价格和库存观察期12月14日；PX库存0未独立证实是真零。健康日志成功不等于专题周期研究已完成，研究日/原截止不变。",
           "sources": []
+        },
+        {
+          "date": "2026-12-16",
+          "result": "日频产物已生成，主要价格/库存观察仍12月15日；PX库存0没有独立核实为真零，不更换缺失样本或刷新月度数据观察期。"
         }
       ]
     },
@@ -4900,7 +5002,7 @@
       ],
       "cadence": "weekly",
       "baseline_as_of": "2026-06-17",
-      "last_checked": "2026-12-06",
+      "last_checked": "2026-12-16",
       "last_research_update": "2026-12-06",
       "next_due": "2026-10-14",
       "review_state": "partial",
@@ -5004,6 +5106,10 @@
         {
           "date": "2026-12-06",
           "result": "原PI/CPI卡与文字同步历史监管反证；其余供应商、材料最新成交/良率未全核，10月14日积压与旧分组保持。"
+        },
+        {
+          "date": "2026-12-16",
+          "result": "周三检查上交所公告/路演入口及12月9日媒体线索；路演只取得页面外壳，未读公司问答，不能把试产/送样/未来光通信合作转述当已验收订单。12月16日会议计划不当表决完成。原12月6日已核融资/监管事实、价格/良率/归属收入缺口与next_due保留。"
         }
       ]
     },
@@ -5015,7 +5121,7 @@
       ],
       "cadence": "quarterly",
       "baseline_as_of": "2026-06-17",
-      "last_checked": "2026-12-06",
+      "last_checked": "2026-12-16",
       "last_research_update": "2026-12-06",
       "next_due": "2026-10-14",
       "review_state": "partial",
@@ -5145,6 +5251,10 @@
         {
           "date": "2026-12-06",
           "result": "预案及监管原文已原位回填；只完成指定证据范围。客户验收、TGV分拆收入、良率、利用率及融资后续未补齐，10月14日积压保持。"
+        },
+        {
+          "date": "2026-12-16",
+          "result": "周三检查上交所公告/路演入口及12月9日媒体线索；路演只取得页面外壳，未读公司问答，不能把试产/送样/未来光通信合作转述当已验收订单。12月16日会议计划不当表决完成。原12月6日已核融资/监管事实、价格/良率/归属收入缺口与next_due保留。"
         }
       ]
     },

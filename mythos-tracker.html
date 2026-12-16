@@ -476,7 +476,7 @@ function renderLines(lines) {
           </div>
         </div>
         <div class="line-body">
-          <div class="line-desc">${escapeHtml(line.desc)}</div>
+          <div class="line-desc">${line.id === 'oss-window' ? '<strong>开放模型窗口核验 · 2026-12-16</strong><br/>'+escapeHtml("12月8日AISI原文：公开API版Kimi K3.1 Pro在DL完成3/10，关闭系统防护的Mythos 5为2/10；DL Advanced的Kimi为1/10、Mythos最佳完成21/23步，ZE两者均0/12。发布间隔约4.5个月，削弱旧12—18个月估计，但防护设置不同、小样本且无主动防守，不能称全面追平或现实攻击成功率。")+'<br/><a href="https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges" target="_blank" rel="noopener noreferrer">AISI 12月8日评估主文</a><br/>'+escapeHtml("12月1日AISI：关闭系统防护的GPT-6.2 Astra在ZE完成12/12，GPT-6 Astra完成的11次均成功，另一次基础设施中断。初始内部权限因配置错误高于原设计；没有主动防守/云环境，不能当生产入侵率或付费收入。")+'<br/><a href="https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date" target="_blank" rel="noopener noreferrer">AISI 12月1日评估主文</a><br/>发生日未单列；读取两篇网页主文，未读全部技术附件。下列为原历史判断，非今日预测：<br/><br/>' : ''}${escapeHtml(line.desc)}</div>
           <div class="signals-title">关键信号</div>
           ${signals}
         </div>

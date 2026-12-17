@@ -1,14 +1,14 @@
 {
-  "timestamp": "2026-12-17T07:32:02",
-  "data_as_of": "2026-12-16",
-  "data_lag_days": 1,
+  "timestamp": "2026-12-17T21:04:32",
+  "data_as_of": "2026-12-17",
+  "data_lag_days": 0,
   "system_state": {
-    "state": "STRESSED_MILD",
-    "label": "轻度承压",
-    "color": "#eab308",
-    "level": 2,
-    "score": 0.333,
-    "action": "系统轻度承压。建议仓位≤50%（趋势↑），增加对冲，缩短持仓周期。"
+    "state": "STABLE",
+    "label": "系统稳定",
+    "color": "#22c55e",
+    "level": 1,
+    "score": 0.5,
+    "action": "系统健康。建议仓位≤55%（趋势↑），增加对冲，缩短持仓周期。"
   },
   "regime_label": "STABLE",
   "red_count": 0,
@@ -16,7 +16,7 @@
     "R": "green",
     "I": "green",
     "F": "yellow",
-    "C": "yellow",
+    "C": "green",
     "N": "yellow",
     "T": "yellow"
   },
@@ -33,7 +33,7 @@
     },
     "I": {
       "name": "I｜制度",
-      "score": 0.36,
+      "score": 0.33,
       "state": "▲",
       "light": "green",
       "note": "政策路径清晰，制度运行稳定",
@@ -43,43 +43,43 @@
     },
     "F": {
       "name": "F｜反馈",
-      "score": -0.2,
+      "score": -0.14,
       "state": "►",
       "light": "yellow",
       "note": "情绪混合，反馈方向尚未确认",
       "confidence": "★★★",
       "name_cn": "情绪反馈",
-      "status": "stressed"
+      "status": "neutral"
     },
     "C": {
       "name": "C｜协调",
-      "score": 0.12,
-      "state": "►",
-      "light": "yellow",
-      "note": "部分信号出现分化，协调性下降",
-      "confidence": "★★★",
+      "score": 0.62,
+      "state": "▲",
+      "light": "green",
+      "note": "各维度信号一致，系统协调运行",
+      "confidence": "⚠",
       "name_cn": "市场协调",
       "status": "healthy"
     },
     "N": {
       "name": "N｜叙事",
-      "score": -0.2,
+      "score": 0.24,
       "state": "►",
       "light": "yellow",
       "note": "叙事出现分化或转向迹象",
       "confidence": "★★",
       "name_cn": "叙事共识",
-      "status": "neutral"
+      "status": "healthy"
     },
     "T": {
       "name": "T｜技术失配",
-      "score": 0.29,
+      "score": -0.03,
       "state": "►",
       "light": "yellow",
       "note": "技术-制度出现摩擦，部分行业承压",
       "confidence": "★★",
       "name_cn": "技术动能",
-      "status": "healthy"
+      "status": "neutral"
     }
   },
   "attractor": {
@@ -125,15 +125,12 @@
       }
     ],
     "moving_toward": "黄金",
-    "safety_margin": 0.433,
+    "safety_margin": 0.6,
     "early_warning": "无"
   },
   "extremes": {
-    "count": 2,
-    "categories": [
-      "VIX恐慌指数=23.8 (历史91%分位)",
-      "Nasdaq波动率(VXN)=30.5 (历史94%分位)"
-    ]
+    "count": 0,
+    "categories": []
   },
   "opportunities": [],
   "contradiction": {
@@ -148,11 +145,11 @@
     "china": "外部恐慌会传导过来，短期继续压制情绪。但国内政策空间仍在。如果美股再跌一波带动A股联动下跌，反而可能是国产替代和内需方向的买入机会。"
   },
   "key_metrics": {
-    "extreme_count": 2,
+    "extreme_count": 0,
     "vix": {
-      "value": 23.8,
-      "percentile": 91,
-      "desc": "市场恐惧情绪极端，过去三年罕见"
+      "value": 21.9,
+      "percentile": 87,
+      "desc": "市场恐惧情绪偏高"
     },
     "credit_spread": {
       "value": 3.91,

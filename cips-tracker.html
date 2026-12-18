@@ -62,6 +62,7 @@ const dailyAvg = [
   {y:"26 Aug",dailyVol:923.86,dailyTxn:37677},
   {y:"26 Sep",dailyVol:982.15,dailyTxn:37611},
   {y:"26 Oct",dailyVol:890.96,dailyTxn:35097},
+  {y:"26 Nov",dailyVol:1282.87,dailyTxn:41669},
 ];
 
 const regionDist = [
@@ -102,7 +103,7 @@ function Tab0() {
     {label:"直接参与者",value:"194+",sub:"截至2026.4",color:N},
     {label:"间接参与者",value:"1,600+",sub:"覆盖121国",color:"#2e6b9e"},
     {label:"辐射机构",value:"5,000+",sub:"189国/地区",color:"#4a90c4"},
-    {label:"2025年处理额",value:"180万亿¥",sub:"历史年度值未复核；2026年10月20.492万亿元 / 807,230笔，1—10月约182.8万亿元",color:R},
+    {label:"2025年处理额",value:"180万亿¥",sub:"历史年度值未复核；2026年11月26.94026万亿元 / 875,049笔，1—11月约209.7万亿元 / 857.1万笔",color:R},
   ];
   return <div>
     <div style={{display:"grid",gridTemplateColumns:"1fr 1fr",gap:8,marginBottom:12}}>
@@ -179,7 +180,7 @@ function Tab1() {
   return <div>
     <div style={{background:"white",borderRadius:10,padding:14,marginBottom:12,boxShadow:"0 2px 12px rgba(26,58,92,0.08)"}}>
       <h3 style={{color:N,fontSize:13,fontWeight:700,margin:"0 0 2px"}}>年处理金额（万亿元）</h3>
-      <p style={{color:"#8ba3b8",fontSize:9,margin:"0 0 8px"}}>2021—25原年度数据与CAGR约40%保留历史口径，本轮未复算；不与2026年1—10月累计直接同比。</p>
+      <p style={{color:"#8ba3b8",fontSize:9,margin:"0 0 8px"}}>2021—25原年度数据与CAGR约40%保留历史口径，本轮未复算；不与2026年1—11月累计直接同比。</p>
       <ResponsiveContainer width="100%" height={200}>
         <BarChart data={volData} margin={{top:5,right:10,left:0,bottom:5}}>
           <CartesianGrid strokeDasharray="3 3" stroke="#e8eff7"/>
@@ -195,7 +196,7 @@ function Tab1() {
 
     <div style={{background:"white",borderRadius:10,padding:14,marginBottom:12,boxShadow:"0 2px 12px rgba(26,58,92,0.08)"}}>
       <h3 style={{color:N,fontSize:13,fontWeight:700,margin:"0 0 2px"}}>日均处理金额（十亿元）</h3>
-      <p style={{color:"#8ba3b8",fontSize:9,margin:"0 0 8px"}}>2026.10日均8,909.6亿元，较9月-9.28%；两月均23个工作日。图中890.96十亿元=8,909.6亿元。2021—25原历史段未复核，不用于本次跨期增幅。</p>
+      <p style={{color:"#8ba3b8",fontSize:9,margin:"0 0 8px"}}>2026.11日均12,828.7亿元（图中1,282.87十亿元）、41,669笔，21个工作日；较10月日均8,909.6亿元增加约44.0%。前期比较保留：10月较9月-9.28%，两月均23个工作日。工作日与总量不同，不把月总额变化当日均变化。2021—25原历史段未复核，不用于本次跨期增幅；CIPS总量不能识别石油用途或推断人民币全球份额。</p>
       <ResponsiveContainer width="100%" height={200}>
         <AreaChart data={dailyAvg} margin={{top:5,right:10,left:0,bottom:5}}>
           <defs><linearGradient id="gC" x1="0" y1="0" x2="0" y2="1">
@@ -458,7 +459,7 @@ function App() {
     <div style={{padding:12}}>
       {tab===0&&<Tab0/>}{tab===1&&<Tab1/>}{tab===2&&<Tab2/>}{tab===3&&<Tab3/>}{tab===4&&<Tab4/>}
     </div>
-    <div style={{textAlign:"center",padding:"12px 0 20px",fontSize:10,color:"#a0b4c4"}}>黑森船长 · basealpha.ai<br/>运营数据观察期：2026年1—10月；核验：2026-11-28。<a href="https://www.cips.com.cn/kjjqgs/articleFileDir/2025-12/05/c1ed77e02af749fb87cfb17484f9efb6.pdf" target="_blank" rel="noopener noreferrer">CIPS官方中文原表</a> · <a href="https://www.cips.com.cn/kjjqgs/cipsfw/" target="_blank" rel="noopener noreferrer">当年统计入口</a>。首次公告日未标明，PDF路径年份不是观察期。其余年度、参与者、美元对比及制度叙述沿用原历史口径，未完成全表复核；CIPS处理额不是SWIFT货币份额。</div>
+    <div style={{textAlign:"center",padding:"12px 0 20px",fontSize:10,color:"#a0b4c4"}}>黑森船长 · basealpha.ai<br/>运营数据观察期：2026年1—11月；核验：2026-12-18。<a href="https://www.cips.com.cn/kjjqgs/articleFileDir/2025-12/05/c1ed77e02af749fb87cfb17484f9efb6.pdf" target="_blank" rel="noopener noreferrer">CIPS官方中文原表</a> · <a href="https://www.cips.com.cn/kjjqgs/cipsfw/" target="_blank" rel="noopener noreferrer">当年统计入口</a>。首次公告日未标明，PDF路径年份不是观察期。其余年度、参与者、美元对比及制度叙述沿用原历史口径，未完成全表复核；CIPS处理额不是SWIFT货币份额。</div>
   </div>;
 }
 

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-17",
-  "last_checked_at": "2026-12-17T06:24:00.920221+00:00",
+  "as_of": "2026-12-18",
+  "last_checked_at": "2026-12-18T00:57:55.175531+00:00",
   "coverage_note": "首轮公开证据基线；持续扩展，不代表穷尽全市场。成熟度是研究归类，不是认证或投资评级。",
   "summary": "通信与接入已有可用组件；跨组织信任、任务交付和支付后的责任闭环，是判断基础设施成色的关键。",
   "layers": [
@@ -1092,9 +1092,45 @@
       "related": [],
       "adoption": "官方release已核验；未独立核验宿主覆盖或客户生产采用。",
       "gap": "扩展SDK版本不等于MCP核心规范版本；视图恢复不代表订单、授权或支付状态已恢复，跨宿主兼容和收费待核验。"
+    },
+    {
+      "id": "mastercard-hosted-checkout",
+      "name": "Mastercard Hosted Checkout for agents",
+      "participant": "Mastercard Merchant Cloud",
+      "layer": "commerce",
+      "stage": "厂商能力公告",
+      "scope": "扩展",
+      "capability": "12月14日介绍托管结账页的ARIA可访问性与WebMCP动作接口，帮助兼容助手操作支付页面。",
+      "source": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/hosted-checkout-for-agents.html",
+      "checked_at": "2026-12-18",
+      "related": [],
+      "adoption": "厂商称既有Hosted Checkout商户无需重建网站或新增集成；未核实逐地区上线、兼容助手名单及真实客户交易。",
+      "gap": "公告混合已增强与将提供措辞；不认定所有商户已启用。准入、费率、授权确认、退款争议及成功率待查，与AP4M分别记录。"
     }
   ],
   "events": [
+    {
+      "id": "mastercard-hosted-checkout-20261214",
+      "date": "2026-12-14",
+      "announcement_date": "2026-12-14",
+      "observed_at": "2026-12-18",
+      "type": "产品能力公告",
+      "title": "Mastercard介绍面向Agent的托管结账增强",
+      "summary": "通过ARIA属性及WebMCP动作帮助兼容助手操作托管结账页；实际开放范围待查。",
+      "impact": "有望减少填表和按钮识别错误；不证明支付授权、退款和端到端购买都已解决。",
+      "source": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/hosted-checkout-for-agents.html",
+      "projects": [
+        "mastercard-hosted-checkout"
+      ],
+      "notify": false,
+      "reader_title": "助手替你结账时，更容易找到该填的框和按钮",
+      "reader_summary": "万事达介绍了托管收银页改进，让兼容助手更容易操作；哪些商家已启用还需核实。",
+      "reader_impact": "操作步骤可能减少，但仍要核对授权、实际扣款与售后。",
+      "evidence_type": "厂商官方文章",
+      "before": "面向人工操作的托管收银页",
+      "after": "宣布Agent可访问性与WebMCP增强，部署覆盖未核验",
+      "next_step": "查商户启用、兼容助手、费率、真实交易与退款。"
+    },
     {
       "id": "mcp-apps-220-20261216",
       "date": "2026-12-16",
@@ -1831,9 +1867,26 @@
       "layer": "runtime",
       "source": "https://github.com/modelcontextprotocol/ext-apps/releases/tag/v2.2.0",
       "question": "核验2.2.0视图保存、入口及显示模式的宿主实现、隔离与实际采用；不是MCP核心协议升级。"
+    },
+    {
+      "name": "Mastercard Hosted Checkout开放与采用",
+      "layer": "commerce",
+      "source": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/hosted-checkout-for-agents.html",
+      "question": "核验开放地区、商户启用、WebMCP兼容、费用、授权确认和售后；公告不等于全面GA。"
+    },
+    {
+      "name": "x402退款承诺提案4731",
+      "layer": "commerce",
+      "source": "https://github.com/x402-foundation/x402/issues/4731",
+      "question": "12月14日社区issue，非已采纳规范。签名退款承诺无托管或资金担保；跟踪采纳、付款绑定、版本固定与独立实现，不把承诺当保证退款。"
     }
   ],
   "checks": [
+    {
+      "date": "2026-12-18",
+      "status": "部分核验",
+      "note": "对照12月17日公开检查及16日底稿，回看近7天；核验Mastercard12月14日托管结账公告和x402退款承诺issue4731。Page首次网络失败后恢复，补17日记录。其余协议、中国生态及队列未全量覆盖；公告不当全面开放，提案不当担保。"
+    },
     {
       "date": "2026-12-17",
       "status": "部分核验；底稿同步失败",
@@ -2191,7 +2244,7 @@
       "now": "已经有结账、计费和结算方案，试图把助手办事接到商家的业务里。",
       "status": "部分环节已有方案",
       "gap": "付款回执不等于办事完成；例如Alchemy文档明确先结算再调用服务，后端失败仍有回执，自动退款尚未核验。跨商户取消、退款与责任划分仍需逐项验证。 AWS Marketplace此类订单退款仍需卖家批准并在账单调整，不是付款后自动保证退款。",
-      "next": "要看到完整订单从下单到售后的长期运行记录。 AgentPay402这类工具能帮助检查付款与取回数据，但平台条款不保证交付，仍需查商户补发与退款。",
+      "next": "要看到完整订单从下单到售后的长期运行记录。 AgentPay402这类工具能帮助检查付款与取回数据，但平台条款不保证交付，仍需查商户补发与退款。 新的退款承诺提案只说明卖家答应什么，并未预留赔付资金；还需看实际退款履约。",
       "projects": [
         "ucp",
         "acp-commerce",
@@ -2200,7 +2253,8 @@
         "stripe-machine",
         "adyen-agentic",
         "0x-agent-payments",
-        "metaplex-x402"
+        "metaplex-x402",
+        "mastercard-hosted-checkout"
       ]
     }
   ],
@@ -2357,7 +2411,7 @@
       "model": "订阅、计费结算服务或交易服务费",
       "judgment": "靠近订单，但责任成本也高",
       "moat": "商户关系、履约、退款对账能力",
-      "evidence": "AMP 厂商披露交易保障方向；尚未核验合同条款与实际赔付。净收入、退款成本和留存数据仍待补。 Stripe 2026-10-16 文档说明可通过 API/后台退款；不证明自动争议处理或退款成本。 2026-10-21 补核 Adyen 商户接入指南；分析：对接现有订单系统有助留存商户，仍缺 Agentic 专门费率与净收入证据。 0x 官方文档（2026-10-22核验）标价每次报价/价格API请求 $0.01，x402为USDC、MPP为USDC.e；仅API访问单价，不是兑换总成本、收入或利润。 11月7日补核BILL/Billtrust试点：执行已批准发票付款，收费、退款成本与交易规模未披露；平台总客户/交易量不作为试点规模。 2026-11-09核验支付宝基础网页收款退款文档：请求成功不等于退款成功，重试需保持退款请求号；Agent订单适用性与售后成本未核验。 2026-11-17核验Apify实验性预付令牌：最低1美元，14天到期、余额不退；这是预付门槛，不是单次运行价格或利润。 11月28日补核航班案例：航空公司仍为商户；各参与方分成、费率和净收入未披露。",
+      "evidence": "AMP 厂商披露交易保障方向；尚未核验合同条款与实际赔付。净收入、退款成本和留存数据仍待补。 Stripe 2026-10-16 文档说明可通过 API/后台退款；不证明自动争议处理或退款成本。 2026-10-21 补核 Adyen 商户接入指南；分析：对接现有订单系统有助留存商户，仍缺 Agentic 专门费率与净收入证据。 0x 官方文档（2026-10-22核验）标价每次报价/价格API请求 $0.01，x402为USDC、MPP为USDC.e；仅API访问单价，不是兑换总成本、收入或利润。 11月7日补核BILL/Billtrust试点：执行已批准发票付款，收费、退款成本与交易规模未披露；平台总客户/交易量不作为试点规模。 2026-11-09核验支付宝基础网页收款退款文档：请求成功不等于退款成功，重试需保持退款请求号；Agent订单适用性与售后成本未核验。 2026-11-17核验Apify实验性预付令牌：最低1美元，14天到期、余额不退；这是预付门槛，不是单次运行价格或利润。 11月28日补核航班案例：航空公司仍为商户；各参与方分成、费率和净收入未披露。 2026-12-18核验Mastercard托管结账公告：无新增集成不等于免费，未披露本功能单价及可归属收入。",
       "source": "https://docs.0x.org/docs/introduction/develop-with-ai/autonomous-agent-payments",
       "checked_at": "2026-10-22",
       "pilot_source": "https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.22856.html",

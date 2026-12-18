@@ -1,49 +1,50 @@
 {
-  "asOf": "2026-11-13 23:59 CST",
-  "week": "2026-W46",
-  "totalScore": 81,
-  "verdict": {"title":"海外采用升温，硬件盈利待验证","detail":"最新完整 OpenRouter 周 DeepSeek 请求份额升至31.8%，Qwen小升、Z.ai回落；HF同仓快照分化。国内周频负载、国产卡订单、验收与推理收入仍不可审计。"},
-  "scores": {"domestic":35,"adoption":33,"social":13},
+  "asOf": "2026-12-18 23:59 CST",
+  "week": "2026-W51",
+  "totalScore": 84,
+  "verdict": {"title":"海外采用偏强，硬件盈利待验证","detail":"最新完整 OpenRouter 周 DeepSeek 31.8%、Qwen 5.9%、Z.ai 7.9%；HF 四仓分化。国内周频负载、国产卡验收和推理收入仍不可审计。"},
+  "scores": {"domestic":35,"adoption":34,"social":15},
   "narrativeMetrics": [
-    {"label":"叙事再生产率 Rₙ","value":"观测 0.33（2/6）","note":"本周去重合格作者2、上期6；单平台且覆盖不足，不能视作热度下降","tone":"neutral"},
+    {"label":"叙事再生产率 Rₙ","value":"观测 2.00（4/2）","note":"去重作者4、上期2；仅 Reddit 单平台，不能视为稳态扩散","tone":"neutral"},
     {"label":"叙事半衰期","value":"无法计算","note":"缺逐日去重强度及统一发布峰值","tone":"neutral"},
     {"label":"跨圈层扩散","value":"3 / 6 层","note":"开发者、开源部署者、普通用户有行为；企业生产验证缺失","tone":"gold"},
-    {"label":"载体多样性","value":"2 作者｜1 平台｜1 语言","note":"仅 Reddit 英语；地区不足，X/TikTok/YouTube 样本缺失","tone":"red"},
-    {"label":"叙事变异率","value":"50%（1/2，观察值）","note":"一条任务测试、一条可靠性/部署反叙事；非总体估计","tone":"neutral"},
-    {"label":"行为转化率","value":"100%（2/2）","note":"均有真实任务、部署或工作流；不能代替芯片订单转化","tone":"blue"},
-    {"label":"反叙事强度","value":"50% 作者｜互动不可严算","note":"一名普通用户称 GLM 有随机错误；主题帖和评论不相加","tone":"red"}
+    {"label":"载体多样性","value":"4 作者｜1 平台｜1 语言","note":"仅 Reddit 英语；地区不足，X/TikTok/YouTube 样本缺失","tone":"red"},
+    {"label":"叙事变异率","value":"50%（2/4，观察值）","note":"转向效率与基准可信度；非总体估计","tone":"neutral"},
+    {"label":"行为转化率","value":"75%（3/4）","note":"三位有真实测试或部署；不能代替芯片订单转化","tone":"blue"},
+    {"label":"反叙事强度","value":"3/4 作者涉及负面主题","note":"效率、主观体验和基准可信度问题并存；互动不可严算","tone":"red"}
   ],
   "narratives": [
-    {"type":"positive","strength":95,"title":"DeepSeek 聚合 API 份额继续扩大","carrier":"OpenRouter → 开发者 API","evidence":"最新完整周 DeepSeek 请求份额31.8%（+6%）；V4.1 Flash 1017 为55.8T Token、-1%","risk":"只覆盖 OpenRouter，不能归因全球份额、收入或国产 GPU"},
-    {"type":"counter","strength":89,"title":"中国模型采用并非全面同向","carrier":"OpenRouter → 作者请求","evidence":"Z.ai份额7.4%（-38%），Qwen 5.7%（+2%）；GLM 5.3 Flash Token 12.0T（-20%）","risk":"模型/作者口径不能相加，单周波动不代表长期趋势"},
-    {"type":"positive","strength":79,"title":"国产模型昇腾工具链继续补齐","carrier":"开源框架 → 部署工具链","evidence":"vLLM-Ascend v0.32.0rc1 增加 MiniMax、Qwen、DeepSeek、GLM 的部署与KV缓存/量化路径；寒武纪H1披露行业商用部署","risk":"发布候选和适配不是客户验收、P99、利用率或收入"},
-    {"type":"counter","strength":85,"title":"HF 官方仓滚动下载分化","carrier":"HF → 开源开发者部署","evidence":"较11月6日：Kimi +2.4%、Qwen +6.5%，GLM -2.6%、DeepSeek V4 Pro -47.5%","risk":"滚动30日、不同仓与版本不可与 OpenRouter 直接比较或相加"},
+    {"type":"positive","strength":95,"title":"DeepSeek 聚合 API 份额仍居首","carrier":"OpenRouter → 开发者 API","evidence":"最新完整周 DeepSeek 请求份额31.8%（+6%）；V4.1 Flash 1017 30日352T Token、+63%","risk":"只覆盖 OpenRouter，不能归因全球份额、收入或国产 GPU"},
+    {"type":"positive","strength":84,"title":"Qwen 与 Z.ai 本周份额回升","carrier":"OpenRouter → 作者请求","evidence":"Qwen 5.9%（+29%），Z.ai 7.9%（+10%）","risk":"单周份额不能证明全平台或持续需求"},
+    {"type":"counter","strength":86,"title":"昇腾推理 RC 暴露稳定性问题","carrier":"开源框架 → 部署工具链","evidence":"vLLM-Ascend v0.34.0rc1 在 AOT 编译加推测解码组合下可启动失败，分支已修复","risk":"代码修复不是客户验收、P99、利用率或收入"},
+    {"type":"counter","strength":88,"title":"HF 官方仓下载显著分化","carrier":"HF → 开源开发者部署","evidence":"较11月13日：GLM +314.6%；Kimi -55.4%、DeepSeek -51.2%、Qwen -7.6%","risk":"滚动30日快照受窗口滚动影响，不能相加或与 OpenRouter 比较"},
     {"type":"counter","strength":93,"title":"推理盈利闭环仍缺关键数据","carrier":"模型采用 → 芯片收入","evidence":"本窗口无国产卡推理订单、验收、利用率、P99、ASP、毛利、回款或收入拆分的新增可审计披露","risk":"海外 API 与社区部署可由海外 GPU/云承接"}
   ],
   "hardSignals": [
-    {"value":"约500万亿 / 日","label":"国内日均 Token（2026年6月）","change":"历史结构性锚；本窗口无可比周度更新，无法环比","grade":"A","source":"中国信通院监测报告","url":"https://aihub.caict.ac.cn/docs/G9Ti6B1CNd3C"},
-    {"value":"31.8% / 7.4% / 5.7%","label":"OpenRouter 作者请求份额","change":"DeepSeek +6% / Z.ai -38% / Qwen +2%；完整周始于11月2日","grade":"A","source":"OpenRouter Rankings","url":"https://openrouter.ai/rankings/"},
-    {"value":"55.8T / 12.0T / 4.38T","label":"DeepSeek / GLM / Kimi OpenRouter Token","change":"DeepSeek -1% / GLM -20% / Kimi +24%；模型口径不可相加","grade":"A","source":"OpenRouter Rankings","url":"https://openrouter.ai/rankings/"},
-    {"value":"79.1万 / 31.6万","label":"Kimi / GLM HF 下载","change":"滚动30日较11月6日 +2.4% / -2.6%；非累计下载","grade":"A","source":"Hugging Face API","url":"https://huggingface.co/api/models/moonshotai/Kimi-K3"},
-    {"value":"7.8万 / 2.8万","label":"DeepSeek / Qwen HF 下载","change":"滚动30日较11月6日 -47.5% / +6.5%；非累计下载","grade":"A","source":"Hugging Face API","url":"https://huggingface.co/api/models/deepseek-ai/DeepSeek-V4-Pro-0813"},
-    {"value":"推理订单：未披露","label":"国产卡收入承接","change":"无新增订单、验收、利用率、P99、ASP、毛利、回款或推理专项收入证据","grade":"—","source":"本周公开披露核验","url":"https://static.cninfo.com.cn/finalpage/2026-08-08/1225464969.PDF"}
+    {"value":"约140万亿 / 日","label":"国内日均 Token（截至2026年3月）","change":"历史结构性锚；本窗口无可比周度更新，无法环比","grade":"A","source":"国家数据局口径（人民日报报道）","url":"https://paper.people.com.cn/rmrb/pc/attachement/202612/02/fdbe5f9a-9824-4689-bc98-e753cefeba96.pdf"},
+    {"value":"31.8% / 7.9% / 5.9%","label":"OpenRouter 作者请求份额","change":"DeepSeek +6% / Z.ai +10% / Qwen +29%；完整周始于12月7日","grade":"A","source":"OpenRouter Rankings","url":"https://openrouter.ai/rankings/"},
+    {"value":"352T / 54.1T / 23.6T","label":"DeepSeek / GLM / Kimi OpenRouter Token","change":"30日窗口：+63% / -4% / +99%；模型口径不可相加","grade":"A","source":"OpenRouter Rankings","url":"https://openrouter.ai/rankings/?view=month"},
+    {"value":"35.3万 / 131.0万","label":"Kimi / GLM HF 下载","change":"滚动30日较11月13日 -55.4% / +314.6%；非累计下载","grade":"A","source":"Hugging Face API","url":"https://huggingface.co/api/models/moonshotai/Kimi-K3"},
+    {"value":"3.8万 / 2.6万","label":"DeepSeek / Qwen HF 下载","change":"滚动30日较11月13日 -51.2% / -7.6%；非累计下载","grade":"A","source":"Hugging Face API","url":"https://huggingface.co/api/models/deepseek-ai/DeepSeek-V4-Pro-0813"},
+    {"value":"推理订单：未披露","label":"国产卡收入承接","change":"无新增订单、验收、利用率、P99、ASP、毛利、回款或推理专项收入证据","grade":"—","source":"本周公开披露核验","url":"https://static.cninfo.com.cn/finalpage/2026-12-11/1225722626.PDF"}
   ],
   "social": {
     "Reddit":[
-      {"tone":"positive","title":"Qwen3.8 真实 GitHub 任务测试","engagement":"独立开发者团队（准KOL）｜英语｜主题帖 +105","detail":"自报202个真实GitHub任务、13种少见语言；Qwen3.8解题率43%对Qwen3.6的17%，披露任务选择偏差。","url":"https://www.reddit.com/r/LocalLLaMA/comments/1xsorsx/we_tested_qwen36_27b_qwen38_27b_and_glm53_flash/"},
-      {"tone":"negative","title":"GLM-5.3 Flash 有可靠性反叙事","engagement":"普通用户｜英语｜主题帖 +16","detail":"OpenCode及其他托管商实测称有随机错误；评论同时有4×RTX 6000 Runpod优化工作流的正面体验，故不严算净互动。","url":"https://www.reddit.com/r/LocalLLaMA/comments/1xt6toe/glm53flash_mistakes/"}
+      {"tone":"positive","title":"四模型执行测试覆盖真实任务","engagement":"独立测评者（准KOL）｜英语｜主题帖 +31","detail":"803题、920实例与Docker执行；DeepSeek、Qwen、GLM均完成测试。","url":"https://www.reddit.com/r/LocalLLaMA/comments/1yi275f/deepseek_41_flash_vs_hy4_flash_vs_qwen_38_flash/"},
+      {"tone":"positive","title":"本地用户报告 DeepSeek 与 GLM 部署体验","engagement":"普通用户｜英语｜评论 +18","detail":"报告 Mac Studio 上 DeepSeek 工具/代码编辑约50–80 tok/s，并称 GLM 可用于多客户端服务。","url":"https://www.reddit.com/r/LocalLLaMA/comments/1ybp2ih/whats_your_favorite_local_model_of_2026/"},
+      {"tone":"negative","title":"效率与基准可信度构成反叙事","engagement":"英语｜+31 至 +502","detail":"独立实测中 Qwen/GLM 中位任务耗时更长、Token更高；另有用户质疑 DeepSeek 排名，不将互动相加。","url":"https://www.reddit.com/r/LocalLLaMA/comments/1yi275f/deepseek_41_flash_vs_hy4_flash_vs_qwen_38_flash/"}
     ],
     "YouTube":[{"tone":"neutral","title":"样本缺失","engagement":"未取得可稳定复核元数据","detail":"不使用视频搜索结果、标题或转述替代原生作者、互动与真实试用。","url":"https://www.youtube.com/"}],
     "X":[{"tone":"neutral","title":"样本缺失","engagement":"无法稳定读取原帖","detail":"不以搜索摘要、中文搬运或媒体转述替代海外原生作者。","url":"https://x.com/"}],
     "TikTok":[{"tone":"neutral","title":"样本缺失","engagement":"公开访问受限","detail":"不把无法访问解释为没有讨论，也不以搜索结果数替代热度。","url":"https://www.tiktok.com/"}],
     "GitHub":[
-      {"tone":"positive","title":"vLLM-Ascend 新增多模型推理路径","engagement":"原始发布代码｜v0.32.0rc1","detail":"MiniMax、Qwen、DeepSeek、GLM 覆盖量化、KV缓存及P/D部署；仍是候选版本，不等于生产验收。","url":"https://github.com/vllm-project/vllm-ascend/releases"},
-      {"tone":"negative","title":"统一部署与订单周度证据仍缺","engagement":"本周无新增可审计披露","detail":"适配不能替代客户验收、P99、利用率或推理收入。","url":"https://static.cninfo.com.cn/finalpage/2026-08-08/1225464969.PDF"}
+      {"tone":"positive","title":"vLLM-Ascend 继续维护发布","engagement":"原始项目｜12月 post release","detail":"项目 README 记录 v0.30.0.post2；属软件可达性，不等于生产验收。","url":"https://github.com/vllm-project/vllm-ascend"},
+      {"tone":"negative","title":"昇腾 RC 存在 AOT/推测解码组合问题","engagement":"原始 issue｜维护者说明","detail":"可导致后续启动失败，分支已修复；仍需正式版和生产 SLA 验证。","url":"https://github.com/vllm-project/vllm-ascend/issues/23465"}
     ]
   },
   "transmission":[
-    {"stage":"需求","status":"维持","score":89,"detail":"OpenRouter最新完整周中DeepSeek份额上行，历史Token规模锚仍有效；国内周频Token、API、利用率与Agent任务未刷新。","watch":"连续4周国内负载、峰时错误率与Agent任务量"},
-    {"stage":"国产替代","status":"商业验证","score":75,"detail":"寒武纪行业商用披露与vLLM-Ascend发布候选表明软件路径可达；没有独立客户验收、卡型占比、P99或利用率。","watch":"合同、客户验收、P99、利用率与国产卡实例占比"},
-    {"stage":"盈利兑现","status":"部分闭环","score":60,"detail":"本周推理专项订单、ASP、毛利及现金回款仍未闭环；海外流量可由非国产硬件承接。","watch":"推理订单、ASP、毛利、库存转销与经营现金流"}
+    {"stage":"需求","status":"维持","score":89,"detail":"OpenRouter 中国模型份额稳定偏强，Token 工厂已有付费使用；国内周频Token、API、利用率与Agent任务未刷新。","watch":"连续4周国内负载、峰时错误率与Agent任务量"},
+    {"stage":"国产替代","status":"商业验证","score":74,"detail":"vLLM-Ascend持续发布，且RC暴露待修稳定性问题；没有独立客户验收、卡型占比、P99或利用率。","watch":"合同、客户验收、P99、利用率与国产卡实例占比"},
+    {"stage":"盈利兑现","status":"部分闭环","score":60,"detail":"Token工厂称有付费客户但未量化；本周推理专项订单、ASP、毛利及现金回款仍未闭环。","watch":"推理订单、ASP、毛利、库存转销与经营现金流"}
   ]
 }

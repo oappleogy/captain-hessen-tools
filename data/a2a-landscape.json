@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-18",
-  "last_checked_at": "2026-12-18T00:57:55.175531+00:00",
+  "as_of": "2026-12-19",
+  "last_checked_at": "2026-12-19T02:39:44.567650+00:00",
   "coverage_note": "首轮公开证据基线；持续扩展，不代表穷尽全市场。成熟度是研究归类，不是认证或投资评级。",
   "summary": "通信与接入已有可用组件；跨组织信任、任务交付和支付后的责任闭环，是判断基础设施成色的关键。",
   "layers": [
@@ -52,7 +52,7 @@
       "title": "支付与授权",
       "question": "如何在预算内付款和收款",
       "assessment": "协议与产品并行",
-      "gap": "分账与结算恢复工具在补齐；收款方限制、撤销、网络费及真实需求仍需实测。"
+      "gap": "国内移动支付已有商户预下单到客户端付款及结果通知文档；准入、授权撤销、退款、完整费用与真实需求仍需核验。"
     },
     {
       "id": "commerce",
@@ -607,13 +607,13 @@
       "layer": "payment",
       "stage": "有接入文档",
       "participant": "支付宝（中国业务）",
-      "capability": "接口文档提供 alipay.trade.agent.pay，生成含商户信息的签名串，用于调起支付宝。",
-      "source": "https://aipay.alipay.com/docs/agent-pay/api-list/agent-pay.html",
-      "gap": "签名准备不等于扣款；基础网页收款退款文档要求同次退款重试保持请求号，code=10000不证明退款成功。Agent订单适用范围、准入与费率仍待核验。",
+      "capability": "移动智能体支付文档说明：商户APP预下单，平台获取签名串后唤起支付宝客户端推进支付；成功结果通过已配置的notify_url异步通知。",
+      "source": "https://aipay.alipay.com/docs/agent-pay/mobile-agent-pay.html",
+      "gap": "需签约智能体代理支付；当前只支持APP支付，其他收单产品需咨询申请，暂不支持沙箱调试。签名串不是扣款成功；授权撤销、退款适用性、费率及真实采用待查。",
       "related": [],
       "scope": "核心",
-      "checked_at": "2026-11-09",
-      "adoption": "本轮为公开文档或厂商披露；未独立核验生产规模",
+      "checked_at": "2026-12-19",
+      "adoption": "官方接入文档基线（页面12月17日更新）；未取得外部客户交易规模或独立采用证据。",
       "refund_source": "https://aipay.alipay.com/docs/vibe-pay/ai-web-app-payment-qianyi/api-list/alipay-trade-refund.html"
     },
     {
@@ -842,15 +842,15 @@
       "layer": "runtime",
       "stage": "有公开实现",
       "scope": "核心：Agent2Agent SDK",
-      "capability": "v2.7.0 校验输入类型和通信版本，改善错误响应、任务状态及时间记录，帮助开发者更明确地发现接入问题。",
-      "source": "https://github.com/a2aproject/a2a-go/releases/tag/v2.7.0",
-      "gap": "SDK版本不是协议版本；未执行跨厂商兼容测试，实际失败率及生产采用未知。",
+      "capability": "v2.9.0加入客户端/服务端插件与OAuth2登录、令牌附加和刷新支持；同时调整任务历史长度、推送能力检查和错误映射。",
+      "source": "https://github.com/a2aproject/a2a-go/releases/tag/v2.9.0",
+      "gap": "SDK版本不是协议版本；插件和登录支持不证明跨厂商即插即用，任务历史及推送行为变化需回归验证。",
       "related": [
         "a2a",
         "tck"
       ],
-      "checked_at": "2026-10-26",
-      "adoption": "官方10月21日发布记录；未独立验证生产规模"
+      "checked_at": "2026-12-19",
+      "adoption": "官方11月17日发布记录，12月19日历史补核；未独立验证生产规模。"
     },
     {
       "id": "p2flux",
@@ -1109,6 +1109,28 @@
     }
   ],
   "events": [
+    {
+      "id": "a2a-go-290-20261117",
+      "date": "2026-11-17",
+      "announcement_date": "2026-11-17",
+      "observed_at": "2026-12-19",
+      "type": "SDK发布（历史补核）",
+      "title": "A2A Go SDK v2.9.0补齐插件与OAuth2客户端",
+      "summary": "官方发布加入插件、登录及令牌刷新，并调整历史长度、推送检查和错误映射。",
+      "impact": "降低接入授权服务的开发负担；不代表跨公司助手无需配置即可协作。",
+      "source": "https://github.com/a2aproject/a2a-go/releases/tag/v2.9.0",
+      "projects": [
+        "a2a-go"
+      ],
+      "notify": false,
+      "reader_title": "助手联系其他服务时，登录和续期有了现成工具",
+      "reader_summary": "这是11月17日的开发工具更新，本次补录；并非今天发布或Agent2Agent协议升级。",
+      "reader_impact": "办事过程中少写一些接入代码，但登录权限、兼容性和任务能否完成仍需验证。",
+      "evidence_type": "官方GitHub release",
+      "before": "地图仅核验至v2.7.0",
+      "after": "已核验v2.9.0发布，未运行互操作测试",
+      "next_step": "核验任务历史与推送行为变化、跨语言登录及客户采用。"
+    },
     {
       "id": "mastercard-hosted-checkout-20261214",
       "date": "2026-12-14",
@@ -1640,7 +1662,8 @@
     {
       "name": "支付宝 / Ant International",
       "layer": "payment",
-      "question": "国内Agent签名接口已复核；基础网页退款文档已读，Agent订单适用性仍待查。继续核验国内准入/费率，以及国际AMP保障条款，分开记录。"
+      "question": "12月19日已核移动接入：签约、APP预下单、唤起客户端及异步结果；仅APP支付、无沙箱。继续查商户准入、费率、授权撤销、Agent订单退款及客户采用；国际AMP保障另查。",
+      "source": "https://aipay.alipay.com/docs/agent-pay/mobile-agent-pay.html"
     },
     {
       "name": "腾讯 / 华为 / 百度 / 字节",
@@ -1694,8 +1717,8 @@
     {
       "name": "A2A Go SDK 兼容性",
       "layer": "runtime",
-      "question": "v2.7.0发布已核验；输入校验、版本拒绝和错误映射的跨语言互操作、升级兼容及生产证据待查。",
-      "source": "https://github.com/a2aproject/a2a-go/releases/tag/v2.7.0"
+      "question": "11月17日v2.9.0已补核；继续验证OAuth2登录及刷新、插件、历史长度和推送检查变化的跨语言兼容与生产证据。",
+      "source": "https://github.com/a2aproject/a2a-go/releases/tag/v2.9.0"
     },
     {
       "name": "P2Flux退款与经济性",
@@ -1879,9 +1902,20 @@
       "layer": "commerce",
       "source": "https://github.com/x402-foundation/x402/issues/4731",
       "question": "12月14日社区issue，非已采纳规范。签名退款承诺无托管或资金担保；跟踪采纳、付款绑定、版本固定与独立实现，不把承诺当保证退款。"
+    },
+    {
+      "name": "支付宝 ACT / APASS",
+      "layer": "identity",
+      "source": "https://aipay.alipay.com/docs/agent-pay/mobile-agent-pay.html",
+      "question": "官方导航发现可信智能体商业协议框架与身份基础设施入口；尚未读规范正文。核验维护主体、开放状态、收费及与A2A/AP2互操作，不以导航名称认定能力。"
     }
   ],
   "checks": [
+    {
+      "date": "2026-12-19",
+      "status": "部分核验",
+      "note": "接续12月18日成功检查并回看近7天；核验支付宝12月17日更新的移动支付文档，历史补核Go SDK11月17日v2.9.0。GitHub API限流后官方网页读取成功；ACT/APASS仅导航发现进入待核验队列。其余协议、支付及队列未全量覆盖；文档更新时间不当产品首发日期。"
+    },
     {
       "date": "2026-12-18",
       "status": "部分核验",
@@ -2209,7 +2243,7 @@
       "layer": "payment",
       "title": "按你同意的范围付款",
       "analogy": "像给一张有限额的代付卡",
-      "now": "已有机票付款出票及预先授权购买咖啡的真实交易披露；企业限额采购数字服务已有试点。普遍开放与售后仍待验证。",
+      "now": "已有机票付款出票及预先授权购买咖啡的真实交易披露；企业限额采购数字服务已有试点。普遍开放与售后仍待验证。 国内支付宝已有把商户订单交给客户端付款并回传结果的接入说明，需签约且限APP支付。",
       "status": "已有授权和付款方案",
       "gap": "预算怎么算、授权怎么撤回、失败会不会重复扣款，仍需逐项验证。",
       "next": "像给代付卡设规则：需要实测单笔与累计预算、收款方限制、撤销延迟，以及管理员能否改掉限制。 退款超时要先查原交易再重试；Go工具已有修复，但配置、过期与并发边界还需实测。 一笔钱分给多个收款方时，还要核对每个收款人是否在授权范围内；有分账功能不代表已替用户设好限制。 国内协会自律要求还包括清晰授权及便捷关闭、查询与投诉渠道；具体产品是否落实仍需核验。",
@@ -2389,7 +2423,7 @@
       "model": "按成功处理笔数或交易额；另有网络等费用",
       "judgment": "可量化单价，规模待证明",
       "moat": "可靠结算、合规接入、风控与分发",
-      "evidence": "Coinbase 2026-03-11 公告：每月前 1,000 笔免费，之后 $0.001 / 笔（该 facilitator 服务口径）；Circle 2026-04-29 的免逐笔 gas 描述不等于零总费用，最低付款金额不作收费单价，完整费用待核验。 2026-11-03核验Coinbase Q3财报第14页：CDP TPV排除x402，不能代表Agent支付量，更不是Agent收入或利润。 P2Flux文档（2026-11-04核验）：逐笔结算收max(1%, $0.003)，预付批量模式3%；模式口径不同，不能当作行业统一费率。 Alchemy AgentPay价目（2026-11-08核验）：Growth每月$20含2万请求，超量$1.50/千请求；Free仅测试资金100请求/月。请求不等于成功交易，此处不是支付网络等全部费用或净收入。 2026-11-13核验PayAI：按网络每笔消耗积分，1美元=1000积分，首次1000积分免费；网络gas加价每日更新，不按金额抽成。动态单价表未加载，不能套用单一费率估收入。 2026-11-23核验Stripe机器支付：卡最低0.50美元，稳定币最低0.01 USDC；MPP会话可按更小增量计费但最低结算0.01 USDC。这是金额门槛，不是服务费率。 11月24日补核MPP会话：不足一分结算尾数会被舍弃，应区分计量收入与实际入账；示例单价不是平台统一费率。 批量结算凭证验证通过不等于已入账；本轮安全公告未披露实际损失金额。 AWS文档另列Marketplace报价通过AWS账单支付的路径；账单金额不等于平台收入，费率与退款待查。 2026-12-03核验AWS：支付编排API无额外收费，处理费由PSP收取；微支付按CDP/Privy钱包操作收费，其他云能力另计。未把示例价格当统一费率。 12月6日补核Krungthai银行账户概念验证，公告未披露费率或分成，不能据此推算收入。 Antom11月19日交易与试点公告未披露费率、分成或规模，不能据此推算收入。 2026-12-15核验x402 SVM日志：分账能力不证明抽成比例或收入；优先费可配置不是完整服务报价。 2026-12-16核验AgentPay402 Alpha条款：平台服务费当前免费；买方另付API与链上费用。未取得平台收入或利润证据。",
+      "evidence": "Coinbase 2026-03-11 公告：每月前 1,000 笔免费，之后 $0.001 / 笔（该 facilitator 服务口径）；Circle 2026-04-29 的免逐笔 gas 描述不等于零总费用，最低付款金额不作收费单价，完整费用待核验。 2026-11-03核验Coinbase Q3财报第14页：CDP TPV排除x402，不能代表Agent支付量，更不是Agent收入或利润。 P2Flux文档（2026-11-04核验）：逐笔结算收max(1%, $0.003)，预付批量模式3%；模式口径不同，不能当作行业统一费率。 Alchemy AgentPay价目（2026-11-08核验）：Growth每月$20含2万请求，超量$1.50/千请求；Free仅测试资金100请求/月。请求不等于成功交易，此处不是支付网络等全部费用或净收入。 2026-11-13核验PayAI：按网络每笔消耗积分，1美元=1000积分，首次1000积分免费；网络gas加价每日更新，不按金额抽成。动态单价表未加载，不能套用单一费率估收入。 2026-11-23核验Stripe机器支付：卡最低0.50美元，稳定币最低0.01 USDC；MPP会话可按更小增量计费但最低结算0.01 USDC。这是金额门槛，不是服务费率。 11月24日补核MPP会话：不足一分结算尾数会被舍弃，应区分计量收入与实际入账；示例单价不是平台统一费率。 批量结算凭证验证通过不等于已入账；本轮安全公告未披露实际损失金额。 AWS文档另列Marketplace报价通过AWS账单支付的路径；账单金额不等于平台收入，费率与退款待查。 2026-12-03核验AWS：支付编排API无额外收费，处理费由PSP收取；微支付按CDP/Privy钱包操作收费，其他云能力另计。未把示例价格当统一费率。 12月6日补核Krungthai银行账户概念验证，公告未披露费率或分成，不能据此推算收入。 Antom11月19日交易与试点公告未披露费率、分成或规模，不能据此推算收入。 2026-12-15核验x402 SVM日志：分账能力不证明抽成比例或收入；优先费可配置不是完整服务报价。 2026-12-16核验AgentPay402 Alpha条款：平台服务费当前免费；买方另付API与链上费用。未取得平台收入或利润证据。 2026-12-19核验支付宝移动智能体支付：需签约且仅APP支付；文档未给Agent专门单价、实际付款方与分成，不能按交易额推算收入或利润。",
       "source": "https://www.coinbase.com/developer-platform/discover/launches/x402facilitator-polygon",
       "checked_at": "2026-10-08",
       "evidence_source": "https://investor.coinbase.com/files/content_files/Q3_26-Earnings-Deck.pdf",
@@ -2401,7 +2435,8 @@
       "aws_payment_source": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/payments-process-payment.html",
       "aws_pricing_source": "https://aws.amazon.com/bedrock/agentcore/pricing/",
       "krungthai_source": "https://www.mastercard.com/news/ap/en/newsroom/press-releases/en/2026/mastercard-and-krungthai-bank-expand-agentic-commerce-with-bank-account-payments/",
-      "antom_source": "https://www.mastercard.com/news/ap/en/newsroom/press-releases/en/2026/mastercard-and-ant-international-advance-trusted-agentic-commerce-in-asia-pacific/"
+      "antom_source": "https://www.mastercard.com/news/ap/en/newsroom/press-releases/en/2026/mastercard-and-ant-international-advance-trusted-agentic-commerce-in-asia-pacific/",
+      "alipay_mobile_source": "https://aipay.alipay.com/docs/agent-pay/mobile-agent-pay.html"
     },
     {
       "layer": "commerce",

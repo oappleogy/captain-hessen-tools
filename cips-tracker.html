@@ -66,12 +66,12 @@ const dailyAvg = [
 ];
 
 const regionDist = [
-  {region:"亚洲",pct:73,count:1102},
-  {region:"欧洲",pct:17,count:261},
-  {region:"非洲",pct:4,count:61},
-  {region:"北美",pct:2,count:34},
-  {region:"南美",pct:2,count:34},
-  {region:"大洋洲",pct:1,count:22},
+  {region:"亚洲",pct:71.2,count:1176},
+  {region:"欧洲",pct:16.4,count:271},
+  {region:"非洲",pct:6.8,count:112},
+  {region:"北美",pct:2.1,count:35},
+  {region:"南美",pct:1.9,count:32},
+  {region:"大洋洲",pct:1.5,count:25},
 ];
 
 const milestones = [
@@ -100,9 +100,9 @@ const TT = ({active,payload,label})=>{
 
 function Tab0() {
   const kpis = [
-    {label:"直接参与者",value:"194+",sub:"截至2026.4",color:N},
-    {label:"间接参与者",value:"1,600+",sub:"覆盖121国",color:"#2e6b9e"},
-    {label:"辐射机构",value:"5,000+",sub:"189国/地区",color:"#4a90c4"},
+    {label:"直接参与者",value:"214",sub:"截至2026.9.30",color:N},
+    {label:"间接参与者",value:"1,651",sub:"参与者分布133国/地区",color:"#2e6b9e"},
+    {label:"辐射机构",value:"5,300+",sub:"192国/地区；2026.9",color:"#4a90c4"},
     {label:"2025年处理额",value:"180万亿¥",sub:"历史年度值未复核；2026年11月26.94026万亿元 / 875,049笔，1—11月约209.7万亿元 / 857.1万笔",color:R},
   ];
   return <div>
@@ -159,15 +159,15 @@ function Tab0() {
       <h3 style={{color:N,fontSize:13,fontWeight:700,margin:"0 0 8px"}}>📋 参与者体系</h3>
       <div style={{display:"grid",gridTemplateColumns:"1fr 1fr",gap:8}}>
         <div style={{background:"rgba(26,58,92,0.05)",borderRadius:8,padding:10}}>
-          <div style={{fontWeight:700,fontSize:12,color:N,marginBottom:4}}>直接参与者 (194+)</div>
+          <div style={{fontWeight:700,fontSize:12,color:N,marginBottom:4}}>直接参与者 (214；2026.9)</div>
           <div style={{fontSize:10,color:"#3d5a73",lineHeight:1.7}}>
             在CIPS开户<br/>直接收发报文<br/>每日注入最低资金<br/>HSBC香港=最大外资直参<br/>渣打香港=首家外资直参
           </div>
         </div>
         <div style={{background:"rgba(26,58,92,0.05)",borderRadius:8,padding:10}}>
-          <div style={{fontWeight:700,fontSize:12,color:"#2e6b9e",marginBottom:4}}>间接参与者 (1,600+)</div>
+          <div style={{fontWeight:700,fontSize:12,color:"#2e6b9e",marginBottom:4}}>间接参与者 (1,651；2026.9)</div>
           <div style={{fontSize:10,color:"#3d5a73",lineHeight:1.7}}>
-            通过直参接入<br/>无需开CIPS账户<br/>辐射189国5,000+机构<br/>亚洲73% · 欧洲17%<br/>非洲4% · 美洲4%
+            通过直参接入<br/>无需开CIPS账户<br/>业务辐射192国/地区5,300+法人机构<br/>间参地区：亚洲71.2% · 欧洲16.4%<br/>非洲6.8% · 美洲4.1%（2026.9）
           </div>
         </div>
       </div>
@@ -244,11 +244,11 @@ function Tab1() {
 }
 
 function Tab2() {
-  const partGrowth = annualData.filter(d=>d.direct).map(d=>({y:d.y,direct:d.direct,indirect:d.indirect}));
+  const partGrowth = annualData.filter(d=>d.direct).map(d=>({y:d.y,direct:d.direct,indirect:d.indirect})).concat([{y:"2026.9",direct:214,indirect:1651}]);
   return <div>
     <div style={{background:"white",borderRadius:10,padding:14,marginBottom:12,boxShadow:"0 2px 12px rgba(26,58,92,0.08)"}}>
       <h3 style={{color:N,fontSize:13,fontWeight:700,margin:"0 0 2px"}}>参与者增长轨迹</h3>
-      <p style={{color:"#8ba3b8",fontSize:9,margin:"0 0 8px"}}>直参19(2015)→194+(2026) · 10x</p>
+      <p style={{color:"#8ba3b8",fontSize:9,margin:"0 0 8px"}}>直参19(2015历史值)→214(2026.9)；旧年段未逐年重核</p>
       <ResponsiveContainer width="100%" height={220}>
         <ComposedChart data={partGrowth} margin={{top:5,right:10,left:0,bottom:5}}>
           <CartesianGrid strokeDasharray="3 3" stroke="#e8eff7"/>
@@ -275,11 +275,11 @@ function Tab2() {
           <Tooltip formatter={v=>v+"%"} contentStyle={{background:"rgba(26,58,92,0.95)",border:"1px solid #c9953a",borderRadius:6,color:"#eaf1f7",fontSize:11}}/>
         </BarChart>
       </ResponsiveContainer>
-      <p style={{fontSize:8,color:"#8ba3b8",marginTop:4}}>截至2025.6 · Wikipedia/FXCIntel 🟢🟡</p>
+      <p style={{fontSize:8,color:"#8ba3b8",marginTop:4}}>截至2026.9.30；亚洲1,176（其中境内528）、欧洲271、非洲112、北美35、南美32、大洋洲25家，合计1,651。占比=各区家数/1,651，四舍五入至一位小数。<a href="https://www.cips.com.cn/kjjqgs/2026-10/13/article_2026101316001699011.shtml" target="_blank" rel="noopener noreferrer">CIPS 10月13日公告</a>；12月19日核验。</p>
     </div>
 
     <div style={{background:"white",borderRadius:10,padding:14,marginBottom:12,boxShadow:"0 2px 12px rgba(26,58,92,0.08)"}}>
-      <h3 style={{color:N,fontSize:13,fontWeight:700,margin:"0 0 8px"}}>🌏 重要外资参与者</h3>
+      <h3 style={{color:N,fontSize:13,fontWeight:700,margin:"0 0 8px"}}>🌏 重要外资参与者（原历史名单，未逐家重核）</h3>
       {[
         {bank:"HSBC 香港",type:"直参(最大外资)",date:"2024.10",note:"9年间参后升级"},
         {bank:"渣打 香港",type:"直参(首家外资)",date:"2025.2",note:"首家大陆外外资直参"},
@@ -297,16 +297,16 @@ function Tab2() {
     <div style={{background:"white",borderRadius:10,padding:14,boxShadow:"0 2px 12px rgba(26,58,92,0.08)"}}>
       <h3 style={{color:N,fontSize:13,fontWeight:700,margin:"0 0 8px"}}>覆盖国家/地区数</h3>
       <ResponsiveContainer width="100%" height={150}>
-        <LineChart data={annualData.filter(d=>d.countries)} margin={{top:5,right:10,left:0,bottom:5}}>
+        <LineChart data={annualData.filter(d=>d.countries).concat([{y:"2026.9",countries:133}])} margin={{top:5,right:10,left:0,bottom:5}}>
           <CartesianGrid strokeDasharray="3 3" stroke="#e8eff7"/>
           <XAxis dataKey="y" tick={{fontSize:9,fill:N}}/>
-          <YAxis tick={{fontSize:10,fill:N}} domain={[40,130]}/>
+          <YAxis tick={{fontSize:10,fill:N}} domain={[40,140]}/>
           <Line type="monotone" dataKey="countries" stroke={G} strokeWidth={2.5} dot={{fill:G,r:3}} name="国家数"/>
           <Tooltip content={<TT/>}/>
         </LineChart>
       </ResponsiveContainer>
       <div style={{display:"flex",justifyContent:"space-between",fontSize:10,color:"#5a7a94",marginTop:4}}>
-        <span>2015: 50国</span><span style={{fontWeight:700,color:G}}>2025: 121国 · 辐射189国</span>
+        <span>2015: 50国</span><span style={{fontWeight:700,color:G}}>2026.9: 参与者分布133国/地区 · 业务辐射192国/地区</span>
       </div>
     </div>
   </div>;
@@ -339,8 +339,8 @@ function Tab3() {
             {d:"性质",a:"清算+报文",b:"纯报文",c:"纯清算"},
             {d:"货币",a:"CNY→多币种",b:"所有货币",c:"仅USD"},
             {d:"治理",a:"央行控股",b:"会员合作社",c:"美国私营"},
-            {d:"机构数",a:"~5,000",b:"11,500+",c:"~43"},
-            {d:"覆盖国",a:"189",b:"235+",c:"仅美国"},
+            {d:"机构数",a:"5,300+（辐射；2026.9）",b:"11,500+（原历史值）",c:"~43（原历史值）"},
+            {d:"覆盖国",a:"192（辐射；2026.9）",b:"235+（原历史值）",c:"仅美国（原口径）"},
             {d:"日均",a:"$130B",b:"报文非金额",c:"$1.8T"},
             {d:"运营",a:"5×24h+4h",b:"24/7",c:"工作日"},
             {d:"报文",a:"ISO20022原生",b:"MT→ISO迁移",c:"ISO20022"},
@@ -400,9 +400,9 @@ function Tab4() {
         {[
           "量级差距：CIPS $130B vs CHIPS $1.8T — 约14x",
           "货币根基：RMB仅占全球支付2-3%，资本管制限制自由兑换",
-          "网络效应：SWIFT 11,500+ vs CIPS ~5,000——梅特卡夫定律下差距更大",
+          "网络效应：CIPS辐射5,300+法人机构（2026.9）；SWIFT 11,500+为未重核历史口径。覆盖不等于活跃使用，不由机构数直接推出份额或网络价值",
           "政策风险：央行控股=政治工具化风险，信任度受限",
-          "地理集中：亚洲73%，非洲/美洲合计仅8%",
+          "地理集中：2026.9间参亚洲71.2%，非洲与美洲合计约10.8%；是机构分布，不是地区交易金额占比",
           "SWIFT依赖：虽从90%降至~30%，部分交易仍需中转",
         ].map((s,i)=><p key={i} style={{margin:"0 0 3px",paddingLeft:16,position:"relative"}}>
           <span style={{position:"absolute",left:0,color:"#e74c3c"}}>✗</span>{s}
@@ -444,7 +444,7 @@ function App() {
         <p style={{margin:0,fontSize:10,color:"rgba(234,241,247,0.6)"}}>Cross-Border Interbank Payment System · 人民币国际化基础设施</p>
         <div style={{display:"flex",gap:4,marginTop:6,flexWrap:"wrap"}}>
           <span style={{fontSize:9,padding:"2px 6px",background:"rgba(201,149,58,0.25)",color:R,borderRadius:4,border:"1px solid rgba(201,149,58,0.4)"}}>原历史峰值 $178.5B · 待复核</span>
-          <span style={{fontSize:9,padding:"2px 6px",background:"rgba(234,241,247,0.1)",color:"rgba(234,241,247,0.7)",borderRadius:4}}>194+直参 · 189国（原历史值）</span>
+          <span style={{fontSize:9,padding:"2px 6px",background:"rgba(234,241,247,0.1)",color:"rgba(234,241,247,0.7)",borderRadius:4}}>214直参 · 辐射192国/地区（2026.9）</span>
         </div>
       </div>
     </div>
@@ -459,7 +459,7 @@ function App() {
     <div style={{padding:12}}>
       {tab===0&&<Tab0/>}{tab===1&&<Tab1/>}{tab===2&&<Tab2/>}{tab===3&&<Tab3/>}{tab===4&&<Tab4/>}
     </div>
-    <div style={{textAlign:"center",padding:"12px 0 20px",fontSize:10,color:"#a0b4c4"}}>黑森船长 · basealpha.ai<br/>运营数据观察期：2026年1—11月；核验：2026-12-18。<a href="https://www.cips.com.cn/kjjqgs/articleFileDir/2025-12/05/c1ed77e02af749fb87cfb17484f9efb6.pdf" target="_blank" rel="noopener noreferrer">CIPS官方中文原表</a> · <a href="https://www.cips.com.cn/kjjqgs/cipsfw/" target="_blank" rel="noopener noreferrer">当年统计入口</a>。首次公告日未标明，PDF路径年份不是观察期。其余年度、参与者、美元对比及制度叙述沿用原历史口径，未完成全表复核；CIPS处理额不是SWIFT货币份额。</div>
+    <div style={{textAlign:"center",padding:"12px 0 20px",fontSize:10,color:"#a0b4c4"}}>黑森船长 · basealpha.ai<br/>运营数据观察期：2026年1—11月；核验：2026-12-18。<a href="https://www.cips.com.cn/kjjqgs/articleFileDir/2025-12/05/c1ed77e02af749fb87cfb17484f9efb6.pdf" target="_blank" rel="noopener noreferrer">CIPS官方中文原表</a> · <a href="https://www.cips.com.cn/kjjqgs/cipsfw/" target="_blank" rel="noopener noreferrer">当年统计入口</a>。首次公告日未标明，PDF路径年份不是观察期。参与者另截至2026-09-30，10月13日公告、12月19日核验：<a href="https://www.cips.com.cn/kjjqgs/2026-10/13/article_2026101316001699011.shtml" target="_blank" rel="noopener noreferrer">官方三季度运行情况</a>。本季新增4家直参；14家取得资格不等于14家已上线。间参新增53、退出17，网络扩大不证明活跃交易或收入。年度旧段、具名银行、美元对比及制度叙述未完成全表复核；CIPS处理额不是SWIFT货币份额。</div>
   </div>;
 }
 

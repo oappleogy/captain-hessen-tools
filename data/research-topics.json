@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "inventory_checked_at": "2026-12-18",
+  "inventory_checked_at": "2026-12-19",
   "timezone": "Asia/Shanghai",
   "rules": [
     "巡检日期不等于研究更新日期；数据观察期不等于公告日期。",
@@ -23,8 +23,8 @@
       ],
       "cadence": "weekly",
       "baseline_as_of": "2026-05-15",
-      "last_checked": "2026-12-14",
-      "last_research_update": "2026-12-14",
+      "last_checked": "2026-12-19",
+      "last_research_update": "2026-12-19",
       "next_due": "2026-10-12",
       "review_state": "partial",
       "owner": "专题维护",
@@ -37,7 +37,7 @@
       "pending": [
         "117家公司旧评分和5月14日市值尚未重算；不能用于当前排名。",
         "绿的谐波与汇川主表均已核至1—9月；人形可归属收入、良率及客户验收未单列，不用公司总收入替代。",
-        "Agility历史工时窗口、附条件RaaS集中度及CAP条款已补；客户本期有效工时/安全运维、匿名客户映射与供应商收入仍缺，周频核验未完整。",
+        "Agility十二月工时定义、部署承诺与供应商准备进度已补；有效生产工时、安全运维、设施验收、匿名客户映射、良率与归属收入仍缺，周频核验未完整。",
         "Tesla Q3报告已核为加州早期爬坡、得州建设中；实际产量、稳定产能和客户验收未知，不把百万台路线图当产量。",
         "两家供应商Q3及Tesla工厂状态已回填；其余供应商、AGCO试点交付、本期客户有效工时/验收/运维仍待，原逾期不顺延。"
       ],
@@ -340,6 +340,31 @@
               "date": "2026-11-03"
             }
           ]
+        },
+        {
+          "date": "2026-12-19",
+          "title": "原Agility记录补工时定义、设施协议与供应商准备进度",
+          "body": "十二月演示的约8万小时含非生产开机，4—12月约1.6万小时另有口径，不能与五月旧数差分成有效工时；新增8个协议与13个承诺设施区分流量/存量。40个客户及潜客不是付费客户数，供应商确认不是良率或收入。增强商业推进证据，仍不能证明验收、持续生产或规模盈利，117家评分不变。",
+          "source_period": "截至12月16日商业更新；4—12月内部工时；旧9M报表保持原期",
+          "event_date": "2026-12-16",
+          "announced_on": "2026-12-16",
+          "sources": [
+            {
+              "title": "Agility 12月16日演示：第3、14、17、18页文本及脚注；图像读取失败，非全篇视觉核验",
+              "url": "https://investors.agilityrobotics.com/static-files/ff293a3c-7037-443e-b328-230cebb39978",
+              "date": "2026-12-16"
+            },
+            {
+              "title": "Agility 12月16日商业进展公告正文；厂商口径",
+              "url": "https://investors.agilityrobotics.com/news-releases/news-release-details/agility-robotics-highlights-growing-commercial-momentum-and",
+              "date": "2026-12-16"
+            },
+            {
+              "title": "12月16日8-K Item 7.01/9.01；附件为furnished，非新增审计财务",
+              "url": "https://www.sec.gov/Archives/edgar/data/2074973/000143774926040038/agil20261216_8k.htm",
+              "date": "2026-12-16"
+            }
+          ]
         }
       ],
       "checks": [
@@ -389,6 +414,27 @@
               "date": "2026-11-03"
             }
           ]
+        },
+        {
+          "date": "2026-12-19",
+          "result": "十二月演示的约8万小时含非生产开机，4—12月约1.6万小时另有口径，不能与五月旧数差分成有效工时；新增8个协议与13个承诺设施区分流量/存量。40个客户及潜客不是付费客户数，供应商确认不是良率或收入。增强商业推进证据，仍不能证明验收、持续生产或规模盈利，117家评分不变。",
+          "sources": [
+            {
+              "title": "Agility 12月16日演示：第3、14、17、18页文本及脚注；图像读取失败，非全篇视觉核验",
+              "url": "https://investors.agilityrobotics.com/static-files/ff293a3c-7037-443e-b328-230cebb39978",
+              "date": "2026-12-16"
+            },
+            {
+              "title": "Agility 12月16日商业进展公告正文；厂商口径",
+              "url": "https://investors.agilityrobotics.com/news-releases/news-release-details/agility-robotics-highlights-growing-commercial-momentum-and",
+              "date": "2026-12-16"
+            },
+            {
+              "title": "12月16日8-K Item 7.01/9.01；附件为furnished，非新增审计财务",
+              "url": "https://www.sec.gov/Archives/edgar/data/2074973/000143774926040038/agil20261216_8k.htm",
+              "date": "2026-12-16"
+            }
+          ]
         }
       ]
     },
@@ -400,8 +446,8 @@
       ],
       "cadence": "weekly",
       "baseline_as_of": "2026-09-30",
-      "last_checked": "2026-12-18",
-      "last_research_update": "2026-12-16",
+      "last_checked": "2026-12-19",
+      "last_research_update": "2026-12-19",
       "next_due": "2026-10-14",
       "review_state": "partial",
       "owner": "专题维护",
@@ -412,7 +458,7 @@
         "quarterly": "财报后2日：收入归因、现金消耗、融资与估值"
       },
       "pending": [
-        "Ginkgo Q3收入追补与9M/H1现金桥接已补；设备验收、同批客户付费复购、平台单位利润及cash burn附录调节仍缺。金斯瑞H1 AIDD金额及匿名重复使用案例已补，独立利润、复购率、现金和其他供应商归因、临床分层招募仍未闭环。",
+        "Ginkgo Q3收入追补、9M/H1现金桥接与12月16日cash burn附录调节已补；设备验收、同批客户付费复购及平台单位利润仍缺。金斯瑞H1 AIDD金额及匿名重复使用案例已补，独立利润、复购率、现金和其他供应商归因、临床分层招募仍未闭环。",
         "同规格多买方实验猴采购、外购成本、原产业地图和旧估值仍待补；Twist Q4及11月16日10-K全年/Q4现金桥接已于11月23日核验，后续现金自给仍待，不改10月14日积压截止。",
         "12月2日Evotec现金表及Eurofins 9M公司发布稿已补；Evotec受限资金/契约、Eurofins BioMAP付费/复购/利润仍缺，不把集团或板块改善替代产品验证。"
       ],
@@ -685,6 +731,26 @@
               "date": "2026-11-04"
             }
           ]
+        },
+        {
+          "date": "2026-12-19",
+          "title": "原审批信号补已获批案例并限定AI口径",
+          "body": "不能用2028定义统一“首款AI药”时间：FDA已批准lirafugratinib，Relay称其为Dynamo首个获批药。平台包含计算与实验方法，不等于监管认定“完全AI生成”；Rentosertib仍须独立验证临床与审批节点。 既有“首款需先定义口径”的判断增强；补上已获批实例，削弱统一2028/2030时间叙事。英矽及六家候选公司的原分组、估值和自身里程碑均不据此改变。 研报仅作为检索线索，实际事实来自FDA和公司原文；其他候选财务未重新核验。",
+          "source_period": "批准2026年9月23日；Relay11月4日披露，12月19日补核",
+          "event_date": "2026-09-23",
+          "announced_on": "2026-09-23 / 2026-11-04",
+          "sources": [
+            {
+              "title": "FDA：lirafugratinib获批公告",
+              "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-lirafugratinib-previously-treated-unresectable-locally-advanced-or-metastatic",
+              "date": "2026-09-23（批准日）"
+            },
+            {
+              "title": "Relay：2026年Q3业务更新中的首次药物获批",
+              "url": "https://ir.relaytx.com/news-releases/news-release-details/relay-therapeutics-reports-third-quarter-2026-financial-results",
+              "date": "2026-11-04"
+            }
+          ]
         }
       ],
       "checks": [
@@ -798,6 +864,22 @@
         {
           "date": "2026-12-18",
           "result": "昨日未发布工作不补写完成：12月17日慧博既有窗口仅白页，刷新后仍无结果；12月18日重新选择原生客户端返回cgWindowNotFound。会员增量11月29日至12月18日、11月9日起全关键词/公司/分页缺口保留，成功游标不动。公开目录本轮404，不能称没有新报告；12月16日已核六家与信号不改研究日。"
+        },
+        {
+          "date": "2026-12-19",
+          "result": "不能用2028定义统一“首款AI药”时间：FDA已批准lirafugratinib，Relay称其为Dynamo首个获批药。平台包含计算与实验方法，不等于监管认定“完全AI生成”；Rentosertib仍须独立验证临床与审批节点。 既有“首款需先定义口径”的判断增强；补上已获批实例，削弱统一2028/2030时间叙事。英矽及六家候选公司的原分组、估值和自身里程碑均不据此改变。 研报仅作为检索线索，实际事实来自FDA和公司原文；其他候选财务未重新核验。",
+          "sources": [
+            {
+              "title": "FDA：lirafugratinib获批公告",
+              "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-lirafugratinib-previously-treated-unresectable-locally-advanced-or-metastatic",
+              "date": "2026-09-23（批准日）"
+            },
+            {
+              "title": "Relay：2026年Q3业务更新中的首次药物获批",
+              "url": "https://ir.relaytx.com/news-releases/news-release-details/relay-therapeutics-reports-third-quarter-2026-financial-results",
+              "date": "2026-11-04"
+            }
+          ]
         }
       ]
     },
@@ -809,8 +891,8 @@
       ],
       "cadence": "weekly",
       "baseline_as_of": "2026-09-24",
-      "last_checked": "2026-12-18",
-      "last_research_update": "2026-11-03",
+      "last_checked": "2026-12-19",
+      "last_research_update": "2026-12-18",
       "next_due": "2026-11-06",
       "review_state": "partial",
       "owner": "既有推理周报任务",
@@ -821,7 +903,7 @@
         "quarterly": "财报后：需求、国产替代与盈利分别验证"
       },
       "pending": [
-        "W45于11月3日实际发布，不能补写成之前周五按时完成；国内Token、利用率、国产卡验收/推理收入仍缺可审计周度数据；X/TikTok/YouTube原生样本缺失。"
+        "W51已于12月18日发布，不能追补中间各周按时完成；国内周度负载、国产卡验收/推理收入仍缺审计证据；社交仅Reddit四作者，X/TikTok/YouTube原生样本缺失。"
       ],
       "updates": [
         {
@@ -861,6 +943,21 @@
               "title": "公开W45周报数据",
               "url": "https://tools.basealpha.ai/inference-narrative-data.json",
               "date": "2026-11-03"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-19",
+          "title": "独立推理周报W51已发布并验收真实内层窗口",
+          "body": "已读取线上与公开main的W51产物，asOf为12月18日23:59 CST，替代此前W46滞后状态。OpenRouter完整周始于12月7日；HF为滚动30日，Reddit仅4作者/1平台/1语言。国内负载、国产卡验收和推理专项收入仍缺，不因海外采用改善认定硬件盈利。不重复运行任务或改评分；本条仅验收独立发布，研究日按实际产物12月18日。",
+          "source_period": "W51；各内层窗口不同，非12月19日即时数据",
+          "event_date": "2026-12-18",
+          "announced_on": "2026-12-18",
+          "sources": [
+            {
+              "title": "独立周报已发布产物，非本轮重做原始研究",
+              "url": "https://tools.basealpha.ai/inference-narrative-data.json",
+              "date": "2026-12-18"
             }
           ]
         }
@@ -998,6 +1095,17 @@
         {
           "date": "2026-12-18",
           "result": "HTTP可达但内层仍2026-W46/asOf11月13日23:59 CST；尚无新的完整周报。今日18:30独立任务尚未到时，不将未来运行写成功，也不据可达判定积压已恢复。"
+        },
+        {
+          "date": "2026-12-19",
+          "result": "已读取线上与公开main的W51产物，asOf为12月18日23:59 CST，替代此前W46滞后状态。OpenRouter完整周始于12月7日；HF为滚动30日，Reddit仅4作者/1平台/1语言。国内负载、国产卡验收和推理专项收入仍缺，不因海外采用改善认定硬件盈利。不重复运行任务或改评分；本条仅验收独立发布，研究日按实际产物12月18日。",
+          "sources": [
+            {
+              "title": "独立周报已发布产物，非本轮重做原始研究",
+              "url": "https://tools.basealpha.ai/inference-narrative-data.json",
+              "date": "2026-12-18"
+            }
+          ]
         }
       ]
     },
@@ -1147,7 +1255,7 @@
       ],
       "cadence": "quarterly",
       "baseline_as_of": "2026-06-24",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-19",
       "last_research_update": "2026-12-15",
       "next_due": "2026-10-09",
       "review_state": "partial",
@@ -1508,6 +1616,10 @@
               "date": "2026-12-09"
             }
           ]
+        },
+        {
+          "date": "2026-12-19",
+          "result": "原页面初次HTTP503，重试200；仅确认页面访问恢复，未补新客户验收、良率、收入与现金证据，不把可访问当研究完成，原积压保留。"
         }
       ]
     },
@@ -1519,7 +1631,7 @@
       ],
       "cadence": "monthly",
       "baseline_as_of": "2026-05",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-19",
       "last_research_update": "2026-12-12",
       "next_due": "2026-11-11",
       "review_state": "partial",
@@ -1698,6 +1810,10 @@
               "date": "2026-12-10"
             }
           ]
+        },
+        {
+          "date": "2026-12-19",
+          "result": "十一月官方月报页面本轮直接请求403；12月12日已核十一月原数与观察期保留，本轮不当新增月度数据，也不将12月尚未结束的月份填成实际值。"
         }
       ]
     },
@@ -1919,7 +2035,7 @@
       ],
       "cadence": "daily",
       "baseline_as_of": "2026-10-08",
-      "last_checked": "2026-12-18",
+      "last_checked": "2026-12-19",
       "last_research_update": null,
       "next_due": "2026-10-09",
       "review_state": "pipeline",
@@ -2047,6 +2163,10 @@
         {
           "date": "2026-12-18",
           "result": "生成2026-12-18T01:20:10.213287Z；累计观察2026-12-17T03:20:46.280516Z，official_30d仍stale_fallback。保留混合窗口与缺口，不据新文件时间更新交易事实或模型。"
+        },
+        {
+          "date": "2026-12-19",
+          "result": "独立产物生成12月19日01:20:07.336846UTC，累计观察截至12月18日03:20:03.502537UTC。不同滚动/累计窗口仍分列，未重新验证交易原始样本，不改模型或研究日。"
         }
       ]
     },
@@ -2059,7 +2179,7 @@
       ],
       "cadence": "daily",
       "baseline_as_of": "2026-10-08",
-      "last_checked": "2026-12-18",
+      "last_checked": "2026-12-19",
       "last_research_update": null,
       "next_due": "2026-12-13",
       "review_state": "pipeline",
@@ -2225,6 +2345,10 @@
         {
           "date": "2026-12-18",
           "result": "HTTP与最新main一致：as_of12月18日，last_checked_at 2026-12-18T00:57:55.175531+00:00，标部分核验；补Mastercard托管结账公告及x402退款issue，17日Page同步失败已于18日恢复记录。确认产物发布不代表队列全部完成，不重复运行独立任务。"
+        },
+        {
+          "date": "2026-12-19",
+          "result": "已读取12月19日独立产物，last_checked_at为02:39:44.567650UTC；Alipay移动支付文档与Go SDK更新为部分核验，API限额后回退公开页，其余导航队列仍待。只验收成功发布，不代称全量核验，不重复创建或运行任务。"
         }
       ]
     },
@@ -3504,7 +3628,7 @@
       ],
       "cadence": "monthly",
       "baseline_as_of": "2026-06-11",
-      "last_checked": "2026-12-18",
+      "last_checked": "2026-12-19",
       "last_research_update": "2026-12-12",
       "next_due": "2026-11-13",
       "review_state": "partial",
@@ -3881,6 +4005,10 @@
         {
           "date": "2026-12-18",
           "result": "核在线discussion_as_of仍12月10日、生成12月15日；本次重取CPC周SST末行仍09DEC2026/N34+3.6。ONI SON2.73、SOI30天至12月6日-8.9、MEI ON2.63各自窗口保留；未重取其余全部序列，不把外层日期当今日新指标。"
+        },
+        {
+          "date": "2026-12-19",
+          "result": "线上生成日12月15日、discussion_as_of12月10日分开；CPC周SST本轮重取末行为09DEC2026/N34+3.6，ONI SON2.73、SOI30天至12月6日-8.9、MEI ON2.63保留原窗口。非全部序列重算，不把外层检查时间当新指标。"
         }
       ]
     },
@@ -3892,7 +4020,7 @@
       ],
       "cadence": "monthly",
       "baseline_as_of": "2026-04",
-      "last_checked": "2026-12-18",
+      "last_checked": "2026-12-19",
       "last_research_update": "2026-10-08",
       "next_due": "2026-10-19",
       "review_state": "partial",
@@ -3980,6 +4108,10 @@
         {
           "date": "2026-12-18",
           "result": "官方十一月报告对应十月，文本可读；本轮原PDF直接下载403，未取得可核左右图列的图像，也未完整补历史序列。不称全文视觉验证，不回填未确认图值，原日期/截止保留。"
+        },
+        {
+          "date": "2026-12-19",
+          "result": "每月19日扫查官方RMB Tracker文档中心，本轮直接请求403，未取得可核的新月度图表。既有十一月报告的十月观察窗及历史缺口保留，不据访问失败称无新报告，不推迟截止。"
         }
       ]
     },
@@ -3991,8 +4123,8 @@
       ],
       "cadence": "monthly",
       "baseline_as_of": "2026-04",
-      "last_checked": "2026-12-18",
-      "last_research_update": "2026-12-18",
+      "last_checked": "2026-12-19",
+      "last_research_update": "2026-12-19",
       "next_due": "2026-10-19",
       "review_state": "partial",
       "owner": "专题维护",
@@ -4001,7 +4133,7 @@
         "quarterly": "季度：参与者、网络扩展与制度变化"
       },
       "pending": [
-        "已补十一月运营统计及2026年1—11月原日均图；当前参与者、旧地域分布、2021—25历史段和单日峰值仍未完整核验，10月19日截止保留。"
+        "已补十一月运营统计与九月底参与者/地区分布；2021—25历史段、具名银行、单日峰值及美元对比仍未完整核验，不把覆盖当交易份额，10月19日截止保留。"
       ],
       "updates": [
         {
@@ -4089,6 +4221,21 @@
               "date": "2026-12-18"
             }
           ]
+        },
+        {
+          "date": "2026-12-19",
+          "title": "原参与者和地域图回填三季度正式统计",
+          "body": "截至9月30日214家直参、1651家间参，参与者分布133国/地区，业务辐射5300+法人机构及192国/地区。原地域图依1176/271/112/35/32/25家计算占比，网络扩展得到支持；资格、上线、覆盖与活跃交易不能混同。十一月运营统计仍保留其原期，历史年度/具名银行/美元对比未全核。",
+          "source_period": "2026年三季度及9月30日期末；与十一月处理量分列",
+          "event_date": "2026-09-30",
+          "announced_on": "2026-10-13",
+          "sources": [
+            {
+              "title": "CIPS三季度公告正文，含地区细项",
+              "url": "https://www.cips.com.cn/kjjqgs/2026-10/13/article_2026101316001699011.shtml",
+              "date": "2026-10-13"
+            }
+          ]
         }
       ],
       "checks": [
@@ -4134,6 +4281,17 @@
               "title": "CIPS服务页业务统计交叉核累计",
               "url": "https://www.cips.com.cn/kjjqgs/cipsfw/",
               "date": "2026-12-18"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-19",
+          "result": "截至9月30日214家直参、1651家间参，参与者分布133国/地区，业务辐射5300+法人机构及192国/地区。原地域图依1176/271/112/35/32/25家计算占比，网络扩展得到支持；资格、上线、覆盖与活跃交易不能混同。十一月运营统计仍保留其原期，历史年度/具名银行/美元对比未全核。",
+          "sources": [
+            {
+              "title": "CIPS三季度公告正文，含地区细项",
+              "url": "https://www.cips.com.cn/kjjqgs/2026-10/13/article_2026101316001699011.shtml",
+              "date": "2026-10-13"
             }
           ]
         }
@@ -4474,7 +4632,7 @@
       ],
       "cadence": "daily",
       "baseline_as_of": "2026-10-08",
-      "last_checked": "2026-12-18",
+      "last_checked": "2026-12-19",
       "last_research_update": null,
       "next_due": "2026-10-09",
       "review_state": "pipeline",
@@ -4610,6 +4768,10 @@
         {
           "date": "2026-12-18",
           "result": "独立产物生成12月18日00:15:33UTC；主要价格/库存及WTI/Brent报价观察12月17日。PX零库存未独立证实为真零；未重算月度产业量，不改研究日。"
+        },
+        {
+          "date": "2026-12-19",
+          "result": "已读产物生成12月19日00:15:29UTC，主要价格/库存观察12月18日；PX零库存仍未经独立确认，不据新文件日期填月度产业量或改研究日。"
         }
       ]
     },

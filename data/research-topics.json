@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "inventory_checked_at": "2026-12-19",
+  "inventory_checked_at": "2026-12-20",
   "timezone": "Asia/Shanghai",
   "rules": [
     "巡检日期不等于研究更新日期；数据观察期不等于公告日期。",
@@ -23,7 +23,7 @@
       ],
       "cadence": "weekly",
       "baseline_as_of": "2026-05-15",
-      "last_checked": "2026-12-19",
+      "last_checked": "2026-12-20",
       "last_research_update": "2026-12-19",
       "next_due": "2026-10-12",
       "review_state": "partial",
@@ -435,6 +435,10 @@
               "date": "2026-12-16"
             }
           ]
+        },
+        {
+          "date": "2026-12-20",
+          "result": "官方检索仍命中已纳入的12月16日商业更新；未补到新的验收、持续生产工时、良率或归属收入。既有8万含非生产工时等口径及117家旧评分不变，非全行业穷尽检索。"
         }
       ]
     },
@@ -446,7 +450,7 @@
       ],
       "cadence": "weekly",
       "baseline_as_of": "2026-09-30",
-      "last_checked": "2026-12-19",
+      "last_checked": "2026-12-20",
       "last_research_update": "2026-12-19",
       "next_due": "2026-10-14",
       "review_state": "partial",
@@ -880,6 +884,10 @@
               "date": "2026-11-04"
             }
           ]
+        },
+        {
+          "date": "2026-12-20",
+          "result": "本次实际尝试研报增量检索，检索入口持续提示会话超时；12月19—20日新增未完成覆盖，不记成功或没有新报告。此前已读证据、六家24项及观察期不变。"
         }
       ]
     },
@@ -891,7 +899,7 @@
       ],
       "cadence": "weekly",
       "baseline_as_of": "2026-09-24",
-      "last_checked": "2026-12-19",
+      "last_checked": "2026-12-20",
       "last_research_update": "2026-12-18",
       "next_due": "2026-11-06",
       "review_state": "partial",
@@ -1106,6 +1114,10 @@
               "date": "2026-12-18"
             }
           ]
+        },
+        {
+          "date": "2026-12-20",
+          "result": "线上仍为W51/asOf12月18日23:59CST；已验收的恢复不重复算新研究。保留各来源窗口及单平台4作者局限，不重跑独立任务。"
         }
       ]
     },
@@ -1255,7 +1267,7 @@
       ],
       "cadence": "quarterly",
       "baseline_as_of": "2026-06-24",
-      "last_checked": "2026-12-19",
+      "last_checked": "2026-12-20",
       "last_research_update": "2026-12-15",
       "next_due": "2026-10-09",
       "review_state": "partial",
@@ -1620,6 +1632,10 @@
         {
           "date": "2026-12-19",
           "result": "原页面初次HTTP503，重试200；仅确认页面访问恢复，未补新客户验收、良率、收入与现金证据，不把可访问当研究完成，原积压保留。"
+        },
+        {
+          "date": "2026-12-20",
+          "result": "重新定位Eaton/Constellation三季度官方披露，公开原表已经纳入，未重复计新证据。其余公司、客户验收及盈利归属未全审，研究日和截止不变。"
         }
       ]
     },
@@ -2035,7 +2051,7 @@
       ],
       "cadence": "daily",
       "baseline_as_of": "2026-10-08",
-      "last_checked": "2026-12-19",
+      "last_checked": "2026-12-20",
       "last_research_update": null,
       "next_due": "2026-10-09",
       "review_state": "pipeline",
@@ -2167,6 +2183,10 @@
         {
           "date": "2026-12-19",
           "result": "独立产物生成12月19日01:20:07.336846UTC，累计观察截至12月18日03:20:03.502537UTC。不同滚动/累计窗口仍分列，未重新验证交易原始样本，不改模型或研究日。"
+        },
+        {
+          "date": "2026-12-20",
+          "result": "产物生成12月20日01:20:10UTC，累计观察截至12月19日03:20:53UTC；滚动30日与累计不同，未独立审计交易样本，不据生成日修改研究日。"
         }
       ]
     },
@@ -2179,7 +2199,7 @@
       ],
       "cadence": "daily",
       "baseline_as_of": "2026-10-08",
-      "last_checked": "2026-12-19",
+      "last_checked": "2026-12-20",
       "last_research_update": null,
       "next_due": "2026-12-13",
       "review_state": "pipeline",
@@ -2349,6 +2369,10 @@
         {
           "date": "2026-12-19",
           "result": "已读取12月19日独立产物，last_checked_at为02:39:44.567650UTC；Alipay移动支付文档与Go SDK更新为部分核验，API限额后回退公开页，其余导航队列仍待。只验收成功发布，不代称全量核验，不重复创建或运行任务。"
+        },
+        {
+          "date": "2026-12-20",
+          "result": "读取12月20日独立线上产物，last_checked_at为07:58:22UTC；ACT/APASS与支付宝为部分核验，底稿网络失败和其他队列仍待。发布成功不等于全部覆盖，不重跑或新建任务。"
         }
       ]
     },
@@ -3628,7 +3652,7 @@
       ],
       "cadence": "monthly",
       "baseline_as_of": "2026-06-11",
-      "last_checked": "2026-12-19",
+      "last_checked": "2026-12-20",
       "last_research_update": "2026-12-12",
       "next_due": "2026-11-13",
       "review_state": "partial",
@@ -4009,6 +4033,10 @@
         {
           "date": "2026-12-19",
           "result": "线上生成日12月15日、discussion_as_of12月10日分开；CPC周SST本轮重取末行为09DEC2026/N34+3.6，ONI SON2.73、SOI30天至12月6日-8.9、MEI ON2.63保留原窗口。非全部序列重算，不把外层检查时间当新指标。"
+        },
+        {
+          "date": "2026-12-20",
+          "result": "外层12月15日与discussion_as_of12月10日分开；本轮CPC周SST末行仍09DEC2026/N34+3.6。ONI SON2.73、SOI30天至12月6日-8.9、MEI ON2.63仍原窗口，后三项未重抓源，不当今日观察。"
         }
       ]
     },
@@ -4020,7 +4048,7 @@
       ],
       "cadence": "monthly",
       "baseline_as_of": "2026-04",
-      "last_checked": "2026-12-19",
+      "last_checked": "2026-12-20",
       "last_research_update": "2026-10-08",
       "next_due": "2026-10-19",
       "review_state": "partial",
@@ -4112,6 +4140,10 @@
         {
           "date": "2026-12-19",
           "result": "每月19日扫查官方RMB Tracker文档中心，本轮直接请求403，未取得可核的新月度图表。既有十一月报告的十月观察窗及历史缺口保留，不据访问失败称无新报告，不推迟截止。"
+        },
+        {
+          "date": "2026-12-20",
+          "result": "web实际读取官方文档中心当前列表，顶部仍11月26日发布的十一月报告，未见十二月条目；这是所读列表范围，不证明全站无新报告。未重读图表或重建历史，报告月与十月数据月分开，原研究日及积压保留。"
         }
       ]
     },
@@ -4632,7 +4664,7 @@
       ],
       "cadence": "daily",
       "baseline_as_of": "2026-10-08",
-      "last_checked": "2026-12-19",
+      "last_checked": "2026-12-20",
       "last_research_update": null,
       "next_due": "2026-10-09",
       "review_state": "pipeline",
@@ -4772,6 +4804,10 @@
         {
           "date": "2026-12-19",
           "result": "已读产物生成12月19日00:15:29UTC，主要价格/库存观察12月18日；PX零库存仍未经独立确认，不据新文件日期填月度产业量或改研究日。"
+        },
+        {
+          "date": "2026-12-20",
+          "result": "产物生成12月20日00:15:27UTC，17项报价实际仍为12月18日。周末不同频率分开；PX零库存未独立确认，不填新月度产业量。"
         }
       ]
     },
@@ -4947,8 +4983,8 @@
       ],
       "cadence": "daily",
       "baseline_as_of": "2026-05-05",
-      "last_checked": "2026-12-18",
-      "last_research_update": "2026-12-14",
+      "last_checked": "2026-12-20",
+      "last_research_update": "2026-12-20",
       "next_due": "2026-10-09",
       "review_state": "partial",
       "owner": "专题维护",
@@ -4959,7 +4995,7 @@
         "quarterly": "财报披露后2日：正式NAV、组合退出与现金流；初步估计单列，不能充当最终财报"
       },
       "pending": [
-        "ARKVX/XOVR有效NAV、USVC10月29日之后交易NAV仍缺；USVC两次实际回购已补。VCX更新可比快照、DXYZ九月底同日市价与完整估值/费用仍待。",
+        "ARKVX/XOVR有效NAV、USVC10月29日之后交易NAV仍缺；VCX已补11月30日NAV但缺同日价格及回购执行，DXYZ九月底同日市价与完整估值/费用仍待。",
         "NSLR已核正式Q3与季末价格，但不是今日NAV/报价；RVI仍缺同日市场价。",
         "完整费用、份额稀释、回购执行及底层退出仍待逐项核验；保留原逾期，不宣称全部最新。"
       ],
@@ -5226,6 +5262,36 @@
               "url": "https://entrepreneurshares.com/factsheet/xovr"
             }
           ]
+        },
+        {
+          "date": "2026-12-20",
+          "title": "原九基金表补VCX月末净值及两只ETF同日快照",
+          "body": "VCX十一月底NAV26.34已回填；回购至多10%是授权，不是执行。旧九月价与溢价保留历史，不与新NAV拼算。RONB/AGIX十二月十八日同日快照分别约0.04%溢价、0.27%折价，原持仓和规模按各自日期更新。未核基金、五月Forward和评分不变。",
+          "source_period": "VCX 2026-11-30 NAV、12月14日授权；RONB/AGIX12月18日，RONB持仓12月17日",
+          "event_date": "2026-11-30 / 2026-12-14 / 2026-12-17 / 2026-12-18",
+          "announced_on": "VCX 2026-12-15；ETF首发时间未标",
+          "sources": [
+            {
+              "title": "SEC 424B3 12月15日补充全文：NAV、回购授权、组合与ATM；网页读取，直接下载403",
+              "url": "https://www.sec.gov/Archives/edgar/data/1867090/000121390026129744/ea0315502-01_424b3.htm",
+              "date": "2026-12-15"
+            },
+            {
+              "title": "VCX官网净值及明确观察日交叉核对",
+              "url": "https://fundrise.com/vcx",
+              "date": "网页首发日期未标；NAV观察2026-11-30"
+            },
+            {
+              "title": "RONB官方日净值/市价与逐日持仓表；未重读全部文件",
+              "url": "https://www.baroncapitalgroup.com/product-detail/baron-first-principles-etf-ronb",
+              "date": "首次发布时间未标；价格12月18日、持仓12月17日"
+            },
+            {
+              "title": "AGIX官方日净值/市场价与基金规模、份额；未重读完整底层估值",
+              "url": "https://kraneshares.com/etf/agix/",
+              "date": "首次发布时间未标；观察日2026-12-18"
+            }
+          ]
         }
       ],
       "checks": [
@@ -5291,6 +5357,10 @@
         {
           "date": "2026-12-18",
           "result": "USVC官方/nav页面返回200，但Daily NAV仍为$ --.--占位符；不以页面可达填新净值，不重算同日溢价。12月14日已核回购/半年报及XOVR季度敞口保留，其他基金和现价仍待。"
+        },
+        {
+          "date": "2026-12-20",
+          "result": "三只产品有新数值，XOVR静态入口只有占位、动态值未核；其余五只未重审。VCX组合分母不匹配原净资产权重，因此仅更NAV及直接影响说明，不改旧敞口或Forward。"
         }
       ]
     },
@@ -5421,7 +5491,7 @@
       ],
       "cadence": "quarterly",
       "baseline_as_of": "2026-06-17",
-      "last_checked": "2026-12-18",
+      "last_checked": "2026-12-20",
       "last_research_update": "2026-12-18",
       "next_due": "2026-10-14",
       "review_state": "partial",
@@ -5581,6 +5651,10 @@
               "date": "2026-12-17"
             }
           ]
+        },
+        {
+          "date": "2026-12-20",
+          "result": "交易所目录与公告转录再次命中12月16日会议/17日公告，原页18日已纳入，不重复算新进展。本轮未重读PDF全文或核后续发行注册、到账与客户验收。"
         }
       ]
     },

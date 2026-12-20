@@ -1,7 +1,7 @@
 {
   "week_label": "2026-W51",
-  "generated_at": "2026-12-19 08:15",
-  "data_time": "2026-12-19T00:15:19Z",
+  "generated_at": "2026-12-20 08:15",
+  "data_time": "2026-12-20T00:15:18Z",
   "regime": {
     "name": "宽松放水",
     "emoji": "🔵",
@@ -39,7 +39,7 @@
       "key": "dxy",
       "name": "DXY",
       "unit": "",
-      "value": 106.441,
+      "value": 106.29,
       "date": "2026-12-18",
       "freshness": "fresh"
     },
@@ -55,7 +55,7 @@
       "key": "oil",
       "name": "WTI油价",
       "unit": "$/b",
-      "value": 81.05,
+      "value": 81.25,
       "date": "2026-12-18",
       "freshness": "fresh"
     },
@@ -63,8 +63,8 @@
       "key": "usd_cny",
       "name": "USD/CNY",
       "unit": "",
-      "value": 6.7052,
-      "date": "2026-12-18",
+      "value": 6.695,
+      "date": "2026-12-19",
       "freshness": "fresh"
     },
     {
@@ -120,24 +120,24 @@
     },
     {
       "name": "消费/零售",
-      "prosperity": 40.3,
+      "prosperity": 40.5,
       "signal": "中性"
     },
     {
       "name": "科技/AI",
-      "prosperity": 40.2,
+      "prosperity": 40.4,
       "signal": "中性"
     },
     {
       "name": "银行/金融",
-      "prosperity": 24.3,
+      "prosperity": 24.4,
       "signal": "看淡"
     }
   ],
   "macro": [
     {
       "name": "利率",
-      "value": 50.2,
+      "value": 50.4,
       "label": "中性",
       "delta": null
     },
@@ -194,17 +194,17 @@
     },
     {
       "name": "消费/零售",
-      "value": 40.3,
+      "value": 40.5,
       "label": "中性"
     },
     {
       "name": "科技/AI",
-      "value": 40.2,
+      "value": 40.4,
       "label": "中性"
     },
     {
       "name": "银行/金融",
-      "value": 24.3,
+      "value": 24.4,
       "label": "承压"
     }
   ],
@@ -227,12 +227,12 @@
       {
         "variable": "oil",
         "name": "WTI油价",
-        "current": 81.05,
+        "current": 81.25,
         "base": 75,
-        "deviation_pct": 8.1,
+        "deviation_pct": 8.3,
         "weight": 0.2,
         "weight_pct": 20,
-        "contribution": 13.1
+        "contribution": 13.8
       },
       {
         "variable": "credit_spread",
@@ -257,12 +257,12 @@
       {
         "variable": "dxy",
         "name": "DXY",
-        "current": 106.44,
+        "current": 106.29,
         "base": 100,
-        "deviation_pct": 6.4,
+        "deviation_pct": 6.3,
         "weight": 0.15,
         "weight_pct": 15,
-        "contribution": 6.1
+        "contribution": 6.0
       }
     ],
     "hard_alerts_count": 2,
@@ -277,14 +277,14 @@
       },
       {
         "name": "天然气TTF",
-        "current": 70.45,
+        "current": 71.69,
         "base": 35,
-        "deviation_pct": 101.3,
+        "deviation_pct": 104.8,
         "direction": "偏高",
         "level": "极端偏离"
       }
     ],
-    "timestamp": "2026-12-19 08:15"
+    "timestamp": "2026-12-20 08:15"
   },
   "significant_deviations": [
     {
@@ -297,9 +297,9 @@
     },
     {
       "name": "天然气TTF",
-      "current": 70.45,
+      "current": 71.69,
       "base": 35,
-      "deviation_pct": 101.3,
+      "deviation_pct": 104.8,
       "direction": "偏高",
       "level": "极端偏离"
     }
@@ -308,7 +308,7 @@
     {
       "regime": "避险冲击",
       "met": false,
-      "total_gap": 14.17,
+      "total_gap": 14.32,
       "triggers": [
         {
           "name": "VIX",
@@ -321,15 +321,15 @@
           "name": "DXY",
           "need": ">",
           "threshold": 108,
-          "current": 106.44,
-          "gap": 1.56
+          "current": 106.29,
+          "gap": 1.71
         }
       ]
     },
     {
       "regime": "加息紧缩",
       "met": false,
-      "total_gap": 1.92,
+      "total_gap": 2.07,
       "triggers": [
         {
           "name": "Fed利率",
@@ -342,8 +342,8 @@
           "name": "DXY",
           "need": ">",
           "threshold": 108,
-          "current": 106.44,
-          "gap": 1.56
+          "current": 106.29,
+          "gap": 1.71
         },
         {
           "name": "VIX",
@@ -357,7 +357,7 @@
     {
       "regime": "宽松放水",
       "met": false,
-      "total_gap": 13.58,
+      "total_gap": 13.43,
       "triggers": [
         {
           "name": "Fed利率",
@@ -370,22 +370,22 @@
           "name": "DXY",
           "need": "<",
           "threshold": 95,
-          "current": 106.44,
-          "gap": 11.44
+          "current": 106.29,
+          "gap": 11.29
         }
       ]
     },
     {
       "regime": "滞胀",
       "met": false,
-      "total_gap": 30.75,
+      "total_gap": 30.4,
       "triggers": [
         {
           "name": "油价",
           "need": ">",
           "threshold": 100,
-          "current": 81.05,
-          "gap": 18.95
+          "current": 81.25,
+          "gap": 18.75
         },
         {
           "name": "Fed利率",
@@ -398,8 +398,8 @@
           "name": "DXY",
           "need": "<",
           "threshold": 95,
-          "current": 106.44,
-          "gap": 11.44
+          "current": 106.29,
+          "gap": 11.29
         }
       ]
     }
@@ -408,7 +408,7 @@
   "s2_state": "STRESSED_MILD",
   "s2_score": 0.3333333333333333,
   "macro_prosperity": {
-    "rate_n": 50.2,
+    "rate_n": 50.4,
     "usd_n": 54.9,
     "risk_n": 45.7,
     "energy_n": 56.7,
@@ -417,27 +417,27 @@
   "forward_rates": {
     "futures": {
       "curve": {
-        "2026-12": 4.0675,
-        "2027-01": 4.17,
+        "2026-12": 4.065,
+        "2027-01": 4.165,
         "2027-02": 4.35,
-        "2027-03": 4.43,
-        "2027-04": 4.53,
-        "2027-05": 4.605,
+        "2027-03": 4.435,
+        "2027-04": 4.535,
+        "2027-05": 4.61,
         "2027-06": 4.67,
-        "2027-07": 4.695,
+        "2027-07": 4.7,
         "2027-08": 4.715,
-        "2027-09": 4.72,
+        "2027-09": 4.715,
         "2027-10": 4.715,
         "2027-11": 4.69,
-        "2027-12": 4.665,
+        "2027-12": 4.655,
         "2028-01": 4.645,
-        "2028-02": 4.6
+        "2028-02": 4.59
       },
-      "current_rate": 4.0675,
-      "terminal_rate_12m": 4.665,
-      "rate_gap": -0.5975,
-      "cuts_priced_12m": -2.39,
-      "date": "2026-12-19"
+      "current_rate": 4.065,
+      "terminal_rate_12m": 4.655,
+      "rate_gap": -0.59,
+      "cuts_priced_12m": -2.36,
+      "date": "2026-12-20"
     },
     "polymarket": {
       "event_title": "Fed decision in December?",
@@ -449,7 +449,7 @@
       },
       "cut_probability": 100.0,
       "hold_probability": 0.0,
-      "date": "2026-12-19"
+      "date": "2026-12-20"
     }
   },
   "watermark": "黑森船长"

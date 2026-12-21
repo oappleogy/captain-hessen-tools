@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-20",
-  "last_checked_at": "2026-12-20T07:58:22.085293+00:00",
+  "as_of": "2026-12-21",
+  "last_checked_at": "2026-12-21T03:34:01.649020+00:00",
   "coverage_note": "首轮公开证据基线；持续扩展，不代表穷尽全市场。成熟度是研究归类，不是认证或投资评级。",
   "summary": "通信与接入已有可用组件；跨组织信任、任务交付和支付后的责任闭环，是判断基础设施成色的关键。",
   "layers": [
@@ -1136,9 +1136,47 @@
       "gap": "正式版本与首发日期、治理、实现、收费及A2A/AP2/x402兼容待查；不规范底层清算结算与商户履约售后，A402不自动等于x402兼容。",
       "related": [],
       "payment_source": "https://www.act-protocol.com/documentation/payment"
+    },
+    {
+      "id": "stripe-vault-agents",
+      "name": "Stripe Vault for agents",
+      "participant": "Stripe",
+      "layer": "payment",
+      "stage": "私有预览",
+      "scope": "相邻：银行卡支付凭证",
+      "capability": "代接Visa Intelligent Commerce与Mastercard Agent Pay；按已批准购买生成带金额限制和期限的凭证，商户仍负责处理交易。",
+      "source": "https://docs.stripe.com/agentic-commerce/concepts/agentic-tokens",
+      "checked_at": "2026-12-21",
+      "adoption": "12月18日官方Vault公告及当前Agentic tokens文档；未取得独立Agent客户、交易量或成功率证据。",
+      "gap": "仅选定用户私有预览，需平台入网；当前文档仅Visa/Mastercard。费用、地区、退款争议与生产采用待查，凭证取得不等于支付成功。",
+      "related": [],
+      "announcement_source": "https://stripe.com/blog/introducing-stripe-vault"
     }
   ],
   "events": [
+    {
+      "id": "stripe-vault-announcement-20261218",
+      "date": "2026-12-18",
+      "announcement_date": "2026-12-18",
+      "observed_at": "2026-12-21",
+      "type": "产品公告／Agent能力私有预览",
+      "title": "Stripe公布Vault，Agent支付凭证仍限私有预览",
+      "summary": "12月18日Vault官方文章介绍Agent凭证与多支付处理方使用；当前接入文档仅向选定用户开放。",
+      "impact": "助手开发者可减少直接保存银行卡信息的负担；商户受理、授权和售后仍需配套。",
+      "source": "https://stripe.com/blog/introducing-stripe-vault",
+      "projects": [
+        "stripe-vault-agents"
+      ],
+      "notify": false,
+      "reader_title": "助手替你付款，可以少接触真实银行卡号",
+      "reader_summary": "Stripe提供代管卡信息和生成购买凭证的方案，Agent能力仍需申请私有预览。",
+      "reader_impact": "不代表所有助手和商户已经能用；退款、争议和费用还要确认。",
+      "evidence_type": "厂商官方公告及接入文档",
+      "before": "地图未纳入该凭证服务；此前12月8日社交发布线索未独立确认",
+      "after": "12月18日正式博客及当前私有预览文档已核验，不认定首次推出日或全面GA",
+      "next_step": "查开放地区、单价、外部客户及失败付款/退款流程。",
+      "documentation_source": "https://docs.stripe.com/agentic-commerce/concepts/agentic-tokens"
+    },
     {
       "id": "a2a-go-290-20261117",
       "date": "2026-11-17",
@@ -1938,9 +1976,26 @@
       "layer": "identity",
       "source": "https://www.act-protocol.com/documentation/overview",
       "question": "12月20日已核ACT总纲/支付域范围及APASS官网说明，分别纳入规范与产品说明基线。继续查治理/版本、准入收费、撤销时效、独立采用及A2A/AP2/x402互操作；A402不能自动视为x402兼容。"
+    },
+    {
+      "name": "Stripe Vault for agents",
+      "source": "https://docs.stripe.com/agentic-commerce/concepts/agentic-tokens",
+      "question": "已核私有预览、Visa/Mastercard及平台入网要求；继续查费用、地区、退款争议和独立采用，不将Stripe全平台令牌量作Agent规模。",
+      "layer": "payment"
+    },
+    {
+      "name": "Lithic Strata",
+      "source": "https://www.lithic.com/blog/q4-2026-product-release-notes",
+      "question": "官方Q4发布说明已发现；具体私有测试准入、原始公告日期、费率、退款与采用待查，暂不计入项目。",
+      "layer": "payment"
     }
   ],
   "checks": [
+    {
+      "date": "2026-12-21",
+      "status": "部分核验",
+      "note": "接续12月20日并回看近7天，核验Stripe12月18日Vault公告与Agent凭证私有预览文档；Lithic Strata入待核验。Higress PR网页读取失败，不推定状态改变；其他队列未全量覆盖。研究底稿访问恢复，补20日记录。"
+    },
     {
       "date": "2026-12-20",
       "status": "部分核验",
@@ -2282,7 +2337,7 @@
       "now": "已有机票付款出票及预先授权购买咖啡的真实交易披露；企业限额采购数字服务已有试点。普遍开放与售后仍待验证。 国内支付宝已有把商户订单交给客户端付款并回传结果的接入说明，需签约且限APP支付。",
       "status": "已有授权和付款方案",
       "gap": "预算怎么算、授权怎么撤回、失败会不会重复扣款，仍需逐项验证。",
-      "next": "像给代付卡设规则：需要实测单笔与累计预算、收款方限制、撤销延迟，以及管理员能否改掉限制。 退款超时要先查原交易再重试；Go工具已有修复，但配置、过期与并发边界还需实测。 一笔钱分给多个收款方时，还要核对每个收款人是否在授权范围内；有分账功能不代表已替用户设好限制。 国内协会自律要求还包括清晰授权及便捷关闭、查询与投诉渠道；具体产品是否落实仍需核验。",
+      "next": "像给代付卡设规则：需要实测单笔与累计预算、收款方限制、撤销延迟，以及管理员能否改掉限制。 退款超时要先查原交易再重试；Go工具已有修复，但配置、过期与并发边界还需实测。 一笔钱分给多个收款方时，还要核对每个收款人是否在授权范围内；有分账功能不代表已替用户设好限制。 国内协会自律要求还包括清晰授权及便捷关闭、查询与投诉渠道；具体产品是否落实仍需核验。 银行卡凭证代管已有私有预览，可减少助手接触卡号；仍需商户受理和退款证据。",
       "projects": [
         "ap2",
         "x402",
@@ -2304,7 +2359,8 @@
         "basis-theory",
         "aws-agentcore-payments",
         "antom-agent-pay",
-        "agentpay402-mcp"
+        "agentpay402-mcp",
+        "stripe-vault-agents"
       ]
     },
     {
@@ -2460,7 +2516,7 @@
       "model": "按成功处理笔数或交易额；另有网络等费用",
       "judgment": "可量化单价，规模待证明",
       "moat": "可靠结算、合规接入、风控与分发",
-      "evidence": "Coinbase 2026-03-11 公告：每月前 1,000 笔免费，之后 $0.001 / 笔（该 facilitator 服务口径）；Circle 2026-04-29 的免逐笔 gas 描述不等于零总费用，最低付款金额不作收费单价，完整费用待核验。 2026-11-03核验Coinbase Q3财报第14页：CDP TPV排除x402，不能代表Agent支付量，更不是Agent收入或利润。 P2Flux文档（2026-11-04核验）：逐笔结算收max(1%, $0.003)，预付批量模式3%；模式口径不同，不能当作行业统一费率。 Alchemy AgentPay价目（2026-11-08核验）：Growth每月$20含2万请求，超量$1.50/千请求；Free仅测试资金100请求/月。请求不等于成功交易，此处不是支付网络等全部费用或净收入。 2026-11-13核验PayAI：按网络每笔消耗积分，1美元=1000积分，首次1000积分免费；网络gas加价每日更新，不按金额抽成。动态单价表未加载，不能套用单一费率估收入。 2026-11-23核验Stripe机器支付：卡最低0.50美元，稳定币最低0.01 USDC；MPP会话可按更小增量计费但最低结算0.01 USDC。这是金额门槛，不是服务费率。 11月24日补核MPP会话：不足一分结算尾数会被舍弃，应区分计量收入与实际入账；示例单价不是平台统一费率。 批量结算凭证验证通过不等于已入账；本轮安全公告未披露实际损失金额。 AWS文档另列Marketplace报价通过AWS账单支付的路径；账单金额不等于平台收入，费率与退款待查。 2026-12-03核验AWS：支付编排API无额外收费，处理费由PSP收取；微支付按CDP/Privy钱包操作收费，其他云能力另计。未把示例价格当统一费率。 12月6日补核Krungthai银行账户概念验证，公告未披露费率或分成，不能据此推算收入。 Antom11月19日交易与试点公告未披露费率、分成或规模，不能据此推算收入。 2026-12-15核验x402 SVM日志：分账能力不证明抽成比例或收入；优先费可配置不是完整服务报价。 2026-12-16核验AgentPay402 Alpha条款：平台服务费当前免费；买方另付API与链上费用。未取得平台收入或利润证据。 2026-12-19核验支付宝移动智能体支付：需签约且仅APP支付；文档未给Agent专门单价、实际付款方与分成，不能按交易额推算收入或利润。",
+      "evidence": "Coinbase 2026-03-11 公告：每月前 1,000 笔免费，之后 $0.001 / 笔（该 facilitator 服务口径）；Circle 2026-04-29 的免逐笔 gas 描述不等于零总费用，最低付款金额不作收费单价，完整费用待核验。 2026-11-03核验Coinbase Q3财报第14页：CDP TPV排除x402，不能代表Agent支付量，更不是Agent收入或利润。 P2Flux文档（2026-11-04核验）：逐笔结算收max(1%, $0.003)，预付批量模式3%；模式口径不同，不能当作行业统一费率。 Alchemy AgentPay价目（2026-11-08核验）：Growth每月$20含2万请求，超量$1.50/千请求；Free仅测试资金100请求/月。请求不等于成功交易，此处不是支付网络等全部费用或净收入。 2026-11-13核验PayAI：按网络每笔消耗积分，1美元=1000积分，首次1000积分免费；网络gas加价每日更新，不按金额抽成。动态单价表未加载，不能套用单一费率估收入。 2026-11-23核验Stripe机器支付：卡最低0.50美元，稳定币最低0.01 USDC；MPP会话可按更小增量计费但最低结算0.01 USDC。这是金额门槛，不是服务费率。 11月24日补核MPP会话：不足一分结算尾数会被舍弃，应区分计量收入与实际入账；示例单价不是平台统一费率。 批量结算凭证验证通过不等于已入账；本轮安全公告未披露实际损失金额。 AWS文档另列Marketplace报价通过AWS账单支付的路径；账单金额不等于平台收入，费率与退款待查。 2026-12-03核验AWS：支付编排API无额外收费，处理费由PSP收取；微支付按CDP/Privy钱包操作收费，其他云能力另计。未把示例价格当统一费率。 12月6日补核Krungthai银行账户概念验证，公告未披露费率或分成，不能据此推算收入。 Antom11月19日交易与试点公告未披露费率、分成或规模，不能据此推算收入。 2026-12-15核验x402 SVM日志：分账能力不证明抽成比例或收入；优先费可配置不是完整服务报价。 2026-12-16核验AgentPay402 Alpha条款：平台服务费当前免费；买方另付API与链上费用。未取得平台收入或利润证据。 2026-12-19核验支付宝移动智能体支付：需签约且仅APP支付；文档未给Agent专门单价、实际付款方与分成，不能按交易额推算收入或利润。 2026-12-21核验Stripe Vault：未取得Agent专门单价或收入；Stripe累计存储令牌规模不代表Agent需求。",
       "source": "https://www.coinbase.com/developer-platform/discover/launches/x402facilitator-polygon",
       "checked_at": "2026-10-08",
       "evidence_source": "https://investor.coinbase.com/files/content_files/Q3_26-Earnings-Deck.pdf",
@@ -2473,7 +2529,8 @@
       "aws_pricing_source": "https://aws.amazon.com/bedrock/agentcore/pricing/",
       "krungthai_source": "https://www.mastercard.com/news/ap/en/newsroom/press-releases/en/2026/mastercard-and-krungthai-bank-expand-agentic-commerce-with-bank-account-payments/",
       "antom_source": "https://www.mastercard.com/news/ap/en/newsroom/press-releases/en/2026/mastercard-and-ant-international-advance-trusted-agentic-commerce-in-asia-pacific/",
-      "alipay_mobile_source": "https://aipay.alipay.com/docs/agent-pay/mobile-agent-pay.html"
+      "alipay_mobile_source": "https://aipay.alipay.com/docs/agent-pay/mobile-agent-pay.html",
+      "stripe_vault_source": "https://stripe.com/blog/introducing-stripe-vault"
     },
     {
       "layer": "commerce",

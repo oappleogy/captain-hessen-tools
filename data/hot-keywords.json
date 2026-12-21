@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-20 08:15",
-  "date": "2026-12-20",
+  "last_updated": "2026-12-21 08:15",
+  "date": "2026-12-21",
   "generation_model": "MiniMax-M2.5",
   "source_counts": {
     "wallstreetcn": 0,
@@ -10,88 +10,125 @@
   },
   "keywords": [
     {
-      "keyword": "AI估值分歧",
-      "heat": 94,
-      "category": "ai-tech",
-      "summary": "市场围绕规模达4.5万亿美元的AI议题产生重大分歧",
-      "sources": [
-        "Bloomberg.com"
-      ],
-      "evidence": [
-        {
-          "source": "Google News / Bloomberg.com",
-          "time": "12-19 22:00",
-          "text": "AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market - Bloomberg.com"
-        }
-      ]
-    },
-    {
-      "keyword": "霍尔木兹油轮爆炸",
-      "heat": 92,
+      "keyword": "美国AI芯片出口管制",
+      "heat": 90,
       "category": "geo",
-      "summary": "霍尔木兹海峡附近四艘油轮发生爆炸，原油运输风险升温",
+      "summary": "参议院通过AI芯片出口管制法案，涉对华转移争议，芯片产业地缘博弈升温",
       "sources": [
-        "财联社",
-        "New York Post"
+        "Google News / CNBC",
+        "Google News / NBC News"
       ],
       "evidence": [
         {
-          "source": "财联社",
-          "time": "12-20 00:23",
-          "text": "【伊朗称霍尔木兹海峡以东两艘油轮发生爆炸】财联社12月20日电，当地时间19日，伊朗伊斯兰革命卫队海军宣布，在过去几个小时内，两艘正在进行原油“船对船”转运作业的油轮，在霍尔木兹海峡以东海域发生爆炸并起火。加上这两艘船，自当天清晨以来，在霍尔木兹海峡附近发生爆炸的油轮总数已达四艘。"
+          "source": "Google News / CNBC",
+          "time": "12-21 01:39",
+          "text": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House - CNBC"
         },
         {
-          "source": "Google News / New York Post",
-          "time": "12-20 00:56",
-          "text": "Iran widens maritime war beyond Strait of Hormuz, targeting ships at anchor - New York Post"
+          "source": "Google News / NBC News",
+          "time": "12-20 23:34",
+          "text": "Tim Scott says he’s unsure Howard Lutnick gave ‘the whole truth’ at hearing on chip diversion to China - NBC News"
         }
       ]
     },
     {
-      "keyword": "俄炼油厂遇袭",
-      "heat": 87,
+      "keyword": "霍尔木兹海峡船舶遇袭",
+      "heat": 86,
       "category": "geo",
-      "summary": "乌克兰袭击俄罗斯大型炼油厂，燃料供应与能源设施风险上升",
+      "summary": "散货船遭不明抛射物击中起火，航运与原油供应风险溢价上升",
+      "sources": [
+        "财联社",
+        "Google News / Al Jazeera"
+      ],
+      "evidence": [
+        {
+          "source": "财联社",
+          "time": "12-21 08:15",
+          "text": "【霍尔木兹海峡发生船舶遇袭事件 一散货船起火】财联社12月21日电，英国海上贸易行动办公室12月20日通报，霍尔木兹海峡发生一起海上安全事件，一散货船船长报告称，船尾右舷遭不明抛射物击中，随后起火。英国海上贸易行动办公室提醒过往船舶提高警惕，谨慎通行，并报告任何可疑活动。目前，相关部门正在对此事展开调查。"
+        },
+        {
+          "source": "Google News / Al Jazeera",
+          "time": "12-21 00:56",
+          "text": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea - Al Jazeera"
+        }
+      ],
+      "tool": {
+        "href": "s2-certainty.html",
+        "label": "确定性引擎"
+      }
+    },
+    {
+      "keyword": "芯片企业密集赴港IPO",
+      "heat": 82,
+      "category": "ai-tech",
+      "summary": "曦华科技、芯天下、精实测控同期招股，港股科技IPO窗口重新活跃",
       "sources": [
         "财联社"
       ],
       "evidence": [
         {
           "source": "财联社",
-          "time": "12-20 07:15",
-          "text": "【乌方称袭击俄罗斯南部一处炼油厂】财联社12月20日电，乌克兰武装部队总参谋部在社交媒体发文称，18日晚至19日凌晨，乌军袭击了位于俄罗斯克拉斯诺达尔边疆区的伊利斯基炼油厂。乌军总参谋部称，过去一夜，伊利斯基炼油厂所在的谢韦尔斯基区发生多起爆炸和火灾。该炼油厂是俄南部最大的炼油厂之一，每年加工石油约660万吨，为俄罗斯军队供应燃料。此外，过去一夜，乌军还袭击了克拉斯诺达尔边疆区滨海阿赫塔尔斯克市一"
+          "time": "12-21 07:35",
+          "text": "【AI芯片制造商曦华科技拟通过香港IPO募资4.51亿港元】财联社12月21日电，据在香港交易所发布的文件，深圳曦华科技股份有限公司将在香港首次公开招股(IPO)中发行约1160万股股票，每股价格为38.88港元。公司拟通过此次发行募集约4.51亿港元（5760万美元），预计12月30日开始交易。"
+        },
+        {
+          "source": "财联社",
+          "time": "12-21 07:30",
+          "text": "【存储芯片厂商芯天下香港IPO拟募资不超过7.09亿港元】财联社12月21日电，根据呈交香港交易所的公告，芯天下拟在香港首次公开募股(IPO)中发售约1380万股股份，招股价区间为每股34.4港元至51.4港元。若不计超额配售权，该公司拟募资不超过7.09亿港元；预计12月30日挂牌上市。"
+        },
+        {
+          "source": "财联社",
+          "time": "12-21 07:48",
+          "text": "【精实测控香港IPO拟筹资不超过4.2亿港元】财联社12月21日电，根据呈交香港交易所的公告，精实测控在香港首次公开募股(IPO)中发售约1140万股股份，招股价区间为每股26.31港元至36.83港元。不计超额配售权，该公司拟募资不超过4.2亿港元，预计12月30日挂牌上市。"
         }
       ]
     },
     {
-      "keyword": "智能体券商交易",
-      "heat": 84,
-      "category": "ai-tech",
-      "summary": "罗宾汉将AI智能体接入交易平台，部分交易仍需人工批准",
+      "keyword": "俄乌战事与黑海航运",
+      "heat": 79,
+      "category": "geo",
+      "summary": "俄乌互袭致黑海商船遇袭激增，能源与粮食运输通道风险加剧",
       "sources": [
-        "财联社"
+        "Google News / AP News",
+        "Google News / Al Jazeera"
+      ],
+      "evidence": [
+        {
+          "source": "Google News / AP News",
+          "time": "12-21 04:05",
+          "text": "Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles - AP News"
+        },
+        {
+          "source": "Google News / Al Jazeera",
+          "time": "12-21 00:56",
+          "text": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea - Al Jazeera"
+        }
+      ]
+    },
+    {
+      "keyword": "英伟达机器人与AI生态",
+      "heat": 76,
+      "category": "ai-tech",
+      "summary": "GEAR实验室推SuperSONIC突破机器人泛化，AI智能体与端侧算力持续催化",
+      "sources": [
+        "财联社",
+        "微博热搜"
       ],
       "evidence": [
         {
           "source": "财联社",
-          "time": "12-20 07:30",
-          "text": "【美国在线券商罗宾汉将智能体交易功能接入ChatGPT、Grok等平台】财联社12月20日电，美国在线券商罗宾汉（Robinhood）近日宣布推出智能体交易服务，用户可通过其Muse连接器及ChatGPT、Grok Bot插件，将AI智能体接入罗宾汉交易MCP服务器，用于资产研究、投资组合分析及提出或执行交易。通过Muse和ChatGPT进行的智能体交易目前均需人工批准，Grok用户则可自行选择是"
-        }
-      ]
-    },
-    {
-      "keyword": "英伟达国安咨询",
-      "heat": 80,
-      "category": "ai-tech",
-      "summary": "英伟达董事会就黄仁勋回归事宜咨询美国国家安全官员",
-      "sources": [
-        "Reuters"
-      ],
-      "evidence": [
+          "time": "12-21 07:57",
+          "text": "①英伟达GEAR实验室推出SuperSONIC，机构称大模型有望突破机器人泛化能力瓶颈，加速规模商业化，这家公司推出了端云混合大模型机器人大脑解决方案；\n②国家数据局强调培育壮大数据基础设施企业，分析师看好数据要素流通与基础设施建设迎来加速契机，这家公司是国内数据中心智能化领域贯穿全生命周期的头部企业；\n③苹果Siri团队正在研发可在iPhone等设备上运行的新一代AI智能体。"
+        },
         {
-          "source": "Google News / Reuters",
-          "time": "12-19 23:58",
-          "text": "Nvidia board consulted US national security officials before Huang's return - Reuters"
+          "source": "微博热搜",
+          "time": "",
+          "text": "英伟达回应Anthropic限制AI研究"
+        },
+        {
+          "source": "财联社",
+          "time": "12-21 07:37",
+          "text": "①半导体材料+PEEK；半导体材料已有相关产品实现供应，在售产品包括PEEK、PEI、TPI等高性能材料，这家公司已布局电子信息、新能源、医药、环保四个领域；\n②端侧AI+高速互联，深度卡位北美与国内头部大模型及硬件厂商的端侧产品，这家公司新一代高速铜方案已量产，高速光模块陆续获量产订单，并在AIPC与机器人方向布局。"
         }
       ],
       "tool": {
@@ -100,264 +137,278 @@
       }
     },
     {
-      "keyword": "AI航空管制",
-      "heat": 74,
-      "category": "ai-tech",
-      "summary": "美国航空管理局负责人据报推动扩大人工智能空管应用",
-      "sources": [
-        "Gizmodo"
-      ],
-      "evidence": [
-        {
-          "source": "Google News / Gizmodo",
-          "time": "12-20 02:07",
-          "text": "FAA Head Reportedly Pushing for More AI Air Traffic Control - Gizmodo"
-        }
-      ]
-    },
-    {
-      "keyword": "黑海商船遇袭",
-      "heat": 73,
-      "category": "geo",
-      "summary": "三艘商船在黑海沿岸遭无人机袭击，欧盟追加海上安全投入",
-      "sources": [
-        "财联社"
-      ],
-      "evidence": [
-        {
-          "source": "财联社",
-          "time": "12-20 07:12",
-          "text": "【欧盟称将加大投资以加强黑海海上安全】当地时间19日，欧盟委员会主席冯德莱恩就3艘商船在黑海遭袭发表声明，重申欧盟将额外调动7000万欧元，用于加强罗马尼亚和保加利亚沿海的搜救能力，并加快建立黑海海事安全中心。冯德莱恩称，黑海的安全关系到整个欧盟的安全。她还呼吁，将围绕乌克兰危机提出的停火安排扩大至黑海海域及其沿岸地区。罗马尼亚此前表示，当地时间18日，有3艘商船在罗马尼亚黑海沿岸遭无人机袭击。"
-        }
-      ]
-    },
-    {
-      "keyword": "红海港口威胁",
+      "keyword": "韩国出口同比增83.5%",
       "heat": 72,
-      "category": "geo",
-      "summary": "胡塞武装警告打击沙特吉达港等红海港口，航运风险上升",
+      "category": "macro",
+      "summary": "韩国12月出口数据强劲，亚洲外贸与周期股情绪同步改善",
       "sources": [
         "财联社"
       ],
       "evidence": [
         {
           "source": "财联社",
-          "time": "12-20 05:01",
-          "text": "【也门胡塞武装对沙特吉达港等地发出袭击警告】财联社12月20日电，当地时间19日晚，也门胡塞武装发表声明称，沙特吉达港以及沙特在红海沿岸的所有港口都将成为胡塞武装的打击目标，以回应沙特方面对也门拉斯伊萨港的袭击。声明警告上述港口的工作人员、雇员以及附近人员立即撤离，并远离相关区域。同时，呼吁所有航运公司立即将船舶撤出上述港口。沙特阿拉伯主导的多国联军发言人图尔基·马利基19日晚称，联军打击了也门胡"
-        }
-      ]
-    },
-    {
-      "keyword": "美国风暴物流",
-      "heat": 70,
-      "category": "industry",
-      "summary": "大范围风暴或影响美国东部交通、航班及假日出行安排",
-      "sources": [
-        "财联社",
-        "NPR"
-      ],
-      "evidence": [
-        {
-          "source": "财联社",
-          "time": "12-20 06:58",
-          "text": "【大范围风暴天气将给全美多地带来恶劣天气】财联社12月20日电，当地时间19日，据美国国家气象局天气预报中心预测，受大范围风暴天气影响，未来一周美国北部大平原、中西部北部及五大湖部分地区可能出现降雪，东南部、中大西洋沿岸及东北部地区可能遭遇强降雨和大风。23日左右，美国东部交通或因恶劣天气受到严重影响，部分航班或将出现延误或取消，届时数百万民众的假期出行可能将受到影响。气象专家警告称，此次降雨和降"
+          "time": "12-21 08:01",
+          "text": "财联社12月21日电，韩国12月1日至20日出口同比增长83.5%。"
         },
         {
-          "source": "Google News / NPR",
-          "time": "12-20 06:31",
-          "text": "'Pack your patience,' DOT says, as storms threaten holiday travel - NPR"
+          "source": "财联社",
+          "time": "12-21 08:01",
+          "text": "财联社12月21日电，韩国KOSPI指数开盘上涨1.21%；日经225指数高开0.95%。"
         }
       ]
     },
     {
-      "keyword": "美国对以军售",
-      "heat": 68,
+      "keyword": "伊朗制裁下政府关停",
+      "heat": 70,
       "category": "geo",
-      "summary": "美国计划向以色列运送价值60亿美元武器，引发民主党反对",
+      "summary": "美国制裁收紧叠加能源紧张，伊朗宣布周二关闭政府部门以节省能源",
       "sources": [
-        "BBC"
+        "Google News / CBS News"
       ],
       "evidence": [
         {
-          "source": "Google News / BBC",
-          "time": "12-20 03:12",
-          "text": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel - BBC"
+          "source": "Google News / CBS News",
+          "time": "12-20 22:09",
+          "text": "Iran orders government shutdown on Tuesday to save energy as U.S. sanctions tighten - CBS News"
         }
       ]
     },
     {
-      "keyword": "俄美乌三方谈判",
-      "heat": 66,
-      "category": "geo",
-      "summary": "俄罗斯表示条件成熟时愿参加下一轮俄美乌三方谈判",
+      "keyword": "国常会部署公立医院与预算改革",
+      "heat": 68,
+      "category": "macro",
+      "summary": "李强主持国常会，听取公立医院改革进展并研究预算管理制度改革",
       "sources": [
         "财联社"
       ],
       "evidence": [
         {
           "source": "财联社",
-          "time": "12-20 02:32",
-          "text": "【俄副外长：俄愿在条件成熟时参加下轮俄美乌三方谈判】财联社12月20日电，当地时间12月19日，俄罗斯外交部官网刊登副外长加卢津接受专访的文章。加卢津表示，俄方愿意在条件成熟时参加下一轮乌克兰问题俄美乌三方谈判。他表示，此类会晤已取得实际成效，尤其是在人道主义方面，但现在讨论会谈时间和地点还为时尚早。加卢津表示，此前俄美乌三方谈判时，欧洲方面以各种借口试图插手，但未能提出任何建设性建议。加卢津表示"
+          "time": "12-21 08:00",
+          "text": "【财联社12月21日早间新闻精选】\n1、国务院总理李强18日主持召开国务院常务会议，听取公立医院改革工作进展情况汇报，研究预算管理制度改革有关工作，部署防灾减灾救灾和安全生产工作。\n2、王毅19日在上海出席世界人工智能合作组织理事会全体会议时表示，作为东道国，中国政府将为合作组织开展工作提供全力支持。并发布六项务实举措。\n3、中国证监会主席吴清17日在北京召开座谈会，积极助力稳就业、稳企业、稳市场"
         }
       ]
     },
     {
-      "keyword": "澳洲政府网络事件",
+      "keyword": "世界人工智能合作组织",
       "heat": 64,
       "category": "ai-tech",
-      "summary": "澳大利亚内政部遭遇网络安全事件，部分非核心服务暂停",
+      "summary": "王毅任理事会议发表六项务实举措，中国牵头全球AI合作议程",
       "sources": [
         "财联社"
       ],
       "evidence": [
         {
           "source": "财联社",
-          "time": "12-20 07:54",
-          "text": "【澳大利亚内政部遭遇网络安全事件 部分线上服务暂停】财联社12月20日电，澳大利亚内政部表示，该部门正处理一起影响部分非核心线上服务的网络安全事件。作为预防措施，部门已暂时关闭部分在线表格和门户网站，以便开展调查，并在可行情况下提供替代渠道，确保公众继续使用受影响的服务。内政部未披露事件的具体性质及影响范围。"
+          "time": "12-21 08:00",
+          "text": "【财联社12月21日早间新闻精选】\n1、国务院总理李强18日主持召开国务院常务会议，听取公立医院改革工作进展情况汇报，研究预算管理制度改革有关工作，部署防灾减灾救灾和安全生产工作。\n2、王毅19日在上海出席世界人工智能合作组织理事会全体会议时表示，作为东道国，中国政府将为合作组织开展工作提供全力支持。并发布六项务实举措。\n3、中国证监会主席吴清17日在北京召开座谈会，积极助力稳就业、稳企业、稳市场"
+        },
+        {
+          "source": "财联社",
+          "time": "12-21 07:56",
+          "text": "【投资日历：周一资本市场大事提醒】\n①今日暂无新股申购。\n②第五届中国机器人产业大会暨2026深圳湾具身智能生态大会将于12月21日至22日举行。\n③2026中华老字号中医药发展大会将于12月21日至23日举行。\n④2026人工智能与资本市场研究会议将于12月21日在北京举行。\n⑤2026第五届热塑性复合材料产业大会将于12月21日至22日在湖南长沙举行。\n⑥Anthropic将于12月21日开盘"
+        }
+      ]
+    },
+    {
+      "keyword": "纳指100调样跨境ETF换仓",
+      "heat": 62,
+      "category": "finance",
+      "summary": "纳斯达克100年度成份调整临近，29只境内QDII产品将被动调仓",
+      "sources": [
+        "财联社"
+      ],
+      "evidence": [
+        {
+          "source": "财联社",
+          "time": "12-21 07:29",
+          "text": "【纳斯达克100指数调样在即 多只跨境ETF将跟随调仓】财联社12月21日电，纳斯达克100指数实施年度成份股调整在即，境内直接跟踪该指数的QDII（合格境内机构投资者）指数基金也将迎来相应的组合调整。万得数据显示，截至12月20日，境内共有18家基金管理人布局跟踪纳斯达克100指数的QDII指数基金，涉及29只产品（不同份额合并计算）。其中，12只为跨境ETF（交易型开放式指数基金），合计规模达"
         }
       ],
       "tool": {
-        "href": "mythos-tracker.html",
-        "label": "Mythos 追踪"
+        "href": "s2-battle.html",
+        "label": "S2 战场"
       }
     },
     {
-      "keyword": "国家电投发电创新高",
-      "heat": 62,
-      "category": "industry",
-      "summary": "国家电投日发电量创历史新高，迎峰度冬保供压力上升",
+      "keyword": "A股限售股解禁189亿",
+      "heat": 60,
+      "category": "finance",
+      "summary": "10家公司合计189.42亿元限售股今日解禁，短期供给压力受关注",
       "sources": [
         "财联社"
       ],
       "evidence": [
         {
           "source": "财联社",
-          "time": "12-19 22:46",
-          "text": "【国家电投集团：12月18日集团全口径日发电量达24.30亿千瓦时 创历史新高】财联社12月19日电，据国家电投集团消息，12月以来，受超强厄尔尼诺影响，我国多地出现持续雨雪冰冻天气，影响范围广、降雪强度大，全国用电、用热负荷持续攀升。面对严峻复杂的保供形势，国家电投集团全力保障迎峰度冬能源电力供应。12月16日，集团火电板块煤电机组开机率、负荷率分别达90.69%和70.37%，日发电量达14."
+          "time": "12-21 07:33",
+          "text": "【A股限售股解禁一览：189.42亿元市值限售股今日解禁】财联社12月21日电，Wind数据显示，周一（12月21日），共有10家公司限售股解禁，合计解禁量为5.11亿股，按最新收盘价计算，合计解禁市值为189.42亿元。从解禁量来看，海看股份、安邦护卫、致欧科技解禁量居前，解禁股数分别为2.95亿股、8693.55万股、5031.7万股。从解禁市值来看，优迅股份、海看股份、安邦护卫解禁市值居前，"
         }
       ]
     },
     {
-      "keyword": "以色列政局动荡",
-      "heat": 60,
-      "category": "geo",
-      "summary": "内塔尼亚胡据报呼吁推翻艾森科特政府，以色列抗议加剧",
-      "sources": [
-        "Reuters"
-      ],
-      "evidence": [
-        {
-          "source": "Google News / Reuters",
-          "time": "12-20 06:01",
-          "text": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent - Reuters"
-        }
-      ]
-    },
-    {
-      "keyword": "金饰价格大跌",
+      "keyword": "红利资产底仓价值重估",
       "heat": 58,
       "category": "finance",
-      "summary": "金饰克价年内累计下跌超过600元，购金成本明显下降",
-      "sources": [
-        "微博热搜"
-      ],
-      "evidence": [
-        {
-          "source": "微博热搜",
-          "time": "",
-          "text": "金饰克价年内已暴跌超600元"
-        }
-      ]
-    },
-    {
-      "keyword": "以阿关系深化",
-      "heat": 57,
-      "category": "geo",
-      "summary": "以色列与阿联酋领导人首次通话，讨论深化双边关系合作",
+      "summary": "44只红利基金近一周创净值新高，公募权益配置逻辑转向高股息防御",
       "sources": [
         "财联社"
       ],
       "evidence": [
         {
           "source": "财联社",
-          "time": "12-20 08:14",
-          "text": "【以色列总理与阿联酋总统通话讨论深化双边关系】财联社12月20日电，以色列总理艾森科特19日晚与阿联酋总统穆罕默德通电话，双方就深化两国关系、拓展合作等议题进行讨论。这是艾森科特就任以色列总理以来首次与穆罕默德通电话。以色列总理办公室当天发表声明说，艾森科特感谢穆罕默德此前对其就任总理表示祝贺，并对穆罕默德推动签署有关以色列与阿拉伯国家关系正常化的“亚伯拉罕协议”、促成两国建立外交关系表示赞赏。艾"
+          "time": "12-21 07:23",
+          "text": "【红利资产表现抢眼 公募权益配置中的底仓价值正在被重新定价】财联社12月21日电，在近期的市场波动中，红利资产表现抢眼，不少上市公司股价创下历史新高。重仓红利资产的主动权益基金与红利指数基金净值同步走强，44只红利基金在近一周（12月14日至12月18日）创下净值历史新高，成为公募权益产品线中辨识度较高的积极信号。Wind数据显示，截至12月18日，全市场红利基金共305只（主要统计产品名称中含“"
         }
       ]
     },
     {
-      "keyword": "笔记本涨价",
+      "keyword": "白银黄金价格上涨",
       "heat": 55,
-      "category": "industry",
-      "summary": "笔记本电脑价格显著上涨，商家经营与消费需求受关注",
+      "category": "finance",
+      "summary": "现货白银日内涨1%至43.36美元，市场憧憬金价升至5000美元",
       "sources": [
+        "财联社",
         "微博热搜"
       ],
       "evidence": [
         {
+          "source": "财联社",
+          "time": "12-21 07:16",
+          "text": "财联社12月21日电，现货白银日内涨幅扩大至1%，报43.36美元/盎司。"
+        },
+        {
           "source": "微博热搜",
           "time": "",
-          "text": "笔记本电脑价格涨疯了商家愁死了"
+          "text": "金价有望涨至5000美元"
         }
       ]
     },
     {
-      "keyword": "地震灾害风险",
-      "heat": 53,
+      "keyword": "科技平台反垄断执法",
+      "heat": 54,
       "category": "macro",
-      "summary": "土耳其发生5.5级地震，日本北海道发布大规模地震预警",
+      "summary": "官方媒体发声严查算法共谋、排他协议与掠夺性定价，平台监管趋严",
       "sources": [
-        "财联社",
-        "The Japan Times"
+        "财联社"
       ],
       "evidence": [
         {
           "source": "财联社",
-          "time": "12-20 06:18",
-          "text": "【土耳其发生5.5级地震 震源深度10千米】财联社12月20日电，中国地震台网正式测定：12月20日05时36分在土耳其（北纬38.95度，东经43.75度）发生5.5级地震，震源深度10千米。"
-        },
-        {
-          "source": "Google News / The Japan Times",
-          "time": "12-19 15:27",
-          "text": "Huge quake advisory issued after Hokkaido temblor - The Japan Times"
+          "time": "12-21 08:02",
+          "text": "【经济日报金观平：防止资本异化为创新“堵门人”】财联社12月21日电，经济日报金观平文章指出，防止资本借助技术优势构筑垄断壁垒，需要疏堵结合，推动其回归扶持创新、赋能产业的本位。该管的要管住。通过完善反垄断和公平竞争规制，针对算法共谋、排他性协议、掠夺性定价等破坏公平竞争的行为保持执法刚性，依法查处各类利用技术、资本优势排除、限制竞争的行为，让技术优势更多依靠持续创新来维持。资本绝不能无序扩张，也"
         }
       ]
     },
     {
-      "keyword": "塞尔维亚军工厂爆炸",
-      "heat": 50,
+      "keyword": "信达生物收购浦合医药",
+      "heat": 52,
       "category": "industry",
-      "summary": "塞尔维亚军工厂爆炸造成重大伤亡，调查寻求国际专家协助",
+      "summary": "15亿元现金全资收购获PRMT5等靶点管线，创新药并购整合提速",
       "sources": [
-        "财联社",
-        "AP News"
+        "财联社"
       ],
       "evidence": [
         {
           "source": "财联社",
-          "time": "12-20 07:26",
-          "text": "【塞尔维亚寻求国际专家协助调查军工厂爆炸事故】财联社12月20日电，塞尔维亚国家安全委员会19日召开会议，决定应检方请求，寻求国际专家协助调查“第一火花”军工厂爆炸事故。位于贝尔格莱德西南郊巴里奇地区的“第一火花”军工厂12日凌晨发生爆炸。塞尔维亚官方公布的最新数据显示，爆炸造成16人丧生，超过1700人受伤。事故现场明火已于16日扑灭。丘皮奇介绍，军工厂厂区内部勘查工作17日启动。同时，塞尔维亚"
-        },
-        {
-          "source": "Google News / AP News",
-          "time": "12-20 02:44",
-          "text": "Serbia seeks international help to investigate blasts at an explosives factory - AP News"
+          "time": "12-21 07:53",
+          "text": "【信达生物：拟15亿元现金全资收购浦合医药】财联社12月21日电，信达生物公告，公司将全资收购苏州浦合医药科技有限公司，交易对价包含15亿元现金付款及未来与对外授权收入相关的潜在有条件付款。本次交易完成后，浦合医药将成为公司全资附属公司，公司将获得涵盖RAS资产组合、合成致死通路主要靶点PRMT5和MAT2A、STAT6等前沿靶点的早期管线资产组合及小分子药化研发团队。本次交易须待常规交割条件达成"
         }
       ]
     },
     {
-      "keyword": "加沙空袭持续",
+      "keyword": "美国年度国防法案失败",
+      "heat": 50,
+      "category": "geo",
+      "summary": "国防法案六十年來首次未获通过，叠加情报权临时延期引发政策不确定性",
+      "sources": [
+        "Google News / CNBC",
+        "Google News / NBC News"
+      ],
+      "evidence": [
+        {
+          "source": "Google News / CNBC",
+          "time": "12-21 04:07",
+          "text": "Annual defense bill fails for first time in over six decades - CNBC"
+        },
+        {
+          "source": "Google News / NBC News",
+          "time": "12-20 23:12",
+          "text": "U.S. spy powers set for temporary extension, but defense bill fails to advance - NBC News"
+        }
+      ],
+      "tool": {
+        "href": "s2-certainty.html",
+        "label": "确定性引擎"
+      }
+    },
+    {
+      "keyword": "沙特利雅得防空警报",
       "heat": 48,
       "category": "geo",
-      "summary": "以军空袭加沙南部造成至少三人死亡，中东冲突风险延续",
+      "summary": "利雅得地区响起防空警报，中东冲突外溢风险再度抬升",
       "sources": [
         "财联社"
       ],
       "evidence": [
         {
           "source": "财联社",
-          "time": "12-20 01:55",
-          "text": "【以军空袭加沙地带南部 致至少3人死亡】财联社12月20日电，据加沙地带医疗部门当地时间19日消息，以色列军队当天傍晚空袭加沙地带南部汗尤尼斯马瓦西地区，造成至少3名巴勒斯坦人死亡、另有多人受伤。以色列方面对此暂无回应。"
+          "time": "12-21 07:47",
+          "text": "【沙特利雅得地区发布防空警报】财联社12月21日电，沙特利雅得地区居民当地时间21日凌晨收到防空警报。"
+        }
+      ]
+    },
+    {
+      "keyword": "香港后量子密码迁移",
+      "heat": 46,
+      "category": "ai-tech",
+      "summary": "金管局拟成立后量子专家小组，推动银行业向后量子密码过渡",
+      "sources": [
+        "财联社"
+      ],
+      "evidence": [
+        {
+          "source": "财联社",
+          "time": "12-21 07:41",
+          "text": "财联社12月21日电，据报道，香港金融管理局计划最早于周一宣布成立“后量子专家小组”，以应对量子计算带来的风险，并推动银行业向后量子密码学过渡。"
+        }
+      ]
+    },
+    {
+      "keyword": "SpaceX星舰第16次发射",
+      "heat": 44,
+      "category": "ai-tech",
+      "summary": "星舰发射中止后重新定档12月21日，商业航天与低成本入轨进度受关注",
+      "sources": [
+        "Google News / Space"
+      ],
+      "evidence": [
+        {
+          "source": "Google News / Space",
+          "time": "12-21 05:58",
+          "text": "SpaceX Starship Flight 16 live updates: Starship launch now set for Dec. 21 after abort - Space"
+        }
+      ]
+    },
+    {
+      "keyword": "AI模型迭代与融资压力",
+      "heat": 42,
+      "category": "ai-tech",
+      "summary": "谷歌发布Gemini Helium降本编码模型，OpenAI遭贷款方加码施压",
+      "sources": [
+        "Google News / CNBC",
+        "Google News / Financial Times"
+      ],
+      "evidence": [
+        {
+          "source": "Google News / CNBC",
+          "time": "12-19 00:00",
+          "text": "Google launches Gemini Helium AI model that can cut coding costs - CNBC"
+        },
+        {
+          "source": "Google News / Financial Times",
+          "time": "12-20 19:00",
+          "text": "OpenAI faces harsher demands from lenders as doubts about its future grow - Financial Times"
         }
       ]
     }

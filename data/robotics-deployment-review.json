@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_on": "2026-12-19",
+  "checked_on": "2026-12-21",
   "title": "客户部署：合同、工时与准确率不是一回事",
-  "scope": "原有证据保留；12月19日在原Agility两条记录补十二月工时定义、部署承诺与供应商进度，其余条目仍按各自日期。客户有效工时、验收、安全与归属收入未闭环，不改117家公司旧评分。",
+  "scope": "原有证据保留；12月21日原BMW记录补Figure 02已完成试点、Figure 03六月演示及厂商九月退役披露。历史工时数值和观察期保留，不转算新型号产出；Agility等其他条目沿各自日期，不改117家公司评分。",
   "columns": [
     {
       "key": "label",
@@ -87,9 +87,9 @@
     {
       "id": "bmw-figure02-customer-history",
       "event_date": null,
-      "period": "2025年启动的十个月试点；精确起止日未提供",
+      "period": "Figure 02：2025年十个月试点，精确起止日未提供；Figure 03：2026年6月新场景演示；退役披露截至9月30日",
       "announced": "2026-02-27",
-      "stage": "客户历史运行披露，不是10月新增订单",
+      "stage": "Figure 02历史运行 / Figure 03新场景演示，不是当期验收",
       "metrics": {
         "operating_hours_approx": 1250,
         "components_moved_lower_bound": 90000,
@@ -97,11 +97,11 @@
         "uptime_pct": null,
         "paid_revenue": null
       },
-      "known": "宝马客户原文披露Figure 02在车身焊接供料任务的工时和产出；实施中增加隔挡并改进5G覆盖。 十个月试点约1250运行小时、搬运超90000件、支持超30000辆X3；不是连续开机率。",
-      "unknown": "没有逐班停机、人工干预、维护成本、付款或验收明细。十小时班制不等于每天十小时有效工作。",
-      "impact": "补上客户侧使用证据，但不能从累计工时推算开机率或ROI。9月21日页面重复该历史试点，不计第二个样本。AEON段仍写4月/夏季计划，与页面日期混杂，不能据此确认新一轮量产验收。",
+      "known": "宝马客户原文披露Figure 02在车身焊接供料任务的工时和产出；实施中增加隔挡并改进5G覆盖。 十个月试点约1250运行小时、搬运超90000件、支持超30000辆X3；不是连续开机率。 6月25日宝马确认旧车身试点完成、Figure 03转向物流排序；6月30日厂商明示为首次演示。9月30日厂商称Figure 02大部分机队已退役，仅少量留存总部。",
+      "unknown": "没有逐班停机、人工干预、维护成本、付款或验收明细。十小时班制不等于每天十小时有效工作。 Figure 03持续生产工时、有效产出和收费未披露；厂商机队退役不提供宝马具体撤场日期。宝马十个月与CEO引述十一个月不合并。",
+      "impact": "补上客户侧使用证据，但不能从累计工时推算开机率或ROI。9月21日页面重复该历史试点，不计第二个样本。AEON段仍写4月/夏季计划，与页面日期混杂，不能据此确认新一轮量产验收。 本次补证增强客户继续开发新场景的判断，但削弱将旧工时视作目前持续部署或移植给Figure 03的解读；不是十二月新订单，不改117家旧评分。",
       "label": "BMW / Figure 02 客户历史工时",
-      "checked_on": "2026-10-20",
+      "checked_on": "2026-12-21",
       "sources": [
         {
           "title": "宝马2026-02-27客户公告",
@@ -112,6 +112,54 @@
           "title": "宝马9月页面，历史数字重复及计划日期混杂",
           "url": "https://www.bmwgroup.com/en/news/general/2026/humanoid-robot-in-leipzig.html",
           "date": "2026-09-21"
+        },
+        {
+          "title": "BMW客户6月25日公告：Figure 03新场景及历史试点段",
+          "url": "https://www.press.bmwgroup.com/canada/article/detail/T0458794EN/bmw-group-advances-the-use-of-physical-ai-in-production-with-figure-03-project-in-spartanburg?language=en",
+          "date": "2026-06-25"
+        },
+        {
+          "title": "Figure 6月30日F.03 Arrives at BMW正文：首次演示",
+          "url": "https://www.figure.ai/news/f-03-at-bmw",
+          "date": "2026-06-30"
+        },
+        {
+          "title": "Figure 9月30日F.02 Decommission正文：厂商退役披露",
+          "url": "https://www.figure.ai/news/f-02-decommission",
+          "date": "2026-09-30"
+        }
+      ],
+      "history": [
+        {
+          "id": "bmw-figure02-customer-history",
+          "event_date": null,
+          "period": "2025年启动的十个月试点；精确起止日未提供",
+          "announced": "2026-02-27",
+          "stage": "客户历史运行披露，不是10月新增订单",
+          "metrics": {
+            "operating_hours_approx": 1250,
+            "components_moved_lower_bound": 90000,
+            "vehicles_supported_lower_bound": 30000,
+            "uptime_pct": null,
+            "paid_revenue": null
+          },
+          "known": "宝马客户原文披露Figure 02在车身焊接供料任务的工时和产出；实施中增加隔挡并改进5G覆盖。 十个月试点约1250运行小时、搬运超90000件、支持超30000辆X3；不是连续开机率。",
+          "unknown": "没有逐班停机、人工干预、维护成本、付款或验收明细。十小时班制不等于每天十小时有效工作。",
+          "impact": "补上客户侧使用证据，但不能从累计工时推算开机率或ROI。9月21日页面重复该历史试点，不计第二个样本。AEON段仍写4月/夏季计划，与页面日期混杂，不能据此确认新一轮量产验收。",
+          "label": "BMW / Figure 02 客户历史工时",
+          "checked_on": "2026-10-20",
+          "sources": [
+            {
+              "title": "宝马2026-02-27客户公告",
+              "url": "https://www.press.bmwgroup.com/belux/article/detail/T0455865DE/bmw-group-to-deploy-humanoid-robots-in-production-in-germany-for-the-first-time?language=de&showMedia=photo",
+              "date": "2026-02-27"
+            },
+            {
+              "title": "宝马9月页面，历史数字重复及计划日期混杂",
+              "url": "https://www.bmwgroup.com/en/news/general/2026/humanoid-robot-in-leipzig.html",
+              "date": "2026-09-21"
+            }
+          ]
         }
       ]
     },
@@ -385,7 +433,7 @@
   "pending": [
     "核对客户持续付费、有效工时、人工干预、停机维修和安全记录。",
     "Digit 5附条件订单不计入收入；安全合作备忘录不等于独立认证；未来交付计划不等于当前交付。",
-    "BMW缺逐班故障/干预、付费与验收；Nyobolt缺衰减、安全运维、客户负载测试和可归属收入，2027H1早期供货仍为计划。",
+    "BMW/Figure 03缺持续生产工时、逐班故障/干预、付费与验收；Figure 02历史工时不可移植。Nyobolt仍缺衰减、安全运维、客户负载测试与归属收入，2027H1早期供货是计划。",
     "GXO两站2027年初实际上线、合同/验收和安全运维仍待；三匿名项目与10月两CAP客户不可擅自对应，待收款、复购及量产转换。",
     "Tesla仍缺实际产量、客户验收与供应商收入；AGCO待2027年试点启动、合同条件及客户实测，不把自有产线与外部客户部署混计。"
   ]

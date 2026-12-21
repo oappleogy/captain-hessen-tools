@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "inventory_checked_at": "2026-12-20",
+  "inventory_checked_at": "2026-12-21",
   "timezone": "Asia/Shanghai",
   "rules": [
     "巡检日期不等于研究更新日期；数据观察期不等于公告日期。",
@@ -23,8 +23,8 @@
       ],
       "cadence": "weekly",
       "baseline_as_of": "2026-05-15",
-      "last_checked": "2026-12-20",
-      "last_research_update": "2026-12-19",
+      "last_checked": "2026-12-21",
+      "last_research_update": "2026-12-21",
       "next_due": "2026-10-12",
       "review_state": "partial",
       "owner": "专题维护",
@@ -39,7 +39,7 @@
         "绿的谐波与汇川主表均已核至1—9月；人形可归属收入、良率及客户验收未单列，不用公司总收入替代。",
         "Agility十二月工时定义、部署承诺与供应商准备进度已补；有效生产工时、安全运维、设施验收、匿名客户映射、良率与归属收入仍缺，周频核验未完整。",
         "Tesla Q3报告已核为加州早期爬坡、得州建设中；实际产量、稳定产能和客户验收未知，不把百万台路线图当产量。",
-        "两家供应商Q3及Tesla工厂状态已回填；其余供应商、AGCO试点交付、本期客户有效工时/验收/运维仍待，原逾期不顺延。"
+        "两供应商Q3及Tesla工厂状态沿已核期；BMW新旧型号分开，Figure 03持续工时、收费与验收仍缺；其余供应商及AGCO试点未闭环，原逾期不顺延。"
       ],
       "updates": [
         {
@@ -365,6 +365,31 @@
               "date": "2026-12-16"
             }
           ]
+        },
+        {
+          "date": "2026-12-21",
+          "title": "BMW原条目分开旧型号工时与新型号演示",
+          "body": "补客户六月新场景公告、厂商首次演示与九月退役原文，不把历史Figure 02工时移给Figure 03。客户继续开发证据增强，但新型号持续使用、验收和收费仍未知，117家旧评分不变。",
+          "source_period": "2025年旧试点；2026年6月新场景、9月30日机队退役披露",
+          "event_date": "新演示及退役精确发生日未提供，不用公告日替代",
+          "announced_on": "2026-06-25 / 2026-06-30 / 2026-09-30",
+          "sources": [
+            {
+              "title": "BMW客户6月25日公告：Figure 03新场景及历史试点段",
+              "url": "https://www.press.bmwgroup.com/canada/article/detail/T0458794EN/bmw-group-advances-the-use-of-physical-ai-in-production-with-figure-03-project-in-spartanburg?language=en",
+              "date": "2026-06-25"
+            },
+            {
+              "title": "Figure 6月30日F.03 Arrives at BMW正文：首次演示",
+              "url": "https://www.figure.ai/news/f-03-at-bmw",
+              "date": "2026-06-30"
+            },
+            {
+              "title": "Figure 9月30日F.02 Decommission正文：厂商退役披露",
+              "url": "https://www.figure.ai/news/f-02-decommission",
+              "date": "2026-09-30"
+            }
+          ]
         }
       ],
       "checks": [
@@ -439,6 +464,10 @@
         {
           "date": "2026-12-20",
           "result": "官方检索仍命中已纳入的12月16日商业更新；未补到新的验收、持续生产工时、良率或归属收入。既有8万含非生产工时等口径及117家旧评分不变，非全行业穷尽检索。"
+        },
+        {
+          "date": "2026-12-21",
+          "result": "周一在原BMW记录补客户及厂商历史证据，未新增平行样本；Figure 03演示不替代持续工时/验收。其他供应商良率、收费及117家公司季度复核未完整，保留积压。"
         }
       ]
     },
@@ -450,7 +479,7 @@
       ],
       "cadence": "weekly",
       "baseline_as_of": "2026-09-30",
-      "last_checked": "2026-12-20",
+      "last_checked": "2026-12-21",
       "last_research_update": "2026-12-19",
       "next_due": "2026-10-14",
       "review_state": "partial",
@@ -888,6 +917,10 @@
         {
           "date": "2026-12-20",
           "result": "本次实际尝试研报增量检索，检索入口持续提示会话超时；12月19—20日新增未完成覆盖，不记成功或没有新报告。此前已读证据、六家24项及观察期不变。"
+        },
+        {
+          "date": "2026-12-21",
+          "result": "实际尝试既有研报检索入口及刷新，均提示会话超时；12月19—21日新增未完成覆盖，未读新全文、未下载，不记成功或没有新报告。既有证据、六家24项及观察期不变。"
         }
       ]
     },
@@ -899,7 +932,7 @@
       ],
       "cadence": "weekly",
       "baseline_as_of": "2026-09-24",
-      "last_checked": "2026-12-20",
+      "last_checked": "2026-12-21",
       "last_research_update": "2026-12-18",
       "next_due": "2026-11-06",
       "review_state": "partial",
@@ -1118,6 +1151,10 @@
         {
           "date": "2026-12-20",
           "result": "线上仍为W51/asOf12月18日23:59CST；已验收的恢复不重复算新研究。保留各来源窗口及单平台4作者局限，不重跑独立任务。"
+        },
+        {
+          "date": "2026-12-21",
+          "result": "线上仍W51/asOf12月18日23:59CST，与上次一致；本轮仅核产物日期，未复核全部来源窗口，既有恢复不重复计研究，不重跑独立任务。"
         }
       ]
     },
@@ -2051,7 +2088,7 @@
       ],
       "cadence": "daily",
       "baseline_as_of": "2026-10-08",
-      "last_checked": "2026-12-20",
+      "last_checked": "2026-12-21",
       "last_research_update": null,
       "next_due": "2026-10-09",
       "review_state": "pipeline",
@@ -2187,6 +2224,10 @@
         {
           "date": "2026-12-20",
           "result": "产物生成12月20日01:20:10UTC，累计观察截至12月19日03:20:53UTC；滚动30日与累计不同，未独立审计交易样本，不据生成日修改研究日。"
+        },
+        {
+          "date": "2026-12-21",
+          "result": "生成12月21日01:20:08UTC，累计观察截至12月20日03:19:47UTC；滚动30天另列。未独立审计交易样本，不用生成日刷新研究结论。"
         }
       ]
     },
@@ -2199,7 +2240,7 @@
       ],
       "cadence": "daily",
       "baseline_as_of": "2026-10-08",
-      "last_checked": "2026-12-20",
+      "last_checked": "2026-12-21",
       "last_research_update": null,
       "next_due": "2026-12-13",
       "review_state": "pipeline",
@@ -2373,6 +2414,10 @@
         {
           "date": "2026-12-20",
           "result": "读取12月20日独立线上产物，last_checked_at为07:58:22UTC；ACT/APASS与支付宝为部分核验，底稿网络失败和其他队列仍待。发布成功不等于全部覆盖，不重跑或新建任务。"
+        },
+        {
+          "date": "2026-12-21",
+          "result": "读取独立线上产物：as_of12月21日，last_checked_at03:34:01UTC；Stripe公告与凭证私测文档为部分核验，Lithic/Higress等仍待。产物已更新但不是全覆盖，不重跑或新建任务。"
         }
       ]
     },
@@ -2384,8 +2429,8 @@
       ],
       "cadence": "weekly",
       "baseline_as_of": "2026-05",
-      "last_checked": "2026-12-14",
-      "last_research_update": "2026-12-12",
+      "last_checked": "2026-12-21",
+      "last_research_update": "2026-12-21",
       "next_due": "2026-10-12",
       "review_state": "partial",
       "owner": "专题维护",
@@ -2398,7 +2443,7 @@
       "pending": [
         "两家公司九月财季保留，已补Ciena十月财季；800G/1.6T/CPO收入、客户验收、采购取消条款和良率仍缺，不推进10月12日积压截止。",
         "旧产业图、速率渗透率、公司订单与估值未全量复核；演示、初始订单、指引不视作收入。",
-        "Lumentum 10-Q单季CFO及现金资本开支已核；Coherent官方PDF图像、产品拆分和拟议并购审批继续跟踪，不把整体现金流当CPO收入。"
+        "Lumentum/Coherent现金流沿已核财季；Lumentum待核HSR实际结局、其他监管批准及拟定股东会结果，Coherent原PDF图像、产品拆分继续跟踪，不把整体现金流当CPO收入。"
       ],
       "updates": [
         {
@@ -2575,6 +2620,21 @@
               "date": "2026-12-10"
             }
           ]
+        },
+        {
+          "date": "2026-12-21",
+          "title": "拟议并购补HSR节点，时间目标不当批准",
+          "body": "12月17日初步申报补审查安排及预计进一步资料要求，回填原Lumentum行和产业说明。尚无已批准或已交割证据；保留九月财季实际、采购承诺与收入的区分及旧等级。",
+          "source_period": "申报2026-11-19；等待期原计划2026-12-21美东结束；股东会拟2027-02-09",
+          "event_date": "2026-11-19；其余为计划",
+          "announced_on": "2026-12-17",
+          "sources": [
+            {
+              "title": "Marvell 12月17日S-4/A初步稿：封面、会议通知及监管批准段；非全文核验",
+              "url": "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-138474/tm2630233-6_s4a.htm",
+              "date": "2026-12-17"
+            }
+          ]
         }
       ],
       "checks": [
@@ -2638,6 +2698,10 @@
               "url": "https://www.coherent.com/company/newsroom/press-releases"
             }
           ]
+        },
+        {
+          "date": "2026-12-21",
+          "result": "实际读取S-4/A封面、会议通知及监管段，非全文核验；12月21日北京时间上午，原定美东等待期终点尚未来到。预计Second Request不写成已收到，财务和等级未重算。"
         }
       ]
     },
@@ -3652,7 +3716,7 @@
       ],
       "cadence": "monthly",
       "baseline_as_of": "2026-06-11",
-      "last_checked": "2026-12-20",
+      "last_checked": "2026-12-21",
       "last_research_update": "2026-12-12",
       "next_due": "2026-11-13",
       "review_state": "partial",
@@ -4037,6 +4101,10 @@
         {
           "date": "2026-12-20",
           "result": "外层12月15日与discussion_as_of12月10日分开；本轮CPC周SST末行仍09DEC2026/N34+3.6。ONI SON2.73、SOI30天至12月6日-8.9、MEI ON2.63仍原窗口，后三项未重抓源，不当今日观察。"
+        },
+        {
+          "date": "2026-12-21",
+          "result": "生成仍12月15日、discussion_as_of12月10日；重取CPC周SST末行仍09DEC2026/N34+3.6。ONI SON2.73、SOI30天至12月6日-8.9、MEI ON2.63沿各自窗口，后三源未重取，不冒作全指标今日核验。"
         }
       ]
     },
@@ -4664,7 +4732,7 @@
       ],
       "cadence": "daily",
       "baseline_as_of": "2026-10-08",
-      "last_checked": "2026-12-20",
+      "last_checked": "2026-12-21",
       "last_research_update": null,
       "next_due": "2026-10-09",
       "review_state": "pipeline",
@@ -4808,6 +4876,10 @@
         {
           "date": "2026-12-20",
           "result": "产物生成12月20日00:15:27UTC，17项报价实际仍为12月18日。周末不同频率分开；PX零库存未独立确认，不填新月度产业量。"
+        },
+        {
+          "date": "2026-12-21",
+          "result": "生成12月21日00:15:32UTC，17项化工报价及库存日期仍12月18日，油价另为12月20日；PX零库存未独立确认，不当成今日产业量。"
         }
       ]
     },
@@ -5791,7 +5863,7 @@
       ],
       "cadence": "weekly",
       "baseline_as_of": "2026-10-15已审计快照",
-      "last_checked": "2026-12-14",
+      "last_checked": "2026-12-21",
       "last_research_update": null,
       "next_due": "2026-10-19",
       "review_state": "pipeline",
@@ -5891,6 +5963,10 @@
         {
           "date": "2026-12-14",
           "result": "周一复核原摘要与固定队列：生成/最后观察仍10月14日，回溯40702/463417=8.783%，待422715。当前月不完整，实际部署仍N/A；不能把Stretch单案例拼进开源队列或冒作完整月度增长，原研究日及10月19日积压保留。"
+        },
+        {
+          "date": "2026-12-21",
+          "result": "实际读取summary/audit：生成与末次观察仍10月14日，固定队列40702/463417约8.78%，待422715；queries_complete=false，fetching4/pending1578，issues空不代表完成。本轮未定位可恢复的最新原始队列与日志，未做原始抽样或完整月回补，不推进研究日/截止。"
         }
       ]
     }

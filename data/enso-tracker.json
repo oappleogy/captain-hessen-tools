@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-22",
   "next_update": "2027-01-14",
-  "data_window": "ONI: SON 26; N34_SST: 09DEC2026; SOI: 30-day to 2026-12-06; MEI_V2: ON 2026 双月",
+  "data_window": "ONI: SON 26; N34_SST: 16DEC2026; SOI: 30-day to 2026-12-06; MEI_V2: ON 2026 双月",
   "current_state": {
     "label": "El Niño Advisory",
     "alert": "El Niño Advisory",
@@ -47,13 +47,13 @@
       "name_zh": "Niño 3.4 区海温异常",
       "value": 3.6,
       "unit": "°C",
-      "window": "09DEC2026",
+      "window": "16DEC2026",
       "trend": [
-        3.3,
         3.2,
         3.3,
         3.4,
         3.5,
+        3.6,
         3.6
       ],
       "thresholds": {
@@ -62,12 +62,12 @@
       },
       "source": "NOAA CPC · 周度 OISST",
       "trend_labels": [
-        "04NOV2026",
         "11NOV2026",
         "18NOV2026",
         "25NOV2026",
         "02DEC2026",
-        "09DEC2026"
+        "09DEC2026",
+        "16DEC2026"
       ],
       "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/wksst9120.for"
     },
@@ -226,7 +226,7 @@
       "label": "观察南美作物、东南亚降水、北美冬季需求；影响并非确定"
     }
   ],
-  "last_checked_at": "2026-12-21T08:23:12+08:00",
+  "last_checked_at": "2026-12-22T08:22:57+08:00",
   "discussion_as_of": "2026-12-10",
   "discussion_source": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml",
   "forecast_as_of": null,
@@ -286,7 +286,7 @@
     "11月28日：BoM 11月24日公告的相对Niño3.4为+2.67°C（截至11月22日），与NOAA周度绝对海温异常不是同一指标，不替换原N34_SST。NOAA原序列仍18NOV2026、CPC诊断仍11月12日；SOI新值不代表其他窗口同步变新。",
     "12月12日：正式讨论已推进到12月10日，但CPC正文所列十一月Niño3.4为+2.3°C，与周表02DEC2026的+3.5°C差异未释清；BoM相对Niño3.4截至12月6日为+2.75°C，定义也不同，不能互换。ONI仍SON2026、MEI仍ON2026，三份原序列重取一致；ND的-999为缺测，不填零。"
   ],
-  "observation_summary": "ONI: 2.73（SON 26）；N34_SST: 3.6（09DEC2026）；SOI: -8.9（30-day to 2026-12-06）；MEI_V2: 2.63（ON 2026 双月）",
+  "observation_summary": "ONI: 2.73（SON 26）；N34_SST: 3.6（16DEC2026）；SOI: -8.9（30-day to 2026-12-06）；MEI_V2: 2.63（ON 2026 双月）",
   "narrative_origin": "official_sources_human_checked",
   "discussion_checked_on": "2026-12-12"
 }

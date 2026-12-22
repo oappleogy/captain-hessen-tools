@@ -2,8 +2,8 @@
   "schema_version": 1,
   "kind": "earnings",
   "title": "供电链财报记录：原公司字段的数据来源",
-  "checked_on": "2026-12-15",
-  "scope": "六家公司、十条财季记录，单位百万美元、EPS美元/股。本次仅在GEV原行补两项12月公告的具名订单及各自入账/交付窗口；Q3财务值、其他九行观察期、原评分与估值不变。此前BE现金桥接、VRT递延收入/UIG和GEV会议证据均保留。",
+  "checked_on": "2026-12-22",
+  "scope": "七家公司、十一条财季记录，单位百万美元、EPS美元/股。12月22日补核原TXN公司的Q3收入、现金与终端市场；单季与TTM分开，保留CHIPS税抵及直接补贴口径。其他十行、GEV订单入账/交付窗口、原评分与估值不变。",
   "columns": [
     {
       "key": "label",
@@ -604,6 +604,44 @@
           "title": "CEG Q2 10-Q：同一母公司六个月现金流",
           "date": "2026-08-06",
           "url": "https://investors.constellationenergy.com/node/10191/xbrl-viewer"
+        }
+      ]
+    },
+    {
+      "id": "TXN-2026Q3",
+      "label": "TXN · Texas Instruments",
+      "period_end": "2026-09-30",
+      "period": "2026-07-01至2026-09-30；TTM现金流另列",
+      "event_date": "2026-09-30",
+      "announced": "2026-10-21",
+      "checked_on": "2026-12-22",
+      "stage": "已报告季度实际，旧披露补核；非今日业绩",
+      "currency": "USD",
+      "unit": "million",
+      "revenue_musd": 6055,
+      "revenue_yoy_pct": 28,
+      "organic_yoy_pct": null,
+      "gaap_eps": 2.62,
+      "adjusted_eps": null,
+      "operating_cash_flow_musd": 3419,
+      "capital_expenditures_musd": 463,
+      "free_cash_flow_musd": 2956,
+      "data_center_revenue_yoy_pct": 95,
+      "data_center_revenue_growth_approximate": true,
+      "known": "单季CFO3419、Capex463、公司非GAAP FCF2956百万美元；CFO已含79百万CHIPS投资税抵现金收益，并非全由客户回款。TTM另为9896−2578+1104=8422百万FCF，另含CFO内469百万ITC，不能再重复加补贴。管理层称Q3数据中心收入约同比+95%、环比+20%；未披露本段收入绝对值。",
+      "guidance": "10月21日对Q4收入5800—6300百万美元、EPS 2.45—2.79的指引，不是Q4实际。",
+      "unknown": "AI/电源芯片独立收入与利润、客户验收/良率、机构一致预期及当前估值未核；有机增速和调整EPS未单列，不填零。",
+      "impact": "增长与现金兑现增强需求判断；补贴贡献削弱将FCF全视为客户回款的解释，且全公司现金不等于AI供电盈利。原Q1超预期/股价反应及分组仍是历史，不自动升级。",
+      "sources": [
+        {
+          "title": "TI 10月21日Q3公告：业绩、现金流及非GAAP桥接和ITC脚注；网页文本已读，直接下载403",
+          "url": "https://investor.ti.com/node/38631",
+          "date": "2026-10-21"
+        },
+        {
+          "title": "TI官网托管电话会文字稿第3页：终端市场、现金及补贴；仅该页文本，未读全16页或核图",
+          "url": "https://investor.ti.com/static-files/b012c095-ee25-4280-970f-728ceed4af7b",
+          "date": "2026-10-21"
         }
       ]
     }

@@ -333,7 +333,7 @@ input[type=range]::-webkit-slider-thumb{
           <div class="ctrl-top"><span class="ctrl-name">日本 LNG 对澳依赖</span><span class="ctrl-val"><span id="vLngAus">40</span>%</span></div>
           <input id="lngAus" type="range" min="20" max="60" value="40" class="sl-risk"/>
           <div class="ctrl-meta">
-            <span class="ctrl-hint">近场 LNG 核心来源 🟡 ｜原占比未复核；12月6日库存与12月11日燃料预测见“事实锚点”，不直接调整模型</span>
+            <span class="ctrl-hint">近场 LNG 核心来源 🟡 ｜原占比未复核；12月13日库存与12月18日两周燃料预测见“事实锚点”，不直接调整模型</span>
             <span class="ctrl-dir risk">↑风险↑</span>
           </div>
         </div>
@@ -471,9 +471,9 @@ input[type=range]::-webkit-slider-thumb{
         <tr><td>澳洲液体燃料进口</td><td>进口 <strong>90%+</strong> <span style="font-size:12px">🟢</span></td></tr>
         <tr><td>韩国原油中东占比</td><td>约 <strong>72%</strong> <span style="font-size:12px">🟢</span></td></tr>
         <tr><td>韩国核电占比</td><td>约 <strong>28-30%</strong> <span style="font-size:12px">🟡</span></td></tr>
-        <tr><td>日本发电用LNG库存</td><td><strong>219万吨</strong>（2026-12-06；较前周+10万吨）。<a href="https://journal.jogmec.go.jp/oilgas/nglng/index.html" target="_blank" rel="noopener noreferrer">JOGMEC 12月14日转述METI</a>，METI公告12月9日。12月15日原METI PDF仍403，本轮实际读官方周报转述而非原图；非全用途库存或企业可用天数。历史：11月22日182万吨，保留原观察期；最新值不等于今日库存。</td></tr>
+        <tr><td>日本发电用LNG库存</td><td><strong>248万吨</strong>（2026-12-13；非今日库存）。<a href="https://journal.jogmec.go.jp/oilgas/nglng/index.html" target="_blank" rel="noopener noreferrer">JOGMEC 12月21日转述METI</a>，原公告12月16日。周报称较前周+26万吨，但本页原12月6日219万吨与其隐含基数222万吨不一致；原METI PDF本轮仍403，修订原因未核，不强行计算环比。历史11月22日182万吨、12月6日219万吨保留原期及原转述口径。仅大手电力发电用库存，非全用途或企业可用天数。12月22日实际读取周报转述，未称已读METI原图。</td></tr>
         <tr><td>日本LNG合同与调配</td><td><a href="https://www.jogmec.go.jp/english/news/release/release_00467.html" target="_blank" rel="noopener noreferrer">JOGMEC 2026-12-07调查</a>：FY2025日本企业处理量<strong>11310万吨</strong>，其中进口6794、境外转售4517万吨（官方取整差）；30家公司全数回复，转售可能重复计量，不是库存。<a href="https://journal.jogmec.go.jp/content/300805453.pdf" target="_blank" rel="noopener noreferrer">处理量原表第2—4页</a>。另对22买家调查：FY2025受目的地限制的年度合同量<strong>2400万吨、37%</strong>，低于FY2024的40%，不含现货且不等于实际交付；允许转售但须利润分享仍属受限。<a href="https://journal.jogmec.go.jp/content/300805427.pdf" target="_blank" rel="noopener noreferrer">合同原表第2—3页</a>。合同调配灵活性有所增强，但船期、卖方条件、企业可调用量仍未知，不能直接降低停工概率或原对澳依赖参数。调查于2026年7—8月进行；12月8日核验，非十二月实物流量。</td></tr>
-        <tr><td>日本燃料余力（预测）</td><td><a href="https://www.occto.or.jp/assets/institution/shiji/261113_jukyukakunin.html/261211_kWh_kanri.pdf" target="_blank" rel="noopener noreferrer">OCCTO 12月11日原图</a>：12月12—18日各区块kWh余力率至少<strong>11%</strong>，19—25日至少<strong>19%</strong>（两期最低均为北海道）。<a href="https://www.occto.or.jp/assets/institution/shiji/261113_jukyukakunin.html/261211_kWh.pdf" target="_blank" rel="noopener noreferrer">12月26日—2027年2月11日预测</a>：严寒情景最低<strong>4737百万kWh</strong>，平年6665百万kWh。包含计划采购、消耗和跨区互济，非现存电量、瞬时kW备用率或供电保证。库存回升及官方燃料预测削弱“马上缺电”推断；需求、采购延迟和基荷机组停运仍可改变结果。旧11月27日预测的30%/24%及3235百万kWh属不同窗口，不能作同周环比。企业库存/停工概率未知，原模型不变。12月15日读4页及1页原件并核图。</td></tr>
+        <tr><td>日本燃料余力（预测）</td><td><a href="https://www.occto.or.jp/assets/institution/shiji/261113_jukyukakunin.html/261218_kWh_kanri.pdf" target="_blank" rel="noopener noreferrer">OCCTO 12月18日原图</a>：12月19—25日各区块kWh余力率至少<strong>15%</strong>，12月26日—2027年1月1日至少<strong>23%</strong>（最低均为北海道）。同一19—25日窗口此前预测19%，现下修至15%，不是实测恶化4个百分点。<a href="https://www.occto.or.jp/assets/institution/shiji/261113_jukyukakunin.html/261211_kWh.pdf" target="_blank" rel="noopener noreferrer">两月预测仍为12月11日版本</a>：12月26日—2月11日严寒最低4737百万kWh、平年6665百万kWh，未随周表刷新。包含计划采购、消耗和跨区互济，不是现存电量、瞬时kW备用率或供电保证。库存回升仍削弱立即短缺推断，但周预测下修，不支持风险单向改善；天气、采购延迟与机组停运仍可改变结果。历史12月11日两周预测11%/19%、11月27日30%/24%与3235百万kWh各保留原窗口，不作跨窗环比。企业库存天数/停工概率未知，原模型不变。12月22日读新周表一页全文并核图；两月原件本轮未重读。</td></tr>
         <tr><td>链路权重/冲击系数</td><td>模型参数，非官方统计口径 <span style="font-size:12px">🔴 est.</span></td></tr>
       </table>
     </div>

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "inventory_checked_at": "2026-12-21",
+  "inventory_checked_at": "2026-12-22",
   "timezone": "Asia/Shanghai",
   "rules": [
     "巡检日期不等于研究更新日期；数据观察期不等于公告日期。",
@@ -479,7 +479,7 @@
       ],
       "cadence": "weekly",
       "baseline_as_of": "2026-09-30",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-22",
       "last_research_update": "2026-12-19",
       "next_due": "2026-10-14",
       "review_state": "partial",
@@ -921,6 +921,10 @@
         {
           "date": "2026-12-21",
           "result": "实际尝试既有研报检索入口及刷新，均提示会话超时；12月19—21日新增未完成覆盖，未读新全文、未下载，不记成功或没有新报告。既有证据、六家24项及观察期不变。"
+        },
+        {
+          "date": "2026-12-22",
+          "result": "实际尝试既有研报客户端返回cgWindowNotFound，未获得可读窗口；12月19—22日增量未覆盖，未读取新全文或下载，不记成功或没有新报告。保留19日已读范围与六家24项各自观察期；今日热点线索未完成原始公告交叉核验。"
         }
       ]
     },
@@ -932,7 +936,7 @@
       ],
       "cadence": "weekly",
       "baseline_as_of": "2026-09-24",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-22",
       "last_research_update": "2026-12-18",
       "next_due": "2026-11-06",
       "review_state": "partial",
@@ -1155,6 +1159,10 @@
         {
           "date": "2026-12-21",
           "result": "线上仍W51/asOf12月18日23:59CST，与上次一致；本轮仅核产物日期，未复核全部来源窗口，既有恢复不重复计研究，不重跑独立任务。"
+        },
+        {
+          "date": "2026-12-22",
+          "result": "读取独立线上产物，仍W51/asOf12月18日23:59CST；本轮只核实际产物时间，没有重核全部来源，不重复创建周报任务。"
         }
       ]
     },
@@ -1304,8 +1312,8 @@
       ],
       "cadence": "quarterly",
       "baseline_as_of": "2026-06-24",
-      "last_checked": "2026-12-20",
-      "last_research_update": "2026-12-15",
+      "last_checked": "2026-12-22",
+      "last_research_update": "2026-12-22",
       "next_due": "2026-10-09",
       "review_state": "partial",
       "owner": "专题维护",
@@ -1316,7 +1324,7 @@
         "quarterly": "财报后2日：逐公司滚动替换Q1底稿；当季20日检查披露日历"
       },
       "pending": [
-        "BE、VRT、GEV、ETN、VST与CEG已有Q3实际；其余公司、机构一致预期及合同验收/取消条件仍待核，10月9日积压保留。",
+        "BE、VRT、GEV、ETN、VST、CEG与TXN已有Q3实际；其余公司、机构一致预期及合同验收/取消条件仍待核，10月9日积压保留。",
         "机构一致预期、原Q1评分、SA持仓及估值未重算；新证据不是20多家公司全量更新，截止日保持可见。"
       ],
       "updates": [
@@ -1563,6 +1571,26 @@
               "date": "2026-12-09"
             }
           ]
+        },
+        {
+          "date": "2026-12-22",
+          "title": "TXN原公司回填Q3，补贴现金与数据中心收入分开",
+          "body": "原TXN财务字段补Q3实际6055百万美元收入、CFO3419与公司FCF2956；约95%数据中心同比为管理层口径。单季CFO含79百万ITC，TTM补贴另列，不全归因客户回款或AI电源利润。增强需求兑现证据，不重算原Q1超预期、股价反应和分组；其他十行不变。",
+          "source_period": "2026Q3截至9月30日；TTM截至同日另列；Q4为指引",
+          "event_date": "2026-09-30",
+          "announced_on": "2026-10-21",
+          "sources": [
+            {
+              "title": "TI 10月21日Q3公告：业绩、现金流及非GAAP桥接和ITC脚注；网页文本已读，直接下载403",
+              "url": "https://investor.ti.com/node/38631",
+              "date": "2026-10-21"
+            },
+            {
+              "title": "TI官网托管电话会文字稿第3页：终端市场、现金及补贴；仅该页文本，未读全16页或核图",
+              "url": "https://investor.ti.com/static-files/b012c095-ee25-4280-970f-728ceed4af7b",
+              "date": "2026-10-21"
+            }
+          ]
         }
       ],
       "checks": [
@@ -1673,6 +1701,10 @@
         {
           "date": "2026-12-20",
           "result": "重新定位Eaton/Constellation三季度官方披露，公开原表已经纳入，未重复计新证据。其余公司、客户验收及盈利归属未全审，研究日和截止不变。"
+        },
+        {
+          "date": "2026-12-22",
+          "result": "周二补核TXN Q3公告的业绩/现金及非GAAP桥接脚注，电话会仅第3页文本；网页读取成功但直接下载403，未冒作全16页阅读或图像核验。回填原公司，补贴与单季/TTM分开；其他财季、估值和一致预期本轮未重核。"
         }
       ]
     },
@@ -1684,7 +1716,7 @@
       ],
       "cadence": "monthly",
       "baseline_as_of": "2026-05",
-      "last_checked": "2026-12-19",
+      "last_checked": "2026-12-22",
       "last_research_update": "2026-12-12",
       "next_due": "2026-11-11",
       "review_state": "partial",
@@ -1867,6 +1899,10 @@
         {
           "date": "2026-12-19",
           "result": "十一月官方月报页面本轮直接请求403；12月12日已核十一月原数与观察期保留，本轮不当新增月度数据，也不将12月尚未结束的月份填成实际值。"
+        },
+        {
+          "date": "2026-12-22",
+          "result": "读取十一月官方营收公告及官网日历；11月数据与已发布原字段一致，十二月月报计划2027年1月8日，尚未发布。先进封装客户配额、量化良率和月产能未补齐；仅本范围复查，不推进研究日/截止。"
         }
       ]
     },
@@ -1879,7 +1915,7 @@
       ],
       "cadence": "quarterly",
       "baseline_as_of": "2026-05",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-22",
       "last_research_update": "2026-11-23",
       "next_due": "2026-10-13",
       "review_state": "partial",
@@ -2077,6 +2113,10 @@
               "url": "https://data.sec.gov/submissions/CIK0002045724.json"
             }
           ]
+        },
+        {
+          "date": "2026-12-22",
+          "result": "读取SEC submissions列表，最近13F-HR仍11月16日、报告期9月30日，当前recent未见更新13F-HR/A，files为空；仅列表检查，不冒作本轮23行重审。原Q3及早期对照、期权条款/实时净敞口缺口不变。"
         }
       ]
     },
@@ -2088,7 +2128,7 @@
       ],
       "cadence": "daily",
       "baseline_as_of": "2026-10-08",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-22",
       "last_research_update": null,
       "next_due": "2026-10-09",
       "review_state": "pipeline",
@@ -2228,6 +2268,10 @@
         {
           "date": "2026-12-21",
           "result": "生成12月21日01:20:08UTC，累计观察截至12月20日03:19:47UTC；滚动30天另列。未独立审计交易样本，不用生成日刷新研究结论。"
+        },
+        {
+          "date": "2026-12-22",
+          "result": "读取产物：生成仍12月21日01:20:08UTC，累计观察截至12月20日03:19:47UTC，30日窗另列；不是22日新增交易审计，不用生成日刷新结论。"
         }
       ]
     },
@@ -2240,7 +2284,7 @@
       ],
       "cadence": "daily",
       "baseline_as_of": "2026-10-08",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-22",
       "last_research_update": null,
       "next_due": "2026-12-13",
       "review_state": "pipeline",
@@ -2418,6 +2462,10 @@
         {
           "date": "2026-12-21",
           "result": "读取独立线上产物：as_of12月21日，last_checked_at03:34:01UTC；Stripe公告与凭证私测文档为部分核验，Lithic/Higress等仍待。产物已更新但不是全覆盖，不重跑或新建任务。"
+        },
+        {
+          "date": "2026-12-22",
+          "result": "重试后独立产物HTTP200，as_of仍12月21日、last_checked_at03:34:01UTC；部分核验产物可读取，项目各自窗口保留，不重跑或新建任务。"
         }
       ]
     },
@@ -2718,7 +2766,7 @@
       ],
       "cadence": "quarterly",
       "baseline_as_of": "2026-04",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-22",
       "last_research_update": "2026-12-15",
       "next_due": "2026-10-13",
       "review_state": "partial",
@@ -2931,6 +2979,10 @@
               "date": "2026-12-14"
             }
           ]
+        },
+        {
+          "date": "2026-12-22",
+          "result": "周二复读Oracle 12月14日公告正文，收入、RPO、建设及融资指引已在15日纳入。今日未取得可使原字段改变的已核增量；本轮未重读财务附件或全量其他巨头，旧统一口径模型/压力测试仍未重算。"
         }
       ]
     },
@@ -2942,7 +2994,7 @@
       ],
       "cadence": "quarterly",
       "baseline_as_of": "2026-03",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-22",
       "last_research_update": "2026-12-15",
       "next_due": "2026-10-13",
       "review_state": "partial",
@@ -3174,6 +3226,10 @@
               "date": "2026-12-14"
             }
           ]
+        },
+        {
+          "date": "2026-12-22",
+          "result": "复读Oracle FY27Q2正文，已实现收入/CFO与RPO、FY27建设现金指引仍分开；沿15日已核原值。新检索线索未形成可回填的实际收入证据，不推进研究日或截止，不称全行业检查完成。"
         }
       ]
     },
@@ -3523,8 +3579,8 @@
       ],
       "cadence": "weekly",
       "baseline_as_of": "2026-04",
-      "last_checked": "2026-12-15",
-      "last_research_update": "2026-12-15",
+      "last_checked": "2026-12-22",
+      "last_research_update": "2026-12-22",
       "next_due": "2026-10-13",
       "review_state": "partial",
       "owner": "专题维护",
@@ -3625,6 +3681,31 @@
               "date": "2026-12-11"
             }
           ]
+        },
+        {
+          "date": "2026-12-22",
+          "title": "库存回升但同周燃料预测下修，保留口径差异",
+          "body": "原库存行推进至12月13日248万吨，读取JOGMEC转述而非受限METI原图。周报+26万吨与本页前期219万吨基数不一致，未擅自消除差异。OCCTO新两周预测15%/23%；同一19—25日窗口从19%下修至15%，不是实际电力下降。新证据不支持风险单向改善，原两月预测及停产模型保留。",
+          "source_period": "库存2026-12-13；两周预测2026-12-19至2027-01-01；两月仍12月11日版本",
+          "event_date": "2026-12-13；燃料余力为预测窗口",
+          "announced_on": "库存12月16日、转述12月21日；预测12月18日",
+          "sources": [
+            {
+              "title": "JOGMEC 12月21日周报转述METI 12月16日库存；METI原PDF本轮403",
+              "url": "https://journal.jogmec.go.jp/oilgas/nglng/index.html",
+              "date": "2026-12-21"
+            },
+            {
+              "title": "OCCTO 12月18日两周燃料余力率，一页原件全文及图像已核",
+              "url": "https://www.occto.or.jp/assets/institution/shiji/261113_jukyukakunin.html/261218_kWh_kanri.pdf",
+              "date": "2026-12-18"
+            },
+            {
+              "title": "OCCTO发布目录：两月燃料预测仍为12月11日，不随周表刷新",
+              "url": "https://www.occto.or.jp/institution/shiji/261113_jukyukakunin.html",
+              "date": "2026-12-18"
+            }
+          ]
         }
       ],
       "checks": [
@@ -3705,6 +3786,10 @@
               "date": "2026-12-11"
             }
           ]
+        },
+        {
+          "date": "2026-12-22",
+          "result": "周二读取JOGMEC当期周报和OCCTO目录、12月18日一页原表并核图；METI原PDF403。248万吨与周增26万吨沿转述，旧219与隐含222基数差异待原件；同周余力下修明确保留，不改原模型。"
         }
       ]
     },
@@ -3716,7 +3801,7 @@
       ],
       "cadence": "monthly",
       "baseline_as_of": "2026-06-11",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-22",
       "last_research_update": "2026-12-12",
       "next_due": "2026-11-13",
       "review_state": "partial",
@@ -4105,6 +4190,10 @@
         {
           "date": "2026-12-21",
           "result": "生成仍12月15日、discussion_as_of12月10日；重取CPC周SST末行仍09DEC2026/N34+3.6。ONI SON2.73、SOI30天至12月6日-8.9、MEI ON2.63沿各自窗口，后三源未重取，不冒作全指标今日核验。"
+        },
+        {
+          "date": "2026-12-22",
+          "result": "读取线上产物：外层12月22日，discussion_as_of仍12月10日；N34周窗推进16DEC2026/+3.6，ONI仍SON2.73、SOI30天至12月6日-8.9、MEI ON2.63。今日未重抓四个原源，不因自动周窗更新推进人工研究日。"
         }
       ]
     },
@@ -4732,7 +4821,7 @@
       ],
       "cadence": "daily",
       "baseline_as_of": "2026-10-08",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-22",
       "last_research_update": null,
       "next_due": "2026-10-09",
       "review_state": "pipeline",
@@ -4880,6 +4969,10 @@
         {
           "date": "2026-12-21",
           "result": "生成12月21日00:15:32UTC，17项化工报价及库存日期仍12月18日，油价另为12月20日；PX零库存未独立确认，不当成今日产业量。"
+        },
+        {
+          "date": "2026-12-22",
+          "result": "生成12月22日00:15:49UTC，17项化工报价及库存观察期12月21日，油价亦21日；PX等零库存本轮未独立确认，不将自动产物视为原样本审计。"
         }
       ]
     },

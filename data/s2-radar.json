@@ -1,14 +1,14 @@
 {
-  "timestamp": "2026-12-22T21:02:28",
+  "timestamp": "2026-12-23T07:31:46",
   "data_as_of": "2026-12-22",
-  "data_lag_days": 0,
+  "data_lag_days": 1,
   "system_state": {
     "state": "STABLE",
     "label": "系统稳定",
     "color": "#22c55e",
     "level": 1,
     "score": 0.167,
-    "action": "系统健康。建议仓位≤55%（趋势↓），增加对冲，缩短持仓周期。"
+    "action": "系统健康。建议仓位≤50%（趋势↓），增加对冲，缩短持仓周期。"
   },
   "regime_label": "STABLE",
   "red_count": 0,
@@ -23,7 +23,7 @@
   "dimensions": {
     "R": {
       "name": "R｜韧性",
-      "score": 0.55,
+      "score": 0.56,
       "state": "▲",
       "light": "green",
       "note": "信用市场平稳，系统有足够缓冲",
@@ -33,7 +33,7 @@
     },
     "I": {
       "name": "I｜制度",
-      "score": 0.26,
+      "score": 0.29,
       "state": "►",
       "light": "yellow",
       "note": "政策不确定性上升，规则可预测性下降",
@@ -43,7 +43,7 @@
     },
     "F": {
       "name": "F｜反馈",
-      "score": -0.12,
+      "score": -0.11,
       "state": "►",
       "light": "yellow",
       "note": "情绪混合，反馈方向尚未确认",
@@ -53,7 +53,7 @@
     },
     "C": {
       "name": "C｜协调",
-      "score": -0.0,
+      "score": -0.06,
       "state": "►",
       "light": "yellow",
       "note": "部分信号出现分化，协调性下降",
@@ -63,17 +63,17 @@
     },
     "N": {
       "name": "N｜叙事",
-      "score": 0.0,
+      "score": 0.22,
       "state": "►",
       "light": "yellow",
       "note": "叙事出现分化或转向迹象",
       "confidence": "★★",
       "name_cn": "叙事共识",
-      "status": "neutral"
+      "status": "healthy"
     },
     "T": {
       "name": "T｜技术失配",
-      "score": 0.29,
+      "score": 0.17,
       "state": "►",
       "light": "yellow",
       "note": "技术-制度出现摩擦，部分行业承压",
@@ -131,15 +131,15 @@
   "extremes": {
     "count": 1,
     "categories": [
-      "政策不确定性(EPU)=754 (历史98%分位)"
+      "政策不确定性(EPU)=543 (历史92%分位)"
     ]
   },
   "opportunities": [],
   "contradiction": {
     "type": "dimension_shift",
-    "title": "「情绪反馈」本周剧烈恶化",
-    "thesis": "情绪反馈维度从+0.59变为-0.10，单周变化0.70，超过异动阈值。需要判断这是噪音还是趋势的开始。",
-    "metaphor": "风力出现裂缝"
+    "title": "「叙事共识」本周剧烈改善",
+    "thesis": "叙事共识维度从+0.00变为+0.22，单周变化0.22，超过异动阈值。需要判断这是噪音还是趋势的开始。",
+    "metaphor": "共识在修复"
   },
   "allocation": {
     "short_term": "可以小幅试探性加仓，但不要一次性打满。情绪还在波动，留足应对空间。",
@@ -149,12 +149,12 @@
   "key_metrics": {
     "extreme_count": 1,
     "vix": {
-      "value": 17.7,
-      "percentile": 63,
+      "value": 17.4,
+      "percentile": 59,
       "desc": "市场情绪正常"
     },
     "credit_spread": {
-      "value": 3.65,
+      "value": 3.57,
       "percentile": 50,
       "desc": "企业借钱的额外成本几乎没变，处于完全正常水平"
     },

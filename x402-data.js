@@ -1,5 +1,5 @@
 window.X402_DATA = {
-  "generated_utc": "2026-12-21T01:20:08.448870Z",
+  "generated_utc": "2026-12-23T01:20:04.048246Z",
   "source": "x402.org / AgentEconomy Dune aggregation / BaseAlpha Research",
   "market_30d": {
     "transactions": 75410000,
@@ -11,9 +11,9 @@ window.X402_DATA = {
     "window": "rolling_30_days"
   },
   "cumulative": {
-    "transactions": 215463788,
-    "volume_usd": 44532004.0,
-    "as_of": "2026-12-20T03:19:47.903235Z",
+    "transactions": 216174620,
+    "volume_usd": 44587971.0,
+    "as_of": "2026-12-22T03:21:46.547967Z",
     "facilitators_tracked": 18,
     "source": "agenteconomy.to / Dune queries"
   },
@@ -132,10 +132,10 @@ window.X402_DATA = {
     },
     {
       "date": "2026-12-01",
-      "transactions": 215463788,
-      "volume_usd": 44532004.0,
-      "period_transactions": 6077769,
-      "period_volume_usd": 624077.0,
+      "transactions": 216174620,
+      "volume_usd": 44587971.0,
+      "period_transactions": 6788601,
+      "period_volume_usd": 680044.0,
       "kind": "monthly_backfill"
     }
   ],
@@ -895,17 +895,15 @@ window.X402_DATA = {
       "transactions": 215463788,
       "volume_usd": 44532004.0,
       "kind": "daily_snapshot"
+    },
+    {
+      "date": "2026-12-23",
+      "transactions": 216174620,
+      "volume_usd": 44587971.0,
+      "kind": "daily_snapshot"
     }
   ],
   "daily_activity": [
-    {
-      "day": "2026-10-21",
-      "txs": 100981
-    },
-    {
-      "day": "2026-10-22",
-      "txs": 96665
-    },
     {
       "day": "2026-10-23",
       "txs": 115267
@@ -1137,6 +1135,14 @@ window.X402_DATA = {
     {
       "day": "2026-12-19",
       "txs": 182183
+    },
+    {
+      "day": "2026-12-20",
+      "txs": 349067
+    },
+    {
+      "day": "2026-12-21",
+      "txs": 384025
     }
   ],
   "market_24h": {
@@ -1144,10 +1150,10 @@ window.X402_DATA = {
     "volume_usd": 46025.86
   },
   "scan_30d": {
-    "transactions": 8366160,
-    "volume_usd": 1776042.11,
-    "buyers": 41668,
-    "sellers": 12174
+    "transactions": 8208709,
+    "volume_usd": 1787384.82,
+    "buyers": 40935,
+    "sellers": 12146
   },
   "leader": {
     "name": "BlockRun",

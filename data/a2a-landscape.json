@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-21",
-  "last_checked_at": "2026-12-21T03:34:01.649020+00:00",
+  "as_of": "2026-12-23",
+  "last_checked_at": "2026-12-23T03:13:55.324661+00:00",
   "coverage_note": "首轮公开证据基线；持续扩展，不代表穷尽全市场。成熟度是研究归类，不是认证或投资评级。",
   "summary": "通信与接入已有可用组件；跨组织信任、任务交付和支付后的责任闭环，是判断基础设施成色的关键。",
   "layers": [
@@ -609,12 +609,13 @@
       "participant": "支付宝（中国业务）",
       "capability": "移动智能体支付文档说明：商户APP预下单，平台获取签名串后唤起支付宝客户端推进支付；成功结果通过已配置的notify_url异步通知。",
       "source": "https://aipay.alipay.com/docs/agent-pay/mobile-agent-pay.html",
-      "gap": "需签约智能体代理支付；当前只支持APP支付，其他收单产品需咨询申请，暂不支持沙箱调试。签名串不是扣款成功；授权撤销、退款适用性、费率及真实采用待查。",
+      "gap": "需签约智能体代理支付；当前只支持APP支付，其他收单产品需咨询申请，暂不支持沙箱调试。签名串不是扣款成功；授权撤销、退款适用性、费率及真实采用待查。 产品页说明目前定向邀请企业级AI应用试运营，需企业账号及经营信息验证；当前阶段免费，后续计费待通知。",
       "related": [],
       "scope": "核心",
-      "checked_at": "2026-12-19",
+      "checked_at": "2026-12-23",
       "adoption": "官方接入文档基线（页面12月17日更新）；未取得外部客户交易规模或独立采用证据。",
-      "refund_source": "https://aipay.alipay.com/docs/vibe-pay/ai-web-app-payment-qianyi/api-list/alipay-trade-refund.html"
+      "refund_source": "https://aipay.alipay.com/docs/vibe-pay/ai-web-app-payment-qianyi/api-list/alipay-trade-refund.html",
+      "product_source": "https://aipay.alipay.com/products/mobile-agent-pay"
     },
     {
       "id": "ant-amp",
@@ -1730,8 +1731,9 @@
     {
       "name": "支付宝 / Ant International",
       "layer": "payment",
-      "question": "12月19日已核移动接入：签约、APP预下单、唤起客户端及异步结果；仅APP支付、无沙箱。继续查商户准入、费率、授权撤销、Agent订单退款及客户采用；国际AMP保障另查。",
-      "source": "https://aipay.alipay.com/docs/agent-pay/mobile-agent-pay.html"
+      "question": "12月19日已核移动接入：签约、APP预下单、唤起客户端及异步结果；仅APP支付、无沙箱。继续查商户准入、费率、授权撤销、Agent订单退款及客户采用；国际AMP保障另查。 12月23日补核国内产品页：定向邀请企业试运营、当前免费，后续收费待通知；真实采用及国际保障仍待核。",
+      "source": "https://aipay.alipay.com/docs/agent-pay/mobile-agent-pay.html",
+      "product_source": "https://aipay.alipay.com/products/mobile-agent-pay"
     },
     {
       "name": "腾讯 / 华为 / 百度 / 字节",
@@ -1985,12 +1987,22 @@
     },
     {
       "name": "Lithic Strata",
-      "source": "https://www.lithic.com/blog/q4-2026-product-release-notes",
-      "question": "官方Q4发布说明已发现；具体私有测试准入、原始公告日期、费率、退款与采用待查，暂不计入项目。",
+      "source": "https://www.lithic.com/blog/lithic-strata-layered-controls-for-agent-payments",
+      "question": "12月22日核验11月10日官方介绍：网络Agent令牌尚非所有商户接受，厂商描述单次虚拟卡备用路径；12月17日Q4说明不当首次发布。12月8日私有测试准入仍需取得原始公告；费率、退款责任与独立采用未核验，继续留队列。",
       "layer": "payment"
     }
   ],
   "checks": [
+    {
+      "date": "2026-12-23",
+      "status": "部分核验",
+      "note": "接续22日部分检查，回看近7天。补核支付宝移动智能体支付产品页的邀请试运营、企业验证与当前免费条件；未确认新发布日期。22日公开发布及Page日志尚待补。其余协议与队列未全量覆盖。"
+    },
+    {
+      "date": "2026-12-22",
+      "status": "部分核验",
+      "note": "接续21日回看近7天；补核Lithic11月10日官方说明及12月17日Q4更新线索，保留准入、售后和采用缺口。A2A讨论与x402检索结果未作为正式发布；其余队列未全量覆盖。"
+    },
     {
       "date": "2026-12-21",
       "status": "部分核验",

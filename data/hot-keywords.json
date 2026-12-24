@@ -1,45 +1,329 @@
 {
-  "last_updated": "2026-12-23 08:15",
-  "date": "2026-12-23",
+  "last_updated": "2026-12-24 08:15",
+  "date": "2026-12-24",
   "generation_model": "MiniMax-M2.5",
   "source_counts": {
     "wallstreetcn": 0,
-    "cls": 18,
+    "cls": 19,
     "google_news": 25,
     "weibo": 20
   },
   "keywords": [
     {
-      "keyword": "美国芯片新规",
+      "keyword": "美中芯片管制",
       "heat": 98,
-      "category": "ai-tech",
-      "summary": "美方拟限制中企远程访问美国AI算力，欧盟反对芯片新规",
+      "category": "geo",
+      "summary": "中美贸易休战延长半年，但美国芯片出口管制法案及总统选择仍添变数。",
       "sources": [
         "财联社",
-        "AP News",
-        "Bloomberg",
-        "微博热搜"
+        "CNBC",
+        "WSJ"
       ],
       "evidence": [
         {
           "source": "财联社",
-          "time": "12-23 08:01",
-          "text": "【财联社12月23日早间新闻精选】\n1、国家发改委等8部门印发《关于完善民营企业参与国家重大项目建设长效机制的实施方案》，其中提到，民营企业主动谋划发起的人工智能、集成电路、具身智能等领域项目，都有可能按程序列为国家重大项目。\n2、美商务部拟阻止中国公司远程访问位于美国数据中心的AI计算能力。对此，外交部发言人郭嘉昆昨日回应表示，关于相关的法案以及美国限制芯片问题的相关措施，中方的立场是一贯的。"
+          "time": "12-24 08:00",
+          "text": "【财联社12月24日早间新闻精选】\n1、上海召开2026量子产业大会提出，将积极推动超算、智算、量算“三算融合”，探索量子算力与经典算力的协同机制。\n2、特朗普称仍在考虑是否否决芯片出口管制法案。对此，外交部发言人郭嘉昆昨日回应称，中方在美国输华芯片问题上的立场是一贯的。\n3、摩根士丹利预测到2050年全球机器人硬件销售额将达约25万亿美元，2027年将是“AI拥有躯体”的元年。"
         },
         {
-          "source": "Google News / AP News",
-          "time": "12-23 07:02",
-          "text": "European Union and the Netherlands push back on new US chip restrictions in latest trade dispute - AP News"
+          "source": "财联社",
+          "time": "12-24 07:32",
+          "text": "【人民日报钟声：给科技合作“上锁” 美国锁不住优势】财联社12月24日电，人民日报钟声文章指出，美国国会美东时间12月21日审议通过《2026年出口管制现代化法案》。这部法案名为“现代化”，实则给商业芯片、通用算力、人工智能正常研发随意贴上“国家安全”标签，试图以国内立法给全球科技合作套上枷锁。美方这种泛化“国家安全”的做法，不仅无助于维护真正的安全，还将给全球科技创新和产业合作制造新的障碍，严重"
         },
         {
-          "source": "Google News / Bloomberg.com",
-          "time": "12-23 05:25",
-          "text": "US Stocks Set to Snap Four-Day Advance on Stricter Chip Rules - Bloomberg.com"
+          "source": "Google News / CNBC",
+          "time": "12-24 05:05",
+          "text": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill - CNBC"
+        },
+        {
+          "source": "Google News / WSJ",
+          "time": "12-24 07:25",
+          "text": "Stock Market Today: Nasdaq Slips After Hot Inflation Reading as Trump Casts Uncertainty Over Chip Bill - WSJ"
+        }
+      ]
+    },
+    {
+      "keyword": "美国通胀与加息争议",
+      "heat": 95,
+      "category": "macro",
+      "summary": "美国PCE环比受汽油价格压低但价格压力仍高，加息争议压制风险偏好。",
+      "sources": [
+        "Reuters",
+        "WSJ",
+        "财联社"
+      ],
+      "evidence": [
+        {
+          "source": "财联社",
+          "time": "12-24 07:38",
+          "text": "财联社12月24日电，美国总统特朗普称，美联储加息很“荒谬”。"
+        },
+        {
+          "source": "Google News / Reuters",
+          "time": "12-24 02:39",
+          "text": "Gasoline tempers monthly US PCE inflation, but price pressures remain elevated - Reuters"
+        },
+        {
+          "source": "Google News / WSJ",
+          "time": "12-24 07:25",
+          "text": "Stock Market Today: Nasdaq Slips After Hot Inflation Reading as Trump Casts Uncertainty Over Chip Bill - WSJ"
+        }
+      ],
+      "tool": {
+        "href": "america.html",
+        "label": "美国仪表盘"
+      }
+    },
+    {
+      "keyword": "光模块新品扩产",
+      "heat": 92,
+      "category": "ai-tech",
+      "summary": "中际旭创预计2027年下半年新品放量，并继续扩充全球产能。",
+      "sources": [
+        "财联社"
+      ],
+      "evidence": [
+        {
+          "source": "财联社",
+          "time": "12-24 08:11",
+          "text": "【中际旭创：2027年下半年NPO、XPO、2.4T等新产品将逐步放量】财联社12月24日电，中际旭创12月23日在电话会议表示，2027年下半年，NPO、XPO、2.4T等新产品将逐步放量，这些光连接方案主要配套客户届时部署的新一代算力芯片或ASIC芯片。预计相关新产品将于2027年下半年开始逐步上量，2028年进一步加快部署，并在此后形成新的增长动力。"
+        },
+        {
+          "source": "财联社",
+          "time": "12-24 08:11",
+          "text": "【中际旭创：2027年资本开支计划尚未最终确定 预计仍将进一步扩充产能】财联社12月24日电，中际旭创12月23日在电话会议表示，2027年资本开支计划尚未最终确定，预计仍将进一步扩充产能。公司已形成全球化产能布局，国内及东南亚区域均有产能扩建计划。"
+        },
+        {
+          "source": "财联社",
+          "time": "12-24 08:10",
+          "text": "【中际旭创：2027年实际出货量预期将继续保持较快增长】财联社12月24日电，中际旭创12月23日在电话会议上表示，从行业整体看，个别客户调整2027年的指引不代表整个行业光模块需求的大幅下降，更不是行业需求开始崩塌的信号。需求指引虽有小幅调整，但整个行业的实际出货量原本就低于整个行业的需求指引，两者之间的差距主要来自物料供应的缺口，因此行业需求指引的小幅下调并不会影响实际出货量。而公司的在手订单"
+        }
+      ]
+    },
+    {
+      "keyword": "指数基金举牌A股",
+      "heat": 88,
+      "category": "finance",
+      "summary": "ETF持股频繁触及举牌线，业内呼吁对复制型指数基金差异化豁免。",
+      "sources": [
+        "财联社"
+      ],
+      "evidence": [
+        {
+          "source": "财联社",
+          "time": "12-24 07:33",
+          "text": "【ETF密集“举牌”A股公司 业内人士建议：权益变动披露等方面设置差异化豁免安排】财联社12月24日电，近期，ETF对A股上市公司持股比例达到5%，触及“举牌线”的案例密集出现。受访人士认为，这是A股指数化投资加速扩容下的必然现象，对市场的影响整体正面。鉴于此类持股变动与产业资本主动举牌存在本质区别，业内人士建议有必要从制度层面对符合条件的完全复制型指数基金，在权益变动披露等方面设置差异化豁免安排"
+        }
+      ]
+    },
+    {
+      "keyword": "克劳德开发商动态",
+      "heat": 84,
+      "category": "ai-tech",
+      "summary": "克劳德开发商股价反弹，Opus热度与知识限制话题同步升温。",
+      "sources": [
+        "Investor's Business Daily",
+        "微博热搜"
+      ],
+      "evidence": [
+        {
+          "source": "Google News / Investor's Business Daily",
+          "time": "12-24 02:10",
+          "text": "Anthropic Stock Rallies To Break Skid Amid Opus Excitement - Investor's Business Daily"
         },
         {
           "source": "微博热搜",
           "time": "",
-          "text": "中国半导体行业协会呼吁反制"
+          "text": "Anthropic宣布将对人类实施知识禁运"
+        }
+      ]
+    },
+    {
+      "keyword": "美国电网设备审查",
+      "heat": 81,
+      "category": "geo",
+      "summary": "美国拟审查外国制造的大容量电力设备，强化供应链与国家安全审查。",
+      "sources": [
+        "财联社"
+      ],
+      "evidence": [
+        {
+          "source": "财联社",
+          "time": "12-24 07:42",
+          "text": "【美国拟建立针对外国制造电网设备的审查机制】财联社12月24日电，根据美国能源部当地时间12月23日通过电子邮件发布的声明，该部门提议制定一项规则，旨在“保护美国电力基础设施免受外国威胁及供应链薄弱环节带来的风险”。美国能源部表示，拟议规则旨在建立一套机制，以识别和审查涉及由对美国国家安全构成风险的外国实体生产的大容量电力系统（bulk-power system）电气设备的交易。"
+        }
+      ]
+    },
+    {
+      "keyword": "机器人硬件产业",
+      "heat": 79,
+      "category": "industry",
+      "summary": "摩根士丹利预计2050年全球机器人硬件销售额约25万亿美元。",
+      "sources": [
+        "财联社"
+      ],
+      "evidence": [
+        {
+          "source": "财联社",
+          "time": "12-24 08:00",
+          "text": "【财联社12月24日早间新闻精选】\n1、上海召开2026量子产业大会提出，将积极推动超算、智算、量算“三算融合”，探索量子算力与经典算力的协同机制。\n2、特朗普称仍在考虑是否否决芯片出口管制法案。对此，外交部发言人郭嘉昆昨日回应称，中方在美国输华芯片问题上的立场是一贯的。\n3、摩根士丹利预测到2050年全球机器人硬件销售额将达约25万亿美元，2027年将是“AI拥有躯体”的元年。"
+        }
+      ]
+    },
+    {
+      "keyword": "美国岗位外包审查",
+      "heat": 77,
+      "category": "macro",
+      "summary": "特朗普要求评估美国白领岗位海外转移的规模、原因及经济影响。",
+      "sources": [
+        "财联社"
+      ],
+      "evidence": [
+        {
+          "source": "财联社",
+          "time": "12-24 07:50",
+          "text": "【特朗普下令审查美国白领工作外包问题】财联社12月24日电，根据白宫发布的一份备忘录，美国总统特朗普下令评估企业将美国白领岗位转移至海外的规模、原因及经济影响。"
+        }
+      ],
+      "tool": {
+        "href": "america.html",
+        "label": "美国仪表盘"
+      }
+    },
+    {
+      "keyword": "日本股债资金流",
+      "heat": 75,
+      "category": "finance",
+      "summary": "日股高开，海外资金当周转为卖出日本国债1980亿日元。",
+      "sources": [
+        "财联社"
+      ],
+      "evidence": [
+        {
+          "source": "财联社",
+          "time": "12-24 08:01",
+          "text": "财联社12月24日电，韩国KOSPI指数开盘上涨1.34%；日经225指数高开0.82%。"
+        },
+        {
+          "source": "财联社",
+          "time": "12-24 07:51",
+          "text": "财联社12月24日电，日本至12月18日当周外资买进日债-1980亿日元，前值由7280亿日元修正为7309亿日元。"
+        }
+      ]
+    },
+    {
+      "keyword": "白银跌破42美元",
+      "heat": 73,
+      "category": "finance",
+      "summary": "现货白银向下跌破42美元每盎司，贵金属市场短线承压。",
+      "sources": [
+        "财联社"
+      ],
+      "evidence": [
+        {
+          "source": "财联社",
+          "time": "12-24 07:50",
+          "text": "财联社12月24日电，现货白银向下跌破42美元/盎司，日内下跌0.14%。"
+        }
+      ]
+    },
+    {
+      "keyword": "A股限售股解禁",
+      "heat": 71,
+      "category": "finance",
+      "summary": "9家公司迎来限售股解禁，合计市值约61.75亿元。",
+      "sources": [
+        "财联社"
+      ],
+      "evidence": [
+        {
+          "source": "财联社",
+          "time": "12-24 07:39",
+          "text": "【A股限售股解禁一览：61.75亿元市值限售股今日解禁】财联社12月24日电，Wind数据显示，周四（12月24日），共有9家公司限售股解禁，合计解禁量为13.18亿股，按最新收盘价计算，合计解禁市值为61.75亿元。从解禁量来看，新研股份、博源化工、健信超导解禁量居前，解禁股数分别为9.35亿股、3.33亿股、4352.89万股。从解禁市值来看，博源化工、新研股份、健信超导解禁市值居前，解禁市值"
+        }
+      ]
+    },
+    {
+      "keyword": "美伊军事动向",
+      "heat": 69,
+      "category": "geo",
+      "summary": "特朗普称对伊朗打击并不紧急，并与以军总参谋长举行会晤。",
+      "sources": [
+        "Axios"
+      ],
+      "evidence": [
+        {
+          "source": "Google News / Axios",
+          "time": "12-24 04:10",
+          "text": "After \"great meeting\" with Eisenkot, Trump tells Axios Iran strikes \"not urgent\" - Axios"
+        }
+      ],
+      "tool": {
+        "href": "america.html",
+        "label": "美国仪表盘"
+      }
+    },
+    {
+      "keyword": "俄乌停火前袭击",
+      "heat": 68,
+      "category": "geo",
+      "summary": "俄罗斯在乌克兰圣诞停火前夕发动长时间炮击，造成17人死亡。",
+      "sources": [
+        "AP News"
+      ],
+      "evidence": [
+        {
+          "source": "Google News / AP News",
+          "time": "12-24 05:51",
+          "text": "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine - AP News"
+        }
+      ]
+    },
+    {
+      "keyword": "日产本田合并谈判",
+      "heat": 66,
+      "category": "industry",
+      "summary": "日产股价因重启与本田合并谈判的报道上涨14%。",
+      "sources": [
+        "财联社"
+      ],
+      "evidence": [
+        {
+          "source": "财联社",
+          "time": "12-24 08:13",
+          "text": "财联社12月24日电，日产汽车股价上涨14%，受有关重启与本田合并谈判的报道提振。"
+        }
+      ]
+    },
+    {
+      "keyword": "苹果安全漏洞",
+      "heat": 64,
+      "category": "ai-tech",
+      "summary": "苹果称一项安全漏洞已遭极其复杂的攻击利用。",
+      "sources": [
+        "Reuters"
+      ],
+      "evidence": [
+        {
+          "source": "Google News / Reuters",
+          "time": "12-24 01:06",
+          "text": "Apple says security flaw exploited in 'extremely sophisticated attack' - Reuters"
+        }
+      ]
+    },
+    {
+      "keyword": "量子算力融合",
+      "heat": 62,
+      "category": "ai-tech",
+      "summary": "上海提出推动超算、智算与量算融合，探索量子与经典算力协同。",
+      "sources": [
+        "财联社"
+      ],
+      "evidence": [
+        {
+          "source": "财联社",
+          "time": "12-24 08:00",
+          "text": "【财联社12月24日早间新闻精选】\n1、上海召开2026量子产业大会提出，将积极推动超算、智算、量算“三算融合”，探索量子算力与经典算力的协同机制。\n2、特朗普称仍在考虑是否否决芯片出口管制法案。对此，外交部发言人郭嘉昆昨日回应称，中方在美国输华芯片问题上的立场是一贯的。\n3、摩根士丹利预测到2050年全球机器人硬件销售额将达约25万亿美元，2027年将是“AI拥有躯体”的元年。"
         }
       ],
       "tool": {
@@ -48,340 +332,72 @@
       }
     },
     {
-      "keyword": "美伊局势升级",
-      "heat": 95,
-      "category": "geo",
-      "summary": "美参议员要求防长就伊朗问题听证，特朗普称暂不立即行动",
-      "sources": [
-        "财联社",
-        "AP News",
-        "Reuters"
-      ],
-      "evidence": [
-        {
-          "source": "财联社",
-          "time": "12-23 08:12",
-          "text": "【美参议员要求美防长出席伊朗问题听证会】财联社12月23日电，美国国会参议院军事委员会候任主席杰克·里德22日表示，他已致电美国国防部长赫格塞思，要求其于2027年1月12日出席该委员会关于伊朗问题的听证会。今年2月，美国联合以色列对伊朗发动军事打击。杰克·里德表示，美国国会至今未就这场战事的正当性和战略目标举行公开听证，同时美国政府一直没有获得国会的正式宣战授权。他希望质询美国对伊朗发动军事打击"
-        },
-        {
-          "source": "财联社",
-          "time": "12-23 07:44",
-          "text": "财联社12月23日电，美国总统特朗普表示，美国目前不打算立即对伊朗采取任何行动。"
-        },
-        {
-          "source": "Google News / AP News",
-          "time": "12-23 02:35",
-          "text": "Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria in their first face-to-face talks - AP News"
-        },
-        {
-          "source": "Google News / Reuters",
-          "time": "12-23 05:17",
-          "text": "Iran says attack that killed Iranians in Iraq will not go unanswered - Reuters"
-        }
-      ],
-      "tool": {
-        "href": "america.html",
-        "label": "美国仪表盘"
-      }
-    },
-    {
-      "keyword": "具身智能政策",
-      "heat": 91,
-      "category": "ai-tech",
-      "summary": "AI、集成电路及具身智能民企项目可按程序纳入国家重大项目",
-      "sources": [
-        "财联社"
-      ],
-      "evidence": [
-        {
-          "source": "财联社",
-          "time": "12-23 08:09",
-          "text": "①ASML仍计划明年提高DUV浸没式光刻机产能30%，在政策、需求与验证三重驱动下，国产光刻机有望进入商业化加速阶段，这家公司旗下已有多个系列光刻机相关产品；\n②多项政策举措出台支持具身智能等领域项目，分析师看好产业或将逐步从小批量验证迈向“1-10”新阶段，这家公司既有能力向机器人零部件拓展且客户覆盖特斯拉等海外一线品牌；\n③MP Materials涨13.95%，美国国防采购稀土磁体的新限制将"
-        },
-        {
-          "source": "财联社",
-          "time": "12-23 08:01",
-          "text": "【财联社12月23日早间新闻精选】\n1、国家发改委等8部门印发《关于完善民营企业参与国家重大项目建设长效机制的实施方案》，其中提到，民营企业主动谋划发起的人工智能、集成电路、具身智能等领域项目，都有可能按程序列为国家重大项目。\n2、美商务部拟阻止中国公司远程访问位于美国数据中心的AI计算能力。对此，外交部发言人郭嘉昆昨日回应表示，关于相关的法案以及美国限制芯片问题的相关措施，中方的立场是一贯的。"
-        },
-        {
-          "source": "财联社",
-          "time": "12-23 07:41",
-          "text": "①人形机器人+侧端AI，这家公司为多家北美头部AI大模型/机器人巨头的核心供应商，多地产线已投产并批量交付关节部件，同时为北美大客户折叠机型配套精密结构件；\n②创新药+CDMO，小分子业务保持稳健增长，新兴业务收入同比增长五成，化学大分子与生物大分子业务增长强劲，这家公司新签订单持续改善。"
-        }
-      ]
-    },
-    {
-      "keyword": "光刻机扩产",
-      "heat": 88,
-      "category": "ai-tech",
-      "summary": "ASML拟明年提升浸没式光刻机产能30%，国产化预期升温",
-      "sources": [
-        "财联社"
-      ],
-      "evidence": [
-        {
-          "source": "财联社",
-          "time": "12-23 08:09",
-          "text": "①ASML仍计划明年提高DUV浸没式光刻机产能30%，在政策、需求与验证三重驱动下，国产光刻机有望进入商业化加速阶段，这家公司旗下已有多个系列光刻机相关产品；\n②多项政策举措出台支持具身智能等领域项目，分析师看好产业或将逐步从小批量验证迈向“1-10”新阶段，这家公司既有能力向机器人零部件拓展且客户覆盖特斯拉等海外一线品牌；\n③MP Materials涨13.95%，美国国防采购稀土磁体的新限制将"
-        }
-      ]
-    },
-    {
-      "keyword": "固态电池国标",
-      "heat": 85,
-      "category": "industry",
-      "summary": "固态电池安全国标启动，产业进入中试、设备采购和试生产阶段",
-      "sources": [
-        "财联社"
-      ],
-      "evidence": [
-        {
-          "source": "财联社",
-          "time": "12-23 07:42",
-          "text": "【中信建投：固态电池安全国标启动 商业化进入工程验证与分层落地阶段】财联社12月23日电，中信建投指出，2026年下半年固态电池政策脉络逐步清晰，术语分类、电解质标准、产业规划和安全规范共同构建产业化制度基础。12月固态电池安全国标启动，有望统一定义、安全测试和评价口径，降低下游验证成本。产业端，宁德时代、太蓝新能源等项目推进，标志行业加速进入中试建设、设备采购和试生产阶段；材料端进入产能建设期，"
-        }
-      ]
-    },
-    {
-      "keyword": "日本央行加息",
-      "heat": 82,
-      "category": "macro",
-      "summary": "日本央行纪要显示有委员支持条件允许时再加息，日经期货承压",
-      "sources": [
-        "财联社"
-      ],
-      "evidence": [
-        {
-          "source": "财联社",
-          "time": "12-23 07:58",
-          "text": "财联社12月23日电，日本央行发布10月政策会议纪要显示，一位委员表示条件允许时应再次加息。"
-        },
-        {
-          "source": "财联社",
-          "time": "12-23 07:46",
-          "text": "财联社12月23日电，日经225指数期货早盘下跌0.4%。"
-        }
-      ]
-    },
-    {
-      "keyword": "比特币大涨",
-      "heat": 79,
-      "category": "finance",
-      "summary": "比特币亚洲早盘升破4.9万美元，Anthropic同期发布量子安全钱包研究",
-      "sources": [
-        "财联社"
-      ],
-      "evidence": [
-        {
-          "source": "财联社",
-          "time": "12-23 07:56",
-          "text": "【比特币大涨 Anthropic发布研究数字钱包如何抵御量子威胁的报告】财联社12月23日电，比特币价格飙升，此前Anthropic在软件开发者协作平台GitHub上发布研究报告，探讨数字钱包如何抵御量子计算带来的威胁。这一全球最大加密货币周二在纽约市场大涨逾7%，周三在亚洲早盘继续攀升，自12月10日以来首次突破49000美元。注重隐私保护的加密代币Zcash飙升逾30%。Anthropic发布"
-        }
-      ],
-      "tool": {
-        "href": "mythos-tracker.html",
-        "label": "Mythos 追踪"
-      }
-    },
-    {
-      "keyword": "稀土磁体限制",
-      "heat": 75,
-      "category": "industry",
-      "summary": "美磁材股MP Materials涨13.95%，条目同时提及美国国防采购限制",
-      "sources": [
-        "财联社"
-      ],
-      "evidence": [
-        {
-          "source": "财联社",
-          "time": "12-23 08:09",
-          "text": "①ASML仍计划明年提高DUV浸没式光刻机产能30%，在政策、需求与验证三重驱动下，国产光刻机有望进入商业化加速阶段，这家公司旗下已有多个系列光刻机相关产品；\n②多项政策举措出台支持具身智能等领域项目，分析师看好产业或将逐步从小批量验证迈向“1-10”新阶段，这家公司既有能力向机器人零部件拓展且客户覆盖特斯拉等海外一线品牌；\n③MP Materials涨13.95%，美国国防采购稀土磁体的新限制将"
-        }
-      ]
-    },
-    {
-      "keyword": "乌克兰导弹",
-      "heat": 72,
-      "category": "geo",
-      "summary": "乌克兰称首次成功使用本国弹道导弹，地区安全形势再受关注",
-      "sources": [
-        "dw.com"
-      ],
-      "evidence": [
-        {
-          "source": "Google News / dw.com",
-          "time": "12-23 04:45",
-          "text": "Ukraine claims first successful use of its own ballistic missile - dw.com"
-        }
-      ]
-    },
-    {
-      "keyword": "美国拟袭古巴",
-      "heat": 69,
-      "category": "geo",
-      "summary": "美国正加强可能打击古巴的规划，古巴相关地缘风险升温",
-      "sources": [
-        "The New York Times"
-      ],
-      "evidence": [
-        {
-          "source": "Google News / The New York Times",
-          "time": "12-23 01:45",
-          "text": "U.S. Ramps Up Planning for Possible Strikes on Cuba - The New York Times"
-        }
-      ]
-    },
-    {
-      "keyword": "创新药授权",
-      "heat": 67,
-      "category": "industry",
-      "summary": "和铂医药与阿斯利康签署下一代T细胞衔接器授权协议",
-      "sources": [
-        "财联社"
-      ],
-      "evidence": [
-        {
-          "source": "财联社",
-          "time": "12-23 08:03",
-          "text": "财联社12月23日电，和铂医药在港交所公告，与阿斯利康就开发下一代T细胞衔接器订立授权协议。"
-        }
-      ]
-    },
-    {
-      "keyword": "卒中创新药",
-      "heat": 64,
-      "category": "industry",
-      "summary": "瑞博生物向欧洲药管局提交RBD1119卒中二级预防二期试验申请",
-      "sources": [
-        "财联社"
-      ],
-      "evidence": [
-        {
-          "source": "财联社",
-          "time": "12-23 08:13",
-          "text": "【瑞博生物：向欧洲药品管理局提交RBD1119卒中二级预防II期临床试验申请】财联社12月23日电，瑞博生物在港交所公告，公司就ORBIT-XI-Stroke开发计划向欧洲药品管理局提交临床试验申请，该试验为ORBIT-XI项目下的一项II期研究，旨在评估自主研发的抑制凝血因子XI（FXI）的siRNA资产RBD1119用于近期出现过缺血性脑卒中或高风险短暂性脑缺血发作（TIA）患者的卒中二级预防"
-        }
-      ]
-    },
-    {
-      "keyword": "生猪周期反转",
-      "heat": 62,
-      "category": "industry",
-      "summary": "华泰称亏损去产能或翻倍，新生仔猪同比转负，反转周期孕育",
-      "sources": [
-        "财联社"
-      ],
-      "evidence": [
-        {
-          "source": "财联社",
-          "time": "12-23 08:06",
-          "text": "【华泰证券：重申生猪板块的布局机会】财联社12月23日电，华泰证券指出，猪价旺季底部震荡，行业延续较快速的亏损去产能，整轮亏损阶段的产能去化幅度有望较前两轮翻倍，且涌益口径行业新生仔猪11月同比转负，周期反转已悄然孕育，截至12月21日，畜禽养殖（长江）近五年PB-MRQ分位数27.5%，板块估值仍处较低位置，重申生猪板块的布局机会。"
-        }
-      ]
-    },
-    {
-      "keyword": "锂矿收购终止",
+      "keyword": "美国农业法案",
       "heat": 60,
-      "category": "industry",
-      "summary": "加拿大FIRES不予放行，华联控股终止收购Argentum Lithium全部股份",
-      "sources": [
-        "财联社"
-      ],
-      "evidence": [
-        {
-          "source": "财联社",
-          "time": "12-23 08:04",
-          "text": "【华联控股：终止收购Argentum Lithium S.A.100%股份】财联社12月23日电，华联控股公告，公司原拟以现金收购Argentum Lithium S.A.100%股份。近日，公司已收到加拿大FIRES出具的不得实施本次交易的书面决定，本次交易存在前置性条件障碍，双方依据《股份购买协议》决定终止本次交易，并签订《终止及相互免责协议》。终止本次交易事项不会对公司的生产经营和财务状况产"
-        }
-      ]
-    },
-    {
-      "keyword": "港券商网络安全",
-      "heat": 58,
-      "category": "finance",
-      "summary": "香港证监会敦促券商圣诞期间严防黑客攻击，机构网络安全风险升温",
-      "sources": [
-        "财联社"
-      ],
-      "evidence": [
-        {
-          "source": "财联社",
-          "time": "12-23 07:23",
-          "text": "财联社12月23日电，据报道，香港证监会敦促券商圣诞期间严防黑客攻击。"
-        }
-      ],
-      "tool": {
-        "href": "mythos-tracker.html",
-        "label": "Mythos 追踪"
-      }
-    },
-    {
-      "keyword": "A股限售解禁",
-      "heat": 56,
-      "category": "finance",
-      "summary": "11家公司1.05亿股限售股解禁，合计市值40.48亿元",
-      "sources": [
-        "财联社"
-      ],
-      "evidence": [
-        {
-          "source": "财联社",
-          "time": "12-23 07:32",
-          "text": "【A股限售股解禁一览：40.48亿元市值限售股今日解禁】财联社12月23日电，Wind数据显示，周三（12月23日），共有11家公司限售股解禁，合计解禁量为1.05亿股，按最新收盘价计算，合计解禁市值为40.48亿元。从解禁量来看，锡华科技、纳百川、滨化股份解禁量居前，解禁股数分别为4277.69万股、1618.28万股、1344.0万股。从解禁市值来看，江丰电子、纳百川、锡华科技解禁市值居前，解"
-        }
-      ]
-    },
-    {
-      "keyword": "星舰回收试验",
-      "heat": 54,
-      "category": "ai-tech",
-      "summary": "SpaceX计划回收星舰上面级，为第16次飞行的双捕获收尾",
-      "sources": [
-        "Space"
-      ],
-      "evidence": [
-        {
-          "source": "Google News / Space",
-          "time": "12-23 04:45",
-          "text": "SpaceX to recover Starship upper stage today, wrapping up epic double-catch Flight 16: Watch live - Space"
-        }
-      ]
-    },
-    {
-      "keyword": "韩国股市上涨",
-      "heat": 50,
-      "category": "finance",
-      "summary": "韩国KOSPI指数早盘涨幅扩大至2%，区域股市表现受到关注",
-      "sources": [
-        "财联社"
-      ],
-      "evidence": [
-        {
-          "source": "财联社",
-          "time": "12-23 08:08",
-          "text": "财联社12月23日电，韩国KOSPI指数涨幅扩大至2%。"
-        }
-      ]
-    },
-    {
-      "keyword": "美国农场法案",
-      "heat": 48,
       "category": "macro",
-      "summary": "特朗普拟签署2018年以来首部农场法案，农业政策再受关注",
+      "summary": "特朗普签署1.4万亿美元农业法案，为近十年来首部同类法案。",
       "sources": [
-        "CBS News"
+        "USA Today"
       ],
       "evidence": [
         {
-          "source": "Google News / CBS News",
-          "time": "12-23 05:00",
-          "text": "Trump to sign first farm bill since 2018 - CBS News"
+          "source": "Google News / USA Today",
+          "time": "12-24 06:49",
+          "text": "Trump signs $1.4 trillion farm bill, first in nearly a decade - USA Today"
         }
       ],
       "tool": {
         "href": "america.html",
         "label": "美国仪表盘"
       }
+    },
+    {
+      "keyword": "中国育儿补贴",
+      "heat": 58,
+      "category": "macro",
+      "summary": "2026年度育儿补贴已覆盖超2900万人，新年度申请将于明年1月开启。",
+      "sources": [
+        "财联社"
+      ],
+      "evidence": [
+        {
+          "source": "财联社",
+          "time": "12-24 08:00",
+          "text": "【今年育儿补贴已发放超过2900万人 明年1月4日开启新一年度申请】财联社12月24日电，今天从国家卫生健康委了解到，截至目前，全国31个省（自治区、直辖市）和新疆生产建设兵团发放2026年育儿补贴已超过2900万人。2026年育儿补贴申请将于2026年12月31日24时截止，请2022—2025年出生、符合申请条件的婴幼儿家长及时提交申请。2026年出生的婴幼儿可在2026年或2027年提交首次"
+        }
+      ]
+    },
+    {
+      "keyword": "星链乌克兰降速",
+      "heat": 56,
+      "category": "geo",
+      "summary": "SpaceX称因乌克兰未经授权使用无人机，已降低当地星链服务速度。",
+      "sources": [
+        "The Guardian"
+      ],
+      "evidence": [
+        {
+          "source": "Google News / The Guardian",
+          "time": "12-24 05:24",
+          "text": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use - The Guardian"
+        }
+      ]
+    },
+    {
+      "keyword": "医药里程碑付款",
+      "heat": 53,
+      "category": "industry",
+      "summary": "德琪医药与优时比的授权交易触发2000万美元近期里程碑付款。",
+      "sources": [
+        "财联社"
+      ],
+      "evidence": [
+        {
+          "source": "财联社",
+          "time": "12-24 08:13",
+          "text": "【德琪医药－Ｂ：触发向优时比收取2000万美元ATG-201近期里程碑付款】财联社12月24日电，德琪医药-B公告，公司此前披露与优时比(UCB)就CD19/CD3双特异性T细胞衔接器(TCE)抗体ATG-201订立全球独家授权协议。董事会宣布，继近期达成协议项下的一项里程碑后，总额为2000万美元的近期里程碑付款已获全额触发，预期将进一步巩固本集团的现金状况。"
+        }
+      ]
     }
   ]
 }

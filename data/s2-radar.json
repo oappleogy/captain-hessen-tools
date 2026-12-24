@@ -1,29 +1,29 @@
 {
-  "timestamp": "2026-12-24T21:06:13",
+  "timestamp": "2026-12-25T07:34:24",
   "data_as_of": "2026-12-24",
-  "data_lag_days": 0,
+  "data_lag_days": 1,
   "system_state": {
     "state": "STABLE",
     "label": "系统稳定",
     "color": "#22c55e",
     "level": 1,
-    "score": 0.667,
-    "action": "系统健康。建议仓位≤65%（趋势↑），可持有方向性仓位。"
+    "score": 0.333,
+    "action": "系统健康。建议仓位≤60%（趋势↓），可持有方向性仓位。"
   },
   "regime_label": "STABLE",
   "red_count": 0,
   "dim_lights": {
     "R": "green",
-    "I": "green",
+    "I": "yellow",
     "F": "yellow",
     "C": "green",
-    "N": "green",
+    "N": "yellow",
     "T": "yellow"
   },
   "dimensions": {
     "R": {
       "name": "R｜韧性",
-      "score": 0.52,
+      "score": 0.6,
       "state": "▲",
       "light": "green",
       "note": "信用市场平稳，系统有足够缓冲",
@@ -33,17 +33,17 @@
     },
     "I": {
       "name": "I｜制度",
-      "score": 0.35,
-      "state": "▲",
-      "light": "green",
-      "note": "政策路径清晰，制度运行稳定",
+      "score": 0.29,
+      "state": "►",
+      "light": "yellow",
+      "note": "政策不确定性上升，规则可预测性下降",
       "confidence": "★★",
       "name_cn": "制度稳定",
       "status": "healthy"
     },
     "F": {
       "name": "F｜反馈",
-      "score": -0.05,
+      "score": -0.06,
       "state": "►",
       "light": "yellow",
       "note": "情绪混合，反馈方向尚未确认",
@@ -53,7 +53,7 @@
     },
     "C": {
       "name": "C｜协调",
-      "score": 0.57,
+      "score": 0.41,
       "state": "▲",
       "light": "green",
       "note": "各维度信号一致，系统协调运行",
@@ -63,17 +63,17 @@
     },
     "N": {
       "name": "N｜叙事",
-      "score": 0.37,
-      "state": "▲",
-      "light": "green",
-      "note": "叙事稳定，市场预期可预测",
-      "confidence": "★★",
+      "score": 0.28,
+      "state": "►",
+      "light": "yellow",
+      "note": "叙事出现分化或转向迹象",
+      "confidence": "★",
       "name_cn": "叙事共识",
       "status": "healthy"
     },
     "T": {
       "name": "T｜技术失配",
-      "score": -0.07,
+      "score": -0.05,
       "state": "►",
       "light": "yellow",
       "note": "技术-制度出现摩擦，部分行业承压",
@@ -83,10 +83,10 @@
     }
   },
   "attractor": {
-    "captured": "STAGNANT",
-    "captured_name": "停滞吸引子",
-    "captured_emoji": "🟡",
-    "captured_color": "#f59e0b",
+    "captured": "STABLE",
+    "captured_name": "稳态吸引子",
+    "captured_emoji": "🔵",
+    "captured_color": "#3b82f6",
     "basin_pct": [
       {
         "key": "GOLDEN",
@@ -100,14 +100,14 @@
         "name": "稳态吸引子",
         "emoji": "🔵",
         "color": "#3b82f6",
-        "pct": 20.0
+        "pct": 30.0
       },
       {
         "key": "STAGNANT",
         "name": "停滞吸引子",
         "emoji": "🟡",
         "color": "#f59e0b",
-        "pct": 80.0
+        "pct": 70.0
       },
       {
         "key": "TECH_DOM",
@@ -125,18 +125,20 @@
       }
     ],
     "moving_toward": "黄金",
-    "safety_margin": 0.767,
+    "safety_margin": 0.433,
     "early_warning": "无"
   },
   "extremes": {
-    "count": 0,
-    "categories": []
+    "count": 1,
+    "categories": [
+      "政策不确定性(EPU)=704 (历史98%分位)"
+    ]
   },
   "opportunities": [],
   "contradiction": {
     "type": "dimension_shift",
     "title": "「市场协调」本周剧烈恶化",
-    "thesis": "市场协调维度从-0.06变为-0.29，单周变化0.23，超过异动阈值。需要判断这是噪音还是趋势的开始。",
+    "thesis": "市场协调维度从+0.57变为+0.41，单周变化0.15，超过异动阈值。需要判断这是噪音还是趋势的开始。",
     "metaphor": "合唱出现裂缝"
   },
   "allocation": {
@@ -145,14 +147,14 @@
     "china": "外部压力减轻，国内市场可以回归自身逻辑。关注政策方向和行业催化剂。"
   },
   "key_metrics": {
-    "extreme_count": 0,
+    "extreme_count": 1,
     "vix": {
-      "value": 15.6,
+      "value": 15.7,
       "percentile": 34,
       "desc": "市场情绪正常"
     },
     "credit_spread": {
-      "value": 3.58,
+      "value": 3.55,
       "percentile": 50,
       "desc": "企业借钱的额外成本几乎没变，处于完全正常水平"
     },

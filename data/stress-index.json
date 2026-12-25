@@ -1,5 +1,5 @@
 {
-  "score": 39.1,
+  "score": 39.7,
   "level": "yellow",
   "label": "组合风险",
   "desc": "多变量同时偏离基准，注意组合风险敞口",
@@ -7,72 +7,62 @@
     {
       "variable": "vix",
       "name": "VIX",
-      "current": 15.68,
+      "current": 17.51,
       "base": 16,
-      "deviation_pct": 2.0,
+      "deviation_pct": 9.4,
       "weight": 0.3,
       "weight_pct": 30,
-      "contribution": 1.2
+      "contribution": 26.5
     },
     {
       "variable": "oil",
       "name": "WTI油价",
-      "current": 81.27,
+      "current": 80.93,
       "base": 75,
-      "deviation_pct": 8.4,
+      "deviation_pct": 7.9,
       "weight": 0.2,
       "weight_pct": 20,
-      "contribution": 14.1
+      "contribution": 12.5
     },
     {
       "variable": "credit_spread",
       "name": "信用利差",
-      "current": 3.58,
+      "current": 3.55,
       "base": 1.5,
-      "deviation_pct": 138.7,
+      "deviation_pct": 136.7,
       "weight": 0.25,
       "weight_pct": 25,
-      "contribution": 4809.4
+      "contribution": 4671.7
     },
     {
       "variable": "usdjpy",
       "name": "USD/JPY",
-      "current": 161.78,
+      "current": 161.94,
       "base": 145,
-      "deviation_pct": 11.6,
+      "deviation_pct": 11.7,
       "weight": 0.1,
       "weight_pct": 10,
-      "contribution": 13.5
-    },
-    {
-      "variable": "dxy",
-      "name": "DXY",
-      "current": 106.35,
-      "base": 100,
-      "deviation_pct": 6.4,
-      "weight": 0.15,
-      "weight_pct": 15,
-      "contribution": 6.1
+      "contribution": 13.7
     }
   ],
   "hard_alerts_count": 2,
   "significant_deviations": [
     {
       "name": "信用利差",
-      "current": 3.58,
+      "current": 3.55,
       "base": 1.5,
-      "deviation_pct": 138.7,
+      "deviation_pct": 136.7,
       "direction": "偏高",
       "level": "极端偏离"
     },
     {
       "name": "天然气TTF",
-      "current": 67.17,
+      "current": 66.51,
       "base": 35,
-      "deviation_pct": 91.9,
+      "deviation_pct": 90.0,
       "direction": "偏高",
       "level": "极端偏离"
     }
   ],
-  "timestamp": "2026-12-24 08:15"
+  "timestamp": "2026-12-25 08:16"
 }

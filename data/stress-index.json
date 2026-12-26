@@ -1,5 +1,5 @@
 {
-  "score": 39.7,
+  "score": 40.0,
   "level": "yellow",
   "label": "组合风险",
   "desc": "多变量同时偏离基准，注意组合风险敞口",
@@ -7,12 +7,12 @@
     {
       "variable": "vix",
       "name": "VIX",
-      "current": 17.51,
+      "current": 14.82,
       "base": 16,
-      "deviation_pct": 9.4,
+      "deviation_pct": 7.4,
       "weight": 0.3,
       "weight_pct": 30,
-      "contribution": 26.5
+      "contribution": 16.4
     },
     {
       "variable": "oil",
@@ -37,12 +37,22 @@
     {
       "variable": "usdjpy",
       "name": "USD/JPY",
-      "current": 161.94,
+      "current": 161.81,
       "base": 145,
-      "deviation_pct": 11.7,
+      "deviation_pct": 11.6,
       "weight": 0.1,
       "weight_pct": 10,
-      "contribution": 13.7
+      "contribution": 13.5
+    },
+    {
+      "variable": "dxy",
+      "name": "DXY",
+      "current": 106.06,
+      "base": 100,
+      "deviation_pct": 6.1,
+      "weight": 0.15,
+      "weight_pct": 15,
+      "contribution": 5.6
     }
   ],
   "hard_alerts_count": 2,
@@ -57,12 +67,12 @@
     },
     {
       "name": "天然气TTF",
-      "current": 66.51,
+      "current": 63.84,
       "base": 35,
-      "deviation_pct": 90.0,
+      "deviation_pct": 82.4,
       "direction": "偏高",
       "level": "极端偏离"
     }
   ],
-  "timestamp": "2026-12-25 08:16"
+  "timestamp": "2026-12-26 08:15"
 }

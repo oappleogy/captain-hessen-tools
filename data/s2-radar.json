@@ -1,20 +1,20 @@
 {
-  "timestamp": "2026-12-25T21:03:00",
+  "timestamp": "2026-12-28T07:31:42",
   "data_as_of": "2026-12-24",
-  "data_lag_days": 1,
+  "data_lag_days": 4,
   "system_state": {
     "state": "STABLE",
     "label": "系统稳定",
     "color": "#22c55e",
     "level": 1,
-    "score": 0.167,
-    "action": "系统健康。建议仓位≤60%（趋势↓），可持有方向性仓位。"
+    "score": 0.333,
+    "action": "系统健康。建议仓位≤60%（趋势→），可持有方向性仓位。"
   },
   "regime_label": "STABLE",
   "red_count": 0,
   "dim_lights": {
     "R": "green",
-    "I": "yellow",
+    "I": "green",
     "F": "yellow",
     "C": "yellow",
     "N": "yellow",
@@ -23,7 +23,7 @@
   "dimensions": {
     "R": {
       "name": "R｜韧性",
-      "score": 0.55,
+      "score": 0.52,
       "state": "▲",
       "light": "green",
       "note": "信用市场平稳，系统有足够缓冲",
@@ -33,10 +33,10 @@
     },
     "I": {
       "name": "I｜制度",
-      "score": 0.25,
-      "state": "►",
-      "light": "yellow",
-      "note": "政策不确定性上升，规则可预测性下降",
+      "score": 0.31,
+      "state": "▲",
+      "light": "green",
+      "note": "政策路径清晰，制度运行稳定",
       "confidence": "★★",
       "name_cn": "制度稳定",
       "status": "healthy"
@@ -53,7 +53,7 @@
     },
     "C": {
       "name": "C｜协调",
-      "score": 0.01,
+      "score": 0.02,
       "state": "►",
       "light": "yellow",
       "note": "部分信号出现分化，协调性下降",
@@ -73,7 +73,7 @@
     },
     "T": {
       "name": "T｜技术失配",
-      "score": 0.23,
+      "score": 0.24,
       "state": "►",
       "light": "yellow",
       "note": "技术-制度出现摩擦，部分行业承压",
@@ -83,10 +83,10 @@
     }
   },
   "attractor": {
-    "captured": "STABLE",
-    "captured_name": "稳态吸引子",
-    "captured_emoji": "🔵",
-    "captured_color": "#3b82f6",
+    "captured": "STAGNANT",
+    "captured_name": "停滞吸引子",
+    "captured_emoji": "🟡",
+    "captured_color": "#f59e0b",
     "basin_pct": [
       {
         "key": "GOLDEN",
@@ -100,14 +100,14 @@
         "name": "稳态吸引子",
         "emoji": "🔵",
         "color": "#3b82f6",
-        "pct": 30.0
+        "pct": 27.3
       },
       {
         "key": "STAGNANT",
         "name": "停滞吸引子",
         "emoji": "🟡",
         "color": "#f59e0b",
-        "pct": 70.0
+        "pct": 72.7
       },
       {
         "key": "TECH_DOM",
@@ -124,22 +124,20 @@
         "pct": 0.0
       }
     ],
-    "moving_toward": "黄金",
-    "safety_margin": 0.267,
+    "moving_toward": "停滞",
+    "safety_margin": 0.433,
     "early_warning": "无"
   },
   "extremes": {
-    "count": 1,
-    "categories": [
-      "政策不确定性(EPU)=704 (历史98%分位)"
-    ]
+    "count": 0,
+    "categories": []
   },
   "opportunities": [],
   "contradiction": {
-    "type": "dimension_shift",
-    "title": "「市场协调」本周剧烈恶化",
-    "thesis": "市场协调维度从+0.57变为+0.41，单周变化0.15，超过异动阈值。需要判断这是噪音还是趋势的开始。",
-    "metaphor": "合唱出现裂缝"
+    "type": "quiet_day",
+    "title": "系统今天没有新信息",
+    "thesis": "维持昨天的判断不变。波动率低位运行本身也是一种信号——市场在等待新的催化剂。",
+    "metaphor": "暴风眼里的平静"
   },
   "allocation": {
     "short_term": "情绪面相对平稳，正常操作即可。",
@@ -147,7 +145,7 @@
     "china": "外部压力减轻，国内市场可以回归自身逻辑。关注政策方向和行业催化剂。"
   },
   "key_metrics": {
-    "extreme_count": 1,
+    "extreme_count": 0,
     "vix": {
       "value": 14.8,
       "percentile": 22,

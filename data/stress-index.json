@@ -1,5 +1,5 @@
 {
-  "score": 40.0,
+  "score": 39.9,
   "level": "yellow",
   "label": "组合风险",
   "desc": "多变量同时偏离基准，注意组合风险敞口",
@@ -17,12 +17,12 @@
     {
       "variable": "oil",
       "name": "WTI油价",
-      "current": 80.93,
+      "current": 80.23,
       "base": 75,
-      "deviation_pct": 7.9,
+      "deviation_pct": 7.0,
       "weight": 0.2,
       "weight_pct": 20,
-      "contribution": 12.5
+      "contribution": 9.8
     },
     {
       "variable": "credit_spread",
@@ -37,17 +37,17 @@
     {
       "variable": "usdjpy",
       "name": "USD/JPY",
-      "current": 161.81,
+      "current": 161.94,
       "base": 145,
-      "deviation_pct": 11.6,
+      "deviation_pct": 11.7,
       "weight": 0.1,
       "weight_pct": 10,
-      "contribution": 13.5
+      "contribution": 13.7
     },
     {
       "variable": "dxy",
       "name": "DXY",
-      "current": 106.06,
+      "current": 106.15,
       "base": 100,
       "deviation_pct": 6.1,
       "weight": 0.15,
@@ -74,5 +74,5 @@
       "level": "极端偏离"
     }
   ],
-  "timestamp": "2026-12-27 08:15"
+  "timestamp": "2026-12-28 08:15"
 }

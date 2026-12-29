@@ -1,5 +1,5 @@
 window.X402_DATA = {
-  "generated_utc": "2026-12-28T01:20:07.759628Z",
+  "generated_utc": "2026-12-29T01:20:07.412705Z",
   "source": "x402.org / AgentEconomy Dune aggregation / BaseAlpha Research",
   "market_30d": {
     "transactions": 75410000,
@@ -11,9 +11,9 @@ window.X402_DATA = {
     "window": "rolling_30_days"
   },
   "cumulative": {
-    "transactions": 216852276,
-    "volume_usd": 44708910.0,
-    "as_of": "2026-12-27T03:19:49.888962Z",
+    "transactions": 216993566,
+    "volume_usd": 44720149.0,
+    "as_of": "2026-12-28T03:21:04.928Z",
     "facilitators_tracked": 18,
     "source": "agenteconomy.to / Dune queries"
   },
@@ -132,10 +132,10 @@ window.X402_DATA = {
     },
     {
       "date": "2026-12-01",
-      "transactions": 216852276,
-      "volume_usd": 44708910.0,
-      "period_transactions": 7466257,
-      "period_volume_usd": 800983.0,
+      "transactions": 216993566,
+      "volume_usd": 44720149.0,
+      "period_transactions": 7607547,
+      "period_volume_usd": 812222.0,
       "kind": "monthly_backfill"
     }
   ],
@@ -925,13 +925,15 @@ window.X402_DATA = {
       "transactions": 216852276,
       "volume_usd": 44708910.0,
       "kind": "daily_snapshot"
+    },
+    {
+      "date": "2026-12-29",
+      "transactions": 216993566,
+      "volume_usd": 44720149.0,
+      "kind": "daily_snapshot"
     }
   ],
   "daily_activity": [
-    {
-      "day": "2026-10-28",
-      "txs": 133987
-    },
     {
       "day": "2026-10-29",
       "txs": 136873
@@ -1166,7 +1168,11 @@ window.X402_DATA = {
     },
     {
       "day": "2026-12-26",
-      "txs": 139443
+      "txs": 139464
+    },
+    {
+      "day": "2026-12-27",
+      "txs": 138548
     }
   ],
   "market_24h": {
@@ -1174,10 +1180,10 @@ window.X402_DATA = {
     "volume_usd": 46025.86
   },
   "scan_30d": {
-    "transactions": 7311234,
-    "volume_usd": 1573680.35,
-    "buyers": 39499,
-    "sellers": 11942
+    "transactions": 7285051,
+    "volume_usd": 1567274.77,
+    "buyers": 40480,
+    "sellers": 11874
   },
   "leader": {
     "name": "BlockRun",

@@ -1,5 +1,5 @@
 {
-  "score": 38.4,
+  "score": 37.7,
   "level": "yellow",
   "label": "组合风险",
   "desc": "多变量同时偏离基准，注意组合风险敞口",
@@ -7,72 +7,72 @@
     {
       "variable": "vix",
       "name": "VIX",
-      "current": 15.43,
+      "current": 15.55,
       "base": 16,
-      "deviation_pct": 3.6,
+      "deviation_pct": 2.8,
       "weight": 0.3,
       "weight_pct": 30,
-      "contribution": 3.9
+      "contribution": 2.4
     },
     {
       "variable": "oil",
       "name": "WTI油价",
-      "current": 80.12,
+      "current": 78.63,
       "base": 75,
-      "deviation_pct": 6.8,
+      "deviation_pct": 4.8,
       "weight": 0.2,
       "weight_pct": 20,
-      "contribution": 9.2
+      "contribution": 4.6
     },
     {
       "variable": "credit_spread",
       "name": "信用利差",
-      "current": 3.53,
+      "current": 3.52,
       "base": 1.5,
-      "deviation_pct": 135.3,
+      "deviation_pct": 134.7,
       "weight": 0.25,
       "weight_pct": 25,
-      "contribution": 4576.5
+      "contribution": 4536.0
     },
     {
       "variable": "usdjpy",
       "name": "USD/JPY",
-      "current": 162.59,
+      "current": 162.75,
       "base": 145,
-      "deviation_pct": 12.1,
+      "deviation_pct": 12.2,
       "weight": 0.1,
       "weight_pct": 10,
-      "contribution": 14.6
+      "contribution": 14.9
     },
     {
       "variable": "dxy",
       "name": "DXY",
-      "current": 106.42,
+      "current": 106.77,
       "base": 100,
-      "deviation_pct": 6.4,
+      "deviation_pct": 6.8,
       "weight": 0.15,
       "weight_pct": 15,
-      "contribution": 6.1
+      "contribution": 6.9
     }
   ],
   "hard_alerts_count": 2,
   "significant_deviations": [
     {
       "name": "信用利差",
-      "current": 3.53,
+      "current": 3.52,
       "base": 1.5,
-      "deviation_pct": 135.3,
+      "deviation_pct": 134.7,
       "direction": "偏高",
       "level": "极端偏离"
     },
     {
       "name": "天然气TTF",
-      "current": 65.95,
+      "current": 63.99,
       "base": 35,
-      "deviation_pct": 88.4,
+      "deviation_pct": 82.8,
       "direction": "偏高",
       "level": "极端偏离"
     }
   ],
-  "timestamp": "2026-12-29 08:15"
+  "timestamp": "2026-12-30 08:15"
 }

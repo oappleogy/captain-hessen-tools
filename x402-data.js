@@ -1,5 +1,5 @@
 window.X402_DATA = {
-  "generated_utc": "2026-12-30T01:20:08.162054Z",
+  "generated_utc": "2026-12-31T01:20:07.814452Z",
   "source": "x402.org / AgentEconomy Dune aggregation / BaseAlpha Research",
   "market_30d": {
     "transactions": 75410000,
@@ -11,9 +11,9 @@ window.X402_DATA = {
     "window": "rolling_30_days"
   },
   "cumulative": {
-    "transactions": 217163899,
-    "volume_usd": 44741324.0,
-    "as_of": "2026-12-29T03:20:21.652504Z",
+    "transactions": 217285324,
+    "volume_usd": 44778053.0,
+    "as_of": "2026-12-30T03:19:45.39826Z",
     "facilitators_tracked": 18,
     "source": "agenteconomy.to / Dune queries"
   },
@@ -132,10 +132,10 @@ window.X402_DATA = {
     },
     {
       "date": "2026-12-01",
-      "transactions": 217163899,
-      "volume_usd": 44741324.0,
-      "period_transactions": 7777880,
-      "period_volume_usd": 833397.0,
+      "transactions": 217285324,
+      "volume_usd": 44778053.0,
+      "period_transactions": 7899305,
+      "period_volume_usd": 870126.0,
       "kind": "monthly_backfill"
     }
   ],
@@ -937,13 +937,15 @@ window.X402_DATA = {
       "transactions": 217163899,
       "volume_usd": 44741324.0,
       "kind": "daily_snapshot"
+    },
+    {
+      "date": "2026-12-31",
+      "transactions": 217285324,
+      "volume_usd": 44778053.0,
+      "kind": "daily_snapshot"
     }
   ],
   "daily_activity": [
-    {
-      "day": "2026-10-30",
-      "txs": 131004
-    },
     {
       "day": "2026-10-31",
       "txs": 124217
@@ -1179,6 +1181,10 @@ window.X402_DATA = {
     {
       "day": "2026-12-28",
       "txs": 176614
+    },
+    {
+      "day": "2026-12-29",
+      "txs": 115941
     }
   ],
   "market_24h": {
@@ -1186,10 +1192,10 @@ window.X402_DATA = {
     "volume_usd": 46025.86
   },
   "scan_30d": {
-    "transactions": 7193293,
-    "volume_usd": 1536234.35,
-    "buyers": 40548,
-    "sellers": 11796
+    "transactions": 7126332,
+    "volume_usd": 1473881.37,
+    "buyers": 40736,
+    "sellers": 11819
   },
   "leader": {
     "name": "BlockRun",

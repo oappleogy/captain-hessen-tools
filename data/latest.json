@@ -1,54 +1,54 @@
 {
-  "fetched_at": "2026-12-30T00:15:23Z",
-  "cleaned_at": "2026-12-30T00:15:23Z",
+  "fetched_at": "2026-12-31T00:15:16Z",
+  "cleaned_at": "2026-12-31T00:15:16Z",
   "sliders": {
     "us_rate": {
       "value": 4.14,
       "name": "Fed利率",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "freshness": "fresh",
       "source": "FRED/DFF"
     },
     "us_dxy": {
-      "value": 106.772,
+      "value": 106.981,
       "name": "美元指数DXY",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "freshness": "fresh",
       "source": "Yahoo/DX-Y.NYB"
     },
     "us_vix": {
-      "value": 15.55,
+      "value": 16.82,
       "name": "VIX恐慌指数",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "freshness": "fresh",
       "source": "Yahoo/^VIX"
     },
     "cn_yuan": {
       "value": 6.7052,
       "name": "USD/CNY汇率",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "freshness": "fresh",
       "source": "Yahoo/CNY=X"
     },
     "eu_gas": {
-      "value": 63.99,
+      "value": 0,
       "name": "天然气TTF",
-      "date": "2026-12-29",
-      "freshness": "fresh",
+      "date": "",
+      "freshness": "stale",
       "source": "Yahoo/TTF=F"
     },
     "jp_yen": {
-      "value": 162.754,
+      "value": 162.411,
       "name": "USD/JPY汇率",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "freshness": "fresh",
       "source": "Yahoo/JPY=X"
     },
     "geo_oil": {
-      "value": 78.63,
+      "value": 0,
       "name": "WTI油价",
-      "date": "2026-12-29",
-      "freshness": "fresh",
+      "date": "",
+      "freshness": "stale",
       "source": "Yahoo/CL=F"
     }
   }

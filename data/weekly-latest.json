@@ -1,7 +1,7 @@
 {
   "week_label": "2026-W53",
-  "generated_at": "2027-01-01 08:15",
-  "data_time": "2027-01-01T00:15:44Z",
+  "generated_at": "2027-01-02 08:15",
+  "data_time": "2027-01-02T00:15:17Z",
   "regime": {
     "name": "宽松放水",
     "emoji": "🔵",
@@ -20,10 +20,26 @@
   },
   "variables": [
     {
+      "key": "fed_rate",
+      "name": "Fed利率",
+      "unit": "%",
+      "value": 4.14,
+      "date": "2026-12-30",
+      "freshness": "fresh"
+    },
+    {
+      "key": "credit_spread",
+      "name": "信用利差",
+      "unit": "%",
+      "value": 3.56,
+      "date": "2026-12-30",
+      "freshness": "fresh"
+    },
+    {
       "key": "dxy",
       "name": "DXY",
       "unit": "",
-      "value": 107.447,
+      "value": 107.44,
       "date": "2026-12-31",
       "freshness": "fresh"
     },
@@ -39,8 +55,8 @@
       "key": "usd_cny",
       "name": "USD/CNY",
       "unit": "",
-      "value": 6.7052,
-      "date": "2026-12-31",
+      "value": 6.6543,
+      "date": "2027-01-02",
       "freshness": "fresh"
     },
     {
@@ -71,27 +87,27 @@
   "sectors": [
     {
       "name": "地产/REITs",
-      "prosperity": 64.3,
+      "prosperity": 71.0,
       "signal": "看好"
     },
     {
-      "name": "能源",
-      "prosperity": 55.7,
+      "name": "黄金/大宗",
+      "prosperity": 55.6,
       "signal": "中性"
     },
     {
-      "name": "黄金/大宗",
+      "name": "能源",
       "prosperity": 55.5,
       "signal": "中性"
     },
     {
       "name": "科技/AI",
-      "prosperity": 54.2,
+      "prosperity": 54.0,
       "signal": "中性"
     },
     {
       "name": "消费/零售",
-      "prosperity": 51.6,
+      "prosperity": 51.5,
       "signal": "中性"
     },
     {
@@ -101,25 +117,25 @@
     },
     {
       "name": "出口制造",
-      "prosperity": 48.1,
+      "prosperity": 48.0,
       "signal": "中性"
     },
     {
       "name": "银行/金融",
-      "prosperity": 45.9,
-      "signal": "中性"
+      "prosperity": 38.4,
+      "signal": "看淡"
     }
   ],
   "macro": [
     {
       "name": "利率",
-      "value": 62.0,
+      "value": 61.6,
       "label": "景气",
       "delta": null
     },
     {
       "name": "美元",
-      "value": 42.2,
+      "value": 42.1,
       "label": "中性",
       "delta": null
     },
@@ -131,7 +147,7 @@
     },
     {
       "name": "能源",
-      "value": 56.8,
+      "value": 56.6,
       "label": "中性",
       "delta": null
     },
@@ -145,27 +161,27 @@
   "industries": [
     {
       "name": "地产/REITs",
-      "value": 64.3,
+      "value": 71.0,
       "label": "景气"
     },
     {
-      "name": "能源",
-      "value": 55.7,
+      "name": "黄金/大宗",
+      "value": 55.6,
       "label": "中性"
     },
     {
-      "name": "黄金/大宗",
+      "name": "能源",
       "value": 55.5,
       "label": "中性"
     },
     {
       "name": "科技/AI",
-      "value": 54.2,
+      "value": 54.0,
       "label": "中性"
     },
     {
       "name": "消费/零售",
-      "value": 51.6,
+      "value": 51.5,
       "label": "中性"
     },
     {
@@ -175,20 +191,20 @@
     },
     {
       "name": "出口制造",
-      "value": 48.1,
+      "value": 48.0,
       "label": "中性"
     },
     {
       "name": "银行/金融",
-      "value": 45.9,
-      "label": "中性"
+      "value": 38.4,
+      "label": "承压"
     }
   ],
   "stress_index": {
-    "score": 5.5,
-    "level": "green",
-    "label": "正常",
-    "desc": "各变量在基准附近，系统压力可控",
+    "score": 39.8,
+    "level": "yellow",
+    "label": "组合风险",
+    "desc": "多变量同时偏离基准，注意组合风险敞口",
     "components": [
       {
         "variable": "vix",
@@ -199,6 +215,16 @@
         "weight": 0.3,
         "weight_pct": 30,
         "contribution": 33.7
+      },
+      {
+        "variable": "credit_spread",
+        "name": "信用利差",
+        "current": 3.56,
+        "base": 1.5,
+        "deviation_pct": 137.3,
+        "weight": 0.25,
+        "weight_pct": 25,
+        "contribution": 4712.8
       },
       {
         "variable": "usdjpy",
@@ -213,7 +239,7 @@
       {
         "variable": "dxy",
         "name": "DXY",
-        "current": 107.45,
+        "current": 107.44,
         "base": 100,
         "deviation_pct": 7.4,
         "weight": 0.15,
@@ -221,16 +247,34 @@
         "contribution": 8.2
       }
     ],
-    "hard_alerts_count": 0,
-    "significant_deviations": [],
-    "timestamp": "2027-01-01 08:15"
+    "hard_alerts_count": 1,
+    "significant_deviations": [
+      {
+        "name": "信用利差",
+        "current": 3.56,
+        "base": 1.5,
+        "deviation_pct": 137.3,
+        "direction": "偏高",
+        "level": "极端偏离"
+      }
+    ],
+    "timestamp": "2027-01-02 08:15"
   },
-  "significant_deviations": [],
+  "significant_deviations": [
+    {
+      "name": "信用利差",
+      "current": 3.56,
+      "base": 1.5,
+      "deviation_pct": 137.3,
+      "direction": "偏高",
+      "level": "极端偏离"
+    }
+  ],
   "distances": [
     {
       "regime": "避险冲击",
       "met": false,
-      "total_gap": 12.86,
+      "total_gap": 12.87,
       "triggers": [
         {
           "name": "VIX",
@@ -243,29 +287,29 @@
           "name": "DXY",
           "need": ">",
           "threshold": 108,
-          "current": 107.45,
-          "gap": 0.55
+          "current": 107.44,
+          "gap": 0.56
         }
       ]
     },
     {
       "regime": "加息紧缩",
       "met": false,
-      "total_gap": 99.55,
+      "total_gap": 0.92,
       "triggers": [
         {
           "name": "Fed利率",
           "need": ">",
           "threshold": 4.5,
-          "current": "—",
-          "gap": 99
+          "current": 4.14,
+          "gap": 0.36
         },
         {
           "name": "DXY",
           "need": ">",
           "threshold": 108,
-          "current": 107.45,
-          "gap": 0.55
+          "current": 107.44,
+          "gap": 0.56
         },
         {
           "name": "VIX",
@@ -279,28 +323,28 @@
     {
       "regime": "宽松放水",
       "met": false,
-      "total_gap": 111.45,
+      "total_gap": 14.58,
       "triggers": [
         {
           "name": "Fed利率",
           "need": "<",
           "threshold": 2,
-          "current": "—",
-          "gap": 99
+          "current": 4.14,
+          "gap": 2.14
         },
         {
           "name": "DXY",
           "need": "<",
           "threshold": 95,
-          "current": 107.45,
-          "gap": 12.45
+          "current": 107.44,
+          "gap": 12.44
         }
       ]
     },
     {
       "regime": "滞胀",
       "met": false,
-      "total_gap": 210.45,
+      "total_gap": 111.8,
       "triggers": [
         {
           "name": "油价",
@@ -313,15 +357,15 @@
           "name": "Fed利率",
           "need": ">",
           "threshold": 4.5,
-          "current": "—",
-          "gap": 99
+          "current": 4.14,
+          "gap": 0.36
         },
         {
           "name": "DXY",
           "need": "<",
           "threshold": 95,
-          "current": 107.45,
-          "gap": 12.45
+          "current": 107.44,
+          "gap": 12.44
         }
       ]
     }
@@ -330,10 +374,10 @@
   "s2_state": "STABLE",
   "s2_score": 0.16666666666666666,
   "macro_prosperity": {
-    "rate_n": 62.0,
-    "usd_n": 42.2,
+    "rate_n": 61.6,
+    "usd_n": 42.1,
     "risk_n": 48.3,
-    "energy_n": 56.8,
+    "energy_n": 56.6,
     "supply_n": 56.5
   },
   "forward_rates": {
@@ -347,7 +391,7 @@
       },
       "cut_probability": 0.0,
       "hold_probability": 100.0,
-      "date": "2027-01-01"
+      "date": "2027-01-02"
     }
   },
   "watermark": "黑森船长"

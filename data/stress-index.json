@@ -1,8 +1,8 @@
 {
-  "score": 5.5,
-  "level": "green",
-  "label": "正常",
-  "desc": "各变量在基准附近，系统压力可控",
+  "score": 39.8,
+  "level": "yellow",
+  "label": "组合风险",
+  "desc": "多变量同时偏离基准，注意组合风险敞口",
   "components": [
     {
       "variable": "vix",
@@ -13,6 +13,16 @@
       "weight": 0.3,
       "weight_pct": 30,
       "contribution": 33.7
+    },
+    {
+      "variable": "credit_spread",
+      "name": "信用利差",
+      "current": 3.56,
+      "base": 1.5,
+      "deviation_pct": 137.3,
+      "weight": 0.25,
+      "weight_pct": 25,
+      "contribution": 4712.8
     },
     {
       "variable": "usdjpy",
@@ -27,7 +37,7 @@
     {
       "variable": "dxy",
       "name": "DXY",
-      "current": 107.45,
+      "current": 107.44,
       "base": 100,
       "deviation_pct": 7.4,
       "weight": 0.15,
@@ -35,7 +45,16 @@
       "contribution": 8.2
     }
   ],
-  "hard_alerts_count": 0,
-  "significant_deviations": [],
-  "timestamp": "2027-01-01 08:15"
+  "hard_alerts_count": 1,
+  "significant_deviations": [
+    {
+      "name": "信用利差",
+      "current": 3.56,
+      "base": 1.5,
+      "deviation_pct": 137.3,
+      "direction": "偏高",
+      "level": "极端偏离"
+    }
+  ],
+  "timestamp": "2027-01-02 08:15"
 }
